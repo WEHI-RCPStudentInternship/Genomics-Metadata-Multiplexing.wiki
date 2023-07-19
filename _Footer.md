@@ -4,9 +4,9 @@ the 4th week
 Supposed to open it using FlowJo, which we had no access to. Directly opened it with fcsparser. Guess this is even better?
 
 * Merging Documents
-1. 
-Currently being done manually -> aim to develop a streamlined process that automatically merges homogeneous .fcs files 
-Question: Are these .fcs files output to the same computer? Are we supposed to develop a function (can be a library) that searches for homo docs and combine them, or a function that requires manually input of homo docs' names. 
+1. Currently being done manually -> aim to develop a streamlined process that automatically merges homogeneous .fcs files 
+   Question: Are these .fcs files output to the same computer? Are we supposed to develop a function (can be a library) that searches for homo 
+   docs and combine them, or a function that requires manually input of homo docs' names. 
 
 2. Are we supposed to merge the whole files or merge the sections of files? Or only merging the summary tables? 
 
