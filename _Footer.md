@@ -19,7 +19,7 @@ Supposed to open it using FlowJo, which we had no access to. Directly opened it 
 1. Input the directories of files that need to be merged into a list
 2. Input this list into a function written by us, which goes through the list and opens each file, extracts the component that needs to be processed
 3. While opening each .fcs file, the function also merges it with the previous merged data table
-4. Output the complete merged file
+4. Output the complete merged file into the .xlsx form
 
 
 18th July 2023 Meeting Agenda
