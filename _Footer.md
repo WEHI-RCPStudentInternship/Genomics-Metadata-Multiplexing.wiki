@@ -27,3 +27,30 @@ Supposed to open it using FlowJo, which we had no access to. Directly opened it 
 2. Going through the current design to spot if there is any flaw within the design
 2. Discussing possible next-steps
 
+
+
+
+the 5th week
+
+* Need files to
+1. Check that the fcsparser library is doing the right job
+2. Confirm the way of merging data frames. e.g., inner join? outer join? concatenation?
+3. Confirm the layout of the ultimate Excel sheet. e.g., headers? sections? 
+3. See if there is any other improvement that can be made along the way, e.g., highlighting anomalies or target cells
+
+Ideas
+
+* Highlighting Target Information
+We can incorporate an additional function in our codes, which does the job of highlighting entries that researchers are most interested in. 
+This is done by the researcher inputting the list of interested cells and their corresponding range, e.g., [['PE-tetramer', 'greater', 100], ['SSC-A', 'less', 30000]]...
+
+For example, the entry ('PE-tetramer',216) which has a figure of 132.89 will be highlighted by inputting the above command. 
+
+* Highlighting anomalies
+We can also incorporate a package that contains most of the anomalies of the cells, just like the 'stopwords' library in NLP. This helps researchers automatically detect possible anomalies, which saves time from checking each entry. 
+
+25th July 2023 Meeting Agenda
+1. Discuss the feasibility and necessity of ideas
+2. Discuss if there are other related actions that can be automated
+3. See if there is time for another meeting in this week after we get the files
+4. Possible next-steps
