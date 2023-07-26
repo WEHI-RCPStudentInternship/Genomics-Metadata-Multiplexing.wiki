@@ -54,3 +54,9 @@ We can also incorporate a package that contains most of the anomalies of the cel
 2. Discuss if there are other related actions that can be automated
 3. See if there is time for another meeting in this week after we get the files
 4. Possible next-steps
+
+the 6th week
+
+Ideas
+* Import API: come up with ideas on the structure for user interaction between the new imported functionality and customer interaction
+The idea is transforming the functionality of merging index files into a web application (using framework such as flask, django,...). Whereby highlighting user interaction purposes, by inputting index data files into out machine, and our server will output a parsed and merged single excel sheet for them directly at another page for downloading  
