@@ -57,6 +57,20 @@ We can also incorporate a package that contains most of the anomalies of the cel
 
 the 6th week
 
+1. Done implementing the process of parsing and merging
+2. Up to the task of implementing function for searching and highlighting anomalies
+
+Problems
+* Each FACS files contain 2 parts: raw data and metadata. Question: should the metadata be merged within 1 separated file, or merged with the same file as the raw data, or should be noted down somewhere else?
+
 Ideas
+* Data visualisation: currently planning what type of visualisation/graphs should be used for flow cytometry. Question: which part of the data will be used (a particular part or the whole merged dataset)
+ 
 * Import API: come up with ideas on the structure for user interaction between the new imported functionality and customer interaction
 The idea is transforming the functionality of merging index files into a web application (using framework such as flask, django,...). Whereby highlighting user interaction purposes, by inputting index data files into out machine, and our server will output a parsed and merged single excel sheet for them directly at another page for downloading  
+
+25th July 2023 Meeting Agenda
+1. Discuss the current process and its problem
+2. Discuss the feasibility and necessity of ideas
+3. Discuss if there are other related actions that can be automated
+4. Possible next-steps
