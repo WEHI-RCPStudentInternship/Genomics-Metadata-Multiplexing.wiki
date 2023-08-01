@@ -1,4 +1,4 @@
-Sample Data the OneDrive link CelSeq Data shared by Casey Folder C014
+Sample Data the OneDrive link CelSeq Data shared by ....
 
 * raw FCS files from the flow cytometry machine
 - plate layout
@@ -7,6 +7,8 @@ Sample Data the OneDrive link CelSeq Data shared by Casey Folder C014
 
 Files shared by Tracey
 
-* corresponding Excel files that are exported from FlowJo 'C014_NN121_Dec18 WT embryo sample info'
+* corresponding Excel files that are exported from FlowJo ....
   (Sheet sample primer and index, columns L to R is the resultant index info that comes from FlowJo software)
 * Not Yet The combined Excel sheet
+
+
