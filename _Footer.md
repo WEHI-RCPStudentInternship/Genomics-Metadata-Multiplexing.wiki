@@ -74,8 +74,25 @@ Ideas
 * Import API: come up with ideas on the structure for user interaction between the new imported functionality and customer interaction
 The idea is transforming the functionality of merging index files into a web application (using framework such as flask, django,...). Whereby highlighting user interaction purposes, by inputting index data files into out machine, and our server will output a parsed and merged single excel sheet for them directly at another page for downloading  
 
-25th July 2023 Meeting Agenda
+1st August 2023 Meeting Agenda
 1. Discuss the current process and its problem
 2. Discuss the feasibility and necessity of ideas
 3. Discuss if there are other related actions that can be automated
 4. Possible next-steps
+
+the 7th week
+1. In progress of brainstorming and creating wireframe
+2. Implement new design due to unmatched results in previous design
+
+Problem with design 1, and changes to design 2: This design compared to the accurate reults done by flowjo is different. Out team worked through and noticed that the functionality of flowjo can't be replace, since besidess parsing, flowjo also analyse the data which will impact the data from the raw fcs files. Hence out team discuss and restrict the input files to merge should have been through flowjo and exported as a csv file 
+
+Tasks for this week
+* Continue develop on the current wireframe
+* Research how to implement by sung Flask API
+
+8th August 2023 Meeting Agenda
+1. Discuss the problems of Design 1
+2. Discuss the new design (Design 2)
+3. Discuss if there are other related actions that can be automated
+4. Possible next-steps
+ 
