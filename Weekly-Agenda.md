@@ -1,5 +1,6 @@
 # Week4
 
+## Questions
 * Accessing Sample Data 
 Supposed to open it using FlowJo, which we had no access to. Directly opened it with fcsparser. Guess this is even better?
 
@@ -15,7 +16,7 @@ Supposed to open it using FlowJo, which we had no access to. Directly opened it 
 * Documents produced by the FACs Lab
 1 with cell names and counts, the other one with the summary table
 
-* Current design
+## Current design
 1. Input the directories of files that need to be merged into a list
 2. Input this list into a function written by us, which goes through the list and opens each file, extracts the component that needs to be processed
 3. While opening each .fcs file, the function also merges it with the previous merged data table
@@ -36,14 +37,15 @@ Supposed to open it using FlowJo, which we had no access to. Directly opened it 
 
 # Week5
 
-* Need files to
+
+## Files needed
 1. Check that the fcsparser library is doing the right job
 2. Confirm the way of merging data frames. e.g., inner join? outer join? concatenation?
 3. Confirm the layout of the ultimate Excel sheet. e.g., headers? sections? 
 3. See if there is any other improvement that can be made along the way, e.g., highlighting anomalies or target cells
 
-Ideas
 
+## Ideas
 * Highlighting Target Information
 We can incorporate an additional function in our codes, which does the job of highlighting entries that researchers are most interested in. 
 This is done by the researcher inputting the list of interested cells and their corresponding range, e.g., [['PE-tetramer', 'greater', 100], ['SSC-A', 'less', 30000]]...
@@ -66,10 +68,10 @@ We can also incorporate a package that contains most of the anomalies of the cel
 1. Done implementing the process of parsing and merging
 2. Up to the task of implementing function for searching and highlighting anomalies
 
-Problems
+## Questions
 * Each FACS files contain 2 parts: raw data and metadata. Question: should the metadata be merged within 1 separated file, or merged with the same file as the raw data, or should be noted down somewhere else?
 
-Ideas
+## Ideas
 * Data visualisation: currently planning what type of visualisation/graphs should be used for flow cytometry. Question: which part of the data will be used (a particular part or the whole merged dataset)
  
 * Import API: come up with ideas on the structure for user interaction between the new imported functionality and customer interaction
@@ -88,6 +90,7 @@ The idea is transforming the functionality of merging index files into a web app
 1. In progress of brainstorming and creating wireframe
 2. Implement new design due to unmatched results in previous design
 
+## Questions
 Problem with design 1, and changes to design 2: This design compared to the accurate reults done by flowjo is different. Out team worked through and noticed that the functionality of flowjo can't be replace, since besidess parsing, flowjo also analyse the data which will impact the data from the raw fcs files. Hence out team discuss and restrict the input files to merge should have been through flowjo and exported as a csv file 
 
 Tasks for this week
