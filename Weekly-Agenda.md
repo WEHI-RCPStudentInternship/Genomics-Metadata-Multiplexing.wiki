@@ -1,4 +1,4 @@
-# Week4
+## Week4
 
 * Accessing Sample Data 
 Supposed to open it using FlowJo, which we had no access to. Directly opened it with fcsparser. Guess this is even better?
@@ -21,8 +21,7 @@ Supposed to open it using FlowJo, which we had no access to. Directly opened it 
 3. While opening each .fcs file, the function also merges it with the previous merged data table
 4. Output the complete merged file into the .xlsx form
 
-
-18th July 2023 Meeting Agenda
+# Meeting Agenda
 1. Addressing the questions listed above
 2. Going through the current design to spot if there is any flaw within the design
 2. Discussing possible next-steps
@@ -32,10 +31,10 @@ Supposed to open it using FlowJo, which we had no access to. Directly opened it 
 
 
 
--
 
 
-# Week5
+
+## Week5
 
 * Need files to
 1. Check that the fcsparser library is doing the right job
@@ -54,7 +53,7 @@ For example, the entry ('PE-tetramer',216) which has a figure of 132.89 will be 
 * Highlighting anomalies
 We can also incorporate a package that contains most of the anomalies of the cells, just like the 'stopwords' library in NLP. This helps researchers automatically detect possible anomalies, which saves time from checking each entry. 
 
-25th July 2023 Meeting Agenda
+# Meeting Agenda
 1. Discuss the feasibility and necessity of ideas
 2. Discuss if there are other related actions that can be automated
 3. See if there is time for another meeting in this week after we get the files
@@ -62,7 +61,7 @@ We can also incorporate a package that contains most of the anomalies of the cel
 
 
 
-# Week6
+## Week6
 
 1. Done implementing the process of parsing and merging
 2. Up to the task of implementing function for searching and highlighting anomalies
@@ -76,14 +75,14 @@ Ideas
 * Import API: come up with ideas on the structure for user interaction between the new imported functionality and customer interaction
 The idea is transforming the functionality of merging index files into a web application (using framework such as flask, django,...). Whereby highlighting user interaction purposes, by inputting index data files into out machine, and our server will output a parsed and merged single excel sheet for them directly at another page for downloading  
 
-1st August 2023 Meeting Agenda
+# Meeting Agenda
 1. Discuss the current process and its problem
 2. Discuss the feasibility and necessity of ideas
 3. Discuss if there are other related actions that can be automated
 4. Possible next-steps
 
 
-# Week7
+## Week7
 
 
 1. In progress of brainstorming and creating wireframe
@@ -95,7 +94,7 @@ Tasks for this week
 * Continue develop on the current wireframe
 * Research how to implement by sung Flask API
 
-8th August 2023 Meeting Agenda
+# Meeting Agenda
 1. Discuss the problems of Design 1
 2. Discuss the new design (Design 2)
 3. Discuss if there are other related actions that can be automated
