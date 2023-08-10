@@ -1,7 +1,7 @@
 The Genomics Metadata Mixing project aims to simplify and accelerate the handling of raw FCS files for WEHI researchers. By developing a user-friendly Web Application, the project streamlines both file processing and merging, saving researchers valuable time.
 
 
-## **Objectives:**
+## **Objectives**
 
 **Efficient Processing**: Automate the conversion of raw FCS files into analysis-ready formats through advanced algorithms.
 
@@ -13,7 +13,7 @@ The Genomics Metadata Mixing project aims to simplify and accelerate the handlin
 
 
 
-## **Deliverable:**
+## **Deliverable**
 
 The core deliverable is the Web Application with features such as:
 
@@ -25,7 +25,7 @@ The core deliverable is the Web Application with features such as:
 
 
 
-## **Benefits:**
+## **Benefits**
 
 **Time Savings**: Researchers save significant time on data preparation and merging tasks.
 
