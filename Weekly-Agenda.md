@@ -1,4 +1,4 @@
-the 4th week
+# Week4
 
 * Accessing Sample Data 
 Supposed to open it using FlowJo, which we had no access to. Directly opened it with fcsparser. Guess this is even better?
@@ -35,7 +35,7 @@ Supposed to open it using FlowJo, which we had no access to. Directly opened it 
 -
 
 
-the 5th week
+# Week5
 
 * Need files to
 1. Check that the fcsparser library is doing the right job
@@ -60,7 +60,9 @@ We can also incorporate a package that contains most of the anomalies of the cel
 3. See if there is time for another meeting in this week after we get the files
 4. Possible next-steps
 
-the 6th week
+
+
+# Week6
 
 1. Done implementing the process of parsing and merging
 2. Up to the task of implementing function for searching and highlighting anomalies
@@ -80,7 +82,10 @@ The idea is transforming the functionality of merging index files into a web app
 3. Discuss if there are other related actions that can be automated
 4. Possible next-steps
 
-the 7th week
+
+# Week7
+
+
 1. In progress of brainstorming and creating wireframe
 2. Implement new design due to unmatched results in previous design
 
