@@ -102,3 +102,18 @@ Tasks for this week
 2. Discuss the new design (Design 2)
 3. Discuss if there are other related actions that can be automated
 4. Possible next-steps
+
+
+# Week8
+
+## Current Experiment Spreadsheet Elements
+1. Primer Layout manually edited by Genomics Lab
+2. Flow Cytometry data contained in the FCS files
+
+## Workflow
+1. Click on the automated merging web application link
+2. Upload the primer layout to the 'Primer Layout' button
+3. Upload the excel sheets that have been processed by FlowJo waiting for merging to the 'FCS' button
+   If there are multiple files, upload the folder
+4. Download the merged excel sheet by clicking the 'Download' button
+
