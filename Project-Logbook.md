@@ -110,10 +110,23 @@ Tasks for this week
 1. Primer Layout manually edited by Genomics Lab
 2. Flow Cytometry data contained in the FCS files
 
-## Workflow
+## Basic process of Web Application
 1. Click on the automated merging web application link
 2. Upload the primer layout to the 'Primer Layout' button
 3. Upload the excel sheets that have been processed by FlowJo waiting for merging to the 'FCS' button
    If there are multiple files, upload the folder
 4. Download the merged excel sheet by clicking the 'Download' button
+
+## This week general workflow
+1. Progress on wireframe (should be at least 80% done)
+2. Discuss and finalise which Design will be used
+3. Merge primer index template and merged excel sheet of fcs files
+4. Start of the basics on generator web app (skeletons)
+
+## Meeting Agenda
+1. Discuss the hypothesis made after parsing using differences library
+2. Discuss few differences between the process of Flowjo and Python parser 
+3. Finalise which design to use to implement to web app
+
+
 
