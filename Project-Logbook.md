@@ -121,12 +121,14 @@ Tasks for this week
 1. Progress on wireframe (should be at least 80% done)
 2. Discuss and finalise which Design will be used
 3. Merge primer index template and merged excel sheet of fcs files
-4. Start of the basics on generator web app (skeletons)
+4. Start of the basics on generator web app (skeletons) - which components is needed (front/back and db)
 
 ## Meeting Agenda
 1. Discuss the hypothesis made after parsing using differences library
 2. Discuss few differences between the process of Flowjo and Python parser 
 3. Finalise which design to use to implement to web app
+4. For this generator, does it require to implement a database?
+
 
 
 
