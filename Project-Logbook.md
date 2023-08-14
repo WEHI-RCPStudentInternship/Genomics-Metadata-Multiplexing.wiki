@@ -117,7 +117,7 @@ Tasks for this week
    If there are multiple files, upload the folder
 4. Download the merged excel sheet by clicking the 'Download' button
 
-## This week general workflow
+## This week general progress
 1. Progress on wireframe (should be at least 80% done)
 2. Discuss and finalise which Design will be used
 3. Merge primer index template and merged excel sheet of fcs files
