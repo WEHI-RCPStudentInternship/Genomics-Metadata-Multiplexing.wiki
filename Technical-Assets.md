@@ -1,3 +1,6 @@
+# [Workflow Diagram](https://wehieduau.sharepoint.com/:b:/s/StudentInternGroupatWEHI/EYe_8TTHLUNCiWD-hhU0F7ABiUIRhupnHCkRN9RGpfhmjw?e=Hsxv48)
+- A diagram to illustrate the process of interaction between users and machine
+
 # [Wireframe](https://www.figma.com/file/OhQX2cjNGy8PwhyqNZ2eyq/WEHI-FCS-Merge-Webapp?type=design&node-id=0-1&mode=design)
 - The web application layout design
 
@@ -13,5 +16,7 @@
 
 # Jupyter Notebook of merging
 - Codes that merge multiple .fcs files into one
+
+
 
 
