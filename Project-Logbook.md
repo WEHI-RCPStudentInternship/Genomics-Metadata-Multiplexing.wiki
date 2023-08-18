@@ -104,7 +104,7 @@ Tasks for this week
 4. Possible next-steps
 
 
-# Week 8
+# Week8
 
 ## Current Experiment Spreadsheet Elements
 1. Primer Layout manually edited by Genomics Lab
@@ -129,10 +129,11 @@ Tasks for this week
 3. Finalise which design to use to implement to web app
 4. For this generator, does it require to implement a database?
 
-# Week 9
+# Week9
 
 ## Task
 1. Find most common columns appear in all columns of primer index files
+
 
 
 
