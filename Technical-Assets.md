@@ -1,4 +1,4 @@
-# [Workflow Diagram](https://wehieduau.sharepoint.com/:b:/s/StudentInternGroupatWEHI/EYe_8TTHLUNCiWD-hhU0F7ABiUIRhupnHCkRN9RGpfhmjw?e=Hsxv48)
+# [Workflow Diagram](https://wehieduau.sharepoint.com/:i:/s/StudentInternGroupatWEHI/Eaf2Y1z97thJr0aZ7XjygjcBfmRH-fPfTY_6ztpsA4tKyg?e=8ZS3tw)
 - A diagram to illustrate the process of interaction between users and machine
 
 
