@@ -130,8 +130,9 @@ Tasks for this week
 4. For this generator, does it require to implement a database?
 
 # Week9
+
 ## Problem to discuss
-Primer Index Layout are varied from each sample file, a possible solution is importing just the most common columns appear in most of the files given. Or any suggestion?
+1. Primer Index Layout are varied from each sample file, a possible solution is importing just the most common columns appear in most of the files given. Or any suggestion?
 
 ## Task
 1. Find most common columns appear in all columns of primer index files
