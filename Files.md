@@ -3,8 +3,8 @@
 
 
 
-## C014_NN121_DEC18 Embryo Sample Info
-- .xlsx file that has been manually edited and processed via FlowJo
+## [Final Excel Result After Flowjo (Primer Index Layout + FCS Data)](https://wehieduau.sharepoint.com/:f:/s/StudentInternGroupatWEHI/Ekgclb20GIVHgvGl1HU86kUBfOidPd8u1fpDIZeEfwo3pg?e=vxELp5)
+- .xlsx files that has been manually edited and processed via FlowJo
 
 
 ## [2023 SM1 Intake's Presentation](https://wehieduau.sharepoint.com/:v:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/Genomics%20Metadata%20Multiplexing%20-%20Ian%20Lee,%20Junwei%20Liang,%20Jiayuan%20Liu-20230629_140435-Meeting%20Recording.mp4?csf=1&web=1&e=d41hEe)
