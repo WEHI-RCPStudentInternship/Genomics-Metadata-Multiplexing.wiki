@@ -140,6 +140,8 @@ Tasks for this week
 
 ## Task
 1. Find most common columns appear in all columns of primer index files
+2. Remove the double header row in primer index file, for testing purpose
+3. Compare closely the accuracy of the result of merging mechanism 
 
 
 
