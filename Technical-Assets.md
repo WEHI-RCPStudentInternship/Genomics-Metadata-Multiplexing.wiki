@@ -1,8 +1,8 @@
-# [Workflow Diagram](https://wehieduau.sharepoint.com/:i:/s/StudentInternGroupatWEHI/Eaf2Y1z97thJr0aZ7XjygjcBfmRH-fPfTY_6ztpsA4tKyg?e=8ZS3tw)
+# [Workflow Diagram](https://wehieduau.sharepoint.com/:u:/s/StudentInternGroupatWEHI/Ee9skz33bRJAqRDjCsjs9voBCJswllVFPLUahfASnx2s8w?e=zQdHLT)
 - A diagram to illustrate the process of interaction between users and machine
 
 
-# [Wireframe](https://www.figma.com/file/OhQX2cjNGy8PwhyqNZ2eyq/WEHI-FCS-Merge-Webapp?type=design&node-id=0-1&mode=design)
+# [Wireframe](https://wehieduau.sharepoint.com/:u:/s/StudentInternGroupatWEHI/EYEnvVJa6P9Ml496VLLnjqsBnW40t5Vth79XrcLGCcMOWQ?e=C6DTnU)
 - The web application layout design
 
 
