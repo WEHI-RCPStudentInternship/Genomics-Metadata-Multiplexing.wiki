@@ -134,6 +134,8 @@ Tasks for this week
 ## Problem to discuss
 1. Primer Index Layout are varied from each sample file, a possible solution is importing just the most common columns appear in most of the files given. Or any suggestion?
 
+2. Complexity of plates file, e.g if the plate are given mixed up (c011 and c040 in 1 excel sheet), what could the solution be?
+
 ## Task
 1. Find most common columns appear in all columns of primer index files
 
