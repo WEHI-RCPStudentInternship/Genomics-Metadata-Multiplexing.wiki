@@ -15,7 +15,7 @@
 - A software that is conventionally used by researchers to process raw .fcs files
 
 
-# Jupyter Notebook of merging
+# [Jupyter Notebook of merging](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Draft_Test)
 - Codes that merge multiple .fcs files into one
 
 
