@@ -6,6 +6,10 @@
 - The web application layout design
 
 
+# [Technical Notes](https://wehieduau.sharepoint.com/:f:/s/StudentInternGroupatWEHI/EnfaS_WkkNFChZAIssOPXeMBbcGUcwUJz2qnybH87Rgc6A?e=oYgbbi)
+- Folder that contains all technical notes and documents 
+
+
 # [fcsparser](https://pypi.org/project/fcsparser/)
 - A Python package that is able to read raw .fcs files
 
