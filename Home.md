@@ -5,7 +5,7 @@ The Genomics Metadata Mixing project aims to simplify and accelerate the handlin
 
 ## **Main Pages**
 
-Overview of Domain
+[Overview of Domain](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Overview-of-Domain)
 
 [Onboarding Checklist](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Onboarding-Checklist)
 
