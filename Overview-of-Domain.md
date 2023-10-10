@@ -3,6 +3,7 @@ The FCS file merging process is performed by researchers day-to-day as an essent
 ## **Stages**
 The FCS file process happens during the cell isolation step of the entire genomics multiplexing process.
 <img width="613" alt="image" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/assets/125416012/bf816c9e-aa71-4d41-a1ee-e4ec2ca6a929">
+
 This cell isolation is a delicate yet crucial process, which involves manual manipulation of data from FCS files to spreadsheets. Errors in this process can result in dubious downstream analysis results and sacrifice of efficiency. 
 Hence, this project aims to automate this step with machine functions at the backend, which avoids prone-to-error human operations. 
 
