@@ -5,7 +5,7 @@ The Genomics Metadata Mixing project aims to simplify and accelerate the handlin
 
 ## **Main Pages**
 
-Overview of Domain
+
 
 Onboarding Checklist
 
