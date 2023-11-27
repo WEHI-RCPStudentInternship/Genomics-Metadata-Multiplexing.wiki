@@ -4,6 +4,6 @@
 3. Wiki sections
 4. [fcsparser](https://pypi.org/project/fcsparser/)
 5. [Idea of Flow Cytometry](https://www.youtube.com/watch?v=ZSF6QFofUts)
-6. Github Repo
+6. [Github Repo](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing)
 7. Semester 2 2023
 > Github repo for XYZ
