@@ -43,3 +43,6 @@ The core deliverable is the Web Application with features such as:
 **Accuracy**: Automated processes and validation ensure precise results.
 
 **User-Friendly**: The application caters to researchers with varying technical skills.
+
+## **GMM Workflow**
+[GMM Workflow Diagram Ver 3.0.pdf](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/files/13985195/GMM.Workflow.Diagram.Ver.3.0.pdf)
