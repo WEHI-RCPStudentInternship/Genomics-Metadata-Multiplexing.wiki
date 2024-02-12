@@ -6,4 +6,6 @@
 5. [Idea of Flow Cytometry](https://www.youtube.com/watch?v=ZSF6QFofUts)
 6. [Github Repo](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing)
 7. Semester 2 2023
+8. Shiny App: [GitHub Repo](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Shiny-app/app_v4),
+[Videos](https://wehieduau.sharepoint.com/:f:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023%20-%202024%20Summer%20Technical%20Notes/Shiny%20web?csf=1&web=1&e=rDSJiv)
 > Github repo for XYZ
