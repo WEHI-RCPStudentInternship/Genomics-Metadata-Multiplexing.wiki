@@ -1,7 +1,7 @@
 Welcome to the Genomics-Metadata-Multiplexing wiki!
 
 
-The Genomics Metadata Mixing project aims to simplify and accelerate the handling of raw FCS files for WEHI researchers. By developing a user-friendly Web Application, the project streamlines both file processing and merging, saving researchers valuable time.
+One of the aims of the Genomics Metadata Mixing project is to simplify and accelerate the handling of raw FCS files for WEHI researchers. By developing a user-friendly Web Application, the project streamlines both file processing and merging, saving researchers valuable time.
 
 ## **Main Pages**
 
