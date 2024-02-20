@@ -1,3 +1,14 @@
+
+## **GMM Workflow**
+
+It is important to have a look at the full overview of the Genomics Metadata Multiplexing process.
+
+[GMM Workflow Diagram Ver 3.0.pdf](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/files/13985195/GMM.Workflow.Diagram.Ver.3.0.pdf)
+
+See more details in [the presentation of the second intake - Semester 1 2023](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Onboarding-Checklist#:~:text=Presentation%20of%20the%20second%20intake%20%2D%20Semester%201%202023)
+
+## ** FCS focus early in the process **
+
 The FCS file merging process is performed by researchers day-to-day as an essential part of flow cytometry. We aim to replace the current manual operation with a simple automated process that can boost efficiency and accuracy.
 
 ## **Stages**
@@ -44,5 +55,3 @@ The core deliverable is the Web Application with features such as:
 
 **User-Friendly**: The application caters to researchers with varying technical skills.
 
-## **GMM Workflow**
-[GMM Workflow Diagram Ver 3.0.pdf](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/files/13985195/GMM.Workflow.Diagram.Ver.3.0.pdf)
