@@ -1,4 +1,4 @@
-# Welcome to the Genomics-Metadata-Multiplexing (GMM) Project Wiki!
+# Welcome to the Genomics-Metadata-Multiplexing (GMM)
 
 ## Overview
 
