@@ -4,9 +4,9 @@
 
 The GMM project at WEHI aims to transform the handling and analysis of flow cytometry data. By developing a user-friendly web application, this initiative seeks to streamline the processing of raw FCS files, integrating advancements in data merging and analysis to enhance research efficiency.
 
-The GMM project's workflow is centered around streamlining the conversion and merging of flow cytometry data (.fcs files) into analysis-ready formats. Key to this process is the [GMM Workflow Diagram Ver 3.0](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/files/13985195/GMM.Workflow.Diagram.Ver.3.0.pdf), which provides a comprehensive overview of the project's stages.
+The GMM project's workflow is centred around streamlining the conversion and merging flow cytometry data (.fcs files) into analysis-ready formats. Key to this process is the [GMM Workflow Diagram Ver 3.0](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/files/13985195/GMM.Workflow.Diagram.Ver.3.0.pdf), which provides a comprehensive overview of the project's stages.
 
-For more information, please visit [Overview of Domain](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Overview-of-Domain) page.
+For more information, please visit [Genomics Metadata Multiplexing Student Interns Project](https://wehi-researchcomputing.github.io/students-genomics-metadata.html) and [Overview of Domain](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Overview-of-Domain) page.
 
 ## Current Objectives
 
@@ -25,9 +25,9 @@ To get started with the GMM project, please familiarise yourself with the follow
 | Intake | Key Takeaways |
 |--------|---------------|
 | First Intake - 2022 Semester 2 | - Established the project foundation, highlighting the significance of genomics and sequencing. <br> - Introduced the concept of multiplexing and its efficiency for sequencing multiple samples. <br> - Discussed the importance of understanding DNA, RNA, and mRNA in the context of genomics research. |
-| Second Intake - Semester 1 2023 | - Narrowed the project scope to focus on developing an FCS file converter. <br> - Highlighted the need to combine experiment results and primer index files into a single file for ease of analysis. <br> - Emphasized the importance of streamlining the data processing workflow for researchers. |
+| Second Intake - Semester 1 2023 | - Narrowed the project scope to focus on developing an FCS file converter. <br> - Highlighted the need to combine experiment results and primer index files into a single file for easy analysis. <br> - Emphasized the importance of streamlining the data processing workflow for researchers. |
 | Third Intake - Semester 2 2023 | - Advanced web application development using Shiny/Python. <br> - Aimed to automate the merging of FCS files and primer index files based on channel values. <br> - Addressed the technical challenge of ensuring data integrity through precise file indexing. |
-| 2024 Winter - Final Presentation | - Showcased the user-friendly web application designed to simplify raw FCS file handling. <br> - Demonstrated the application's capability to save researchers time by automating file processing and merging. <br> - Discussed future plans for enhancing the application's features and improving accessibility for all researchers. |
+| 2024 Winter - Final Presentation | - Showcased the user-friendly web application that simplifies raw FCS file handling. <br> - Demonstrated the application's capability to save researchers time by automating file processing and merging. <br> - Discussed plans for enhancing the application's features and improving accessibility for all researchers. |
 
 For more information, please visit the [Onboarding Checklist](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Onboarding-Checklist) page.
 
@@ -35,7 +35,7 @@ For more information, please visit the [Onboarding Checklist](https://github.com
 2. **Assets**:
    > All files must be accessed through WEHI SharePoint.
    - [Technical Notes](https://wehieduau.sharepoint.com/:f:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing?csf=1&web=1&e=5aZswc): A comprehensive collection of documents detailing the project's technical background, development challenges, and solutions. This resource is invaluable for new team members looking to get up to speed.
-   - [Workflow diagram](https://wehieduau.sharepoint.com/:b:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023%20Semester%202%20Technical%20Notes/Diagram/[Wireframe.pdf](https://wehieduau.sharepoint.com/:b:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023%20Semester%202%20Technical%20Notes/Diagram/Wireframe.pdf?csf=1&web=1&e=qdygSi)?csf=1&web=1&e=qdygSi): This diagram provides a visual overview of the project's data processing workflow, illustrating the interaction between different components and stages. It's a useful tool for grasping the overall process flow.
+   - [Workflow diagram](https://wehieduau.sharepoint.com/:b:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023%20Semester%202%20Technical%20Notes/Diagram/[Wireframe.pdf](https://wehieduau.sharepoint.com/:b:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023%20Semester%202%20Technical%20Notes/Diagram/Wireframe.pdf?csf=1&web=1&e=qdygSi)?csf=1&web=1&e=qdygSi): This diagram provides a visual overview of the project's data processing workflow, illustrating the interaction between different components and stages. It's a valuable tool for grasping the overall process flow.
    - [Web application wireframe](https://wehieduau.sharepoint.com/:b:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023%20Semester%202%20Technical%20Notes/Diagram/Workflow%20Diagram.pdf?csf=1&web=1&e=EQbQQG): The wireframe for the web application offers insights into the layout and design considerations of the user interface. It's crucial for developers and designers involved in the application's development.
 
 3. **Key Tools and Resources**:
@@ -45,6 +45,6 @@ For more information, please visit the [Onboarding Checklist](https://github.com
    - [Shiny App for R and Python](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/Shiny-app/) and [Recorded Demo](https://wehieduau.sharepoint.com/:f:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023%20-%202024%20Summer%20Technical%20Notes/Shiny%20web?csf=1&web=1&e=rDSJiv)
    - [celseq-sample-sheet-generator by Marek Cmero](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator)
 
-## Getting Involved
+## Miscellaneous 
 
-Contributors can support the GMM project in various capacities, including software development
+
