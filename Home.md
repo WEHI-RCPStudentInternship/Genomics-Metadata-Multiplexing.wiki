@@ -24,10 +24,10 @@ To get started with the GMM project, please familiarise yourself with the follow
 
 | Intake | Key Takeaways |
 |--------|---------------|
-| First Intake - 2022 Semester 2 | - Established the project foundation, highlighting the significance of genomics and sequencing. <br> - Introduced the concept of multiplexing and its efficiency for sequencing multiple samples. <br> - Discussed the importance of understanding DNA, RNA, and mRNA in the context of genomics research. |
-| Second Intake - Semester 1 2023 | - Narrowed the project scope to focus on developing an FCS file converter. <br> - Highlighted the need to combine experiment results and primer index files into a single file for easy analysis. <br> - Emphasized the importance of streamlining the data processing workflow for researchers. |
-| Third Intake - Semester 2 2023 | - Advanced web application development using Shiny/Python. <br> - Aimed to automate the merging of FCS files and primer index files based on channel values. <br> - Addressed the technical challenge of ensuring data integrity through precise file indexing. |
-| 2024 Winter - Final Presentation | - Showcased the user-friendly web application that simplifies raw FCS file handling. <br> - Demonstrated the application's capability to save researchers time by automating file processing and merging. <br> - Discussed plans for enhancing the application's features and improving accessibility for all researchers. |
+| 2022 Semester 2 | - Established the project foundation, highlighting the significance of genomics and sequencing. <br> - Introduced the concept of multiplexing and its efficiency for sequencing multiple samples. <br> - Discussed the importance of understanding DNA, RNA, and mRNA in the context of genomics research. |
+| 2023 Semester 1  | - Narrowed the project scope to focus on developing an FCS file converter. <br> - Highlighted the need to combine experiment results and primer index files into a single file for easy analysis. <br> - Emphasized the importance of streamlining the data processing workflow for researchers. |
+| 2023 Semester 2 | - Advanced web application development using Shiny/Python. <br> - Aimed to automate the merging of FCS files and primer index files based on channel values. <br> - Addressed the technical challenge of ensuring data integrity through precise file indexing. |
+| 2024 Winter | - Showcased the user-friendly web application that simplifies raw FCS file handling. <br> - Demonstrated the application's capability to save researchers time by automating file processing and merging. <br> - Discussed plans for enhancing the application's features and improving accessibility for all researchers. |
 
 For more information, please visit the [Onboarding Checklist](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Onboarding-Checklist) page.
 
