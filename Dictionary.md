@@ -40,3 +40,8 @@
 | Shiny | A web application framework for R, used to build interactive web applications for data analysis and visualisation directly from R. |
 | FCSparser | A Python package used for reading and converting FCS files into CSV format, facilitating flow cytometry data analysis. |
 | Channel Values | The measured fluorescence intensity values for each cell or particle in a flow cytometry experiment are used to identify and quantify specific properties of the sample. |
+| Scatter Channel | A channel in flow cytometry that measures light scattering properties of cells or particles, indicating size and internal complexity. |
+| Fluoro Channel | A channel in flow cytometry used to detect fluorescence emitted by cells or particles, often used to determine the presence of specific markers or proteins. |
+| FlowKit | A software library for analyzing flow cytometry data, offering functionalities for data transformation and visualization, similar to FlowJo but designed for use in programming environments. |
+| Linear Transformation | A mathematical operation applied in data analysis to scale data linearly, often used in normalizing flow cytometry measurements for comparability. |
+| Logical Transformation | A data transformation technique that applies logical operations to modify or categorize data based on specific criteria, commonly used in flow cytometry data analysis to differentiate cell populations. |
