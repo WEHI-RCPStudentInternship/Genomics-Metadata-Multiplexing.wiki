@@ -1,20 +1,42 @@
-| Term                              | Definition                                                                                                                                                                  |
-| :--------------------------------- |:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Multiplexing                      | A method in genomics that sequences multiple samples simultaneously by labeling each sample for efficient analysis in a single sequencing run.                              |
-| Genomics                          | The study of genomes, including the entire genetic material of an organism, focusing on analyzing gene structure, function, and evolution.                                  |
-| Genomics Multiplexing             | The application of multiplexing techniques in genomics to sequence multiple genetic samples together, improving efficiency.                                                 |
-| Genomics Demultiplexing           | The process of separating individual samples from a multiplexed sequencing run for independent genetic analysis.                                                            |
-| Sequencing                        | The determination of the exact sequence of nucleotides (A, T, C, G) in DNA or RNA, essential for understanding genetic variation.                                           |
-| Plate                             | A laboratory tool holding multiple samples in an organized manner for experiments, typically referred to as a well-plate with varying well counts.                          |
-| Well-plate                        | A plate containing multiple wells or compartments, each capable of holding a sample for experimentation, available in formats like 96 or 384 wells.                         |
-| DNA, RNA, mRNA                    | DNA carries genetic instructions; RNA acts as a messenger for protein synthesis; mRNA is a type of RNA conveying genetic information from DNA to ribosomes.                 |
-| CEL-Seq2                          | A high-throughput method for single-cell RNA sequencing, enabling precise gene expression measurement in individual cells.                                                  |
-| FACS                              | A type of flow cytometry sorting cells based on fluorescence, used for cell counting, biomarker detection, and sorting.                                                     |
-| FCS file                          | The standard format for storing flow cytometry data, encapsulating information from flow cytometry experiments.                                                             |
-| ScPipe                            | Software for single-cell RNA sequencing data processing, emphasizing barcode demultiplexing, transcript mapping, and quality control.                                       |
-| FlowJo                            | Software for flow cytometry data analysis, facilitating the management and interpretation of complex datasets.                                                              |
-| Shiny                             | An R web application framework allowing for the development of interactive web apps directly from R, often for data analysis and visualization.                             |
-| Well barcode                      | A unique identifier assigned to each well in a well-plate, used for tracking and associating specific samples or reactions.                                                 |
-| Unique Molecular Identifier (UMI) | Short nucleotide sequences added to each molecule before amplification, enabling accurate quantification of the original molecules despite sequencing errors or PCR biases. |
-| Plate barcode                     | A unique code assigned to an entire plate, facilitating the tracking and management of all samples contained within that plate.                                             |
-| Minibulk                          | A method involving loading hundreds of cells into a single well as opposed to single-cell loading, enhancing cost-effectiveness and throughput for certain analyses.        |
+### Fundamental Concepts
+
+| Term | Definition |
+|:------|:------------|
+| Genomics | The study of genomes, focusing on the structure, function, evolution, and mapping of all genetic material within an organism. |
+| Sequencing | Determining the precise order of nucleotides in a DNA or RNA sequence is crucial for understanding genetic variation. |
+| Multiplexing | Sequencing multiple genetic material samples simultaneously, each labelled for efficient post-sequencing analysis. |
+| Genomics Multiplexing | Applying multiplexing techniques to genomics to enhance the efficiency of sequencing multiple samples together. |
+| Genomics Demultiplexing | Separating and identifying individual samples after a multiplexed sequencing run for independent analysis. |
+
+### Molecular Biology
+
+| Term | Definition |
+|:------|:------------|
+| DNA, RNA, mRNA | DNA is the genetic blueprint; RNA translates DNA messages; mRNA carries specific gene information from DNA for protein synthesis. |
+| Unique Molecular Identifier (UMI) | Short sequences added to each DNA molecule before amplification to precisely quantify original molecules and correct sequencing errors. |
+| Proteins | Complex molecules made of amino acids, essential for performing vital cellular functions. |
+| Primer Index | A unique sequence of DNA added to a sample before sequencing, allowing for the identification and differentiation of samples in a multiplexed experiment. |
+
+### Laboratory Techniques & Tools
+
+| Term | Definition |
+|:------|:------------|
+| CEL-Seq2 | A method for single-cell RNA sequencing that precisely measures gene expression in individual cells. |
+| FACS (Fluorescence-Activated Cell Sorting) | A specialised flow cytometry technique for sorting cells based on their fluorescence characteristics. |
+| Well | A single compartment or space in a well-plate used to hold samples for experiments. |
+| Well-plate | A plate with multiple "wells" used in labs to hold samples for various experiments, available in configurations like 96 or 384 wells. |
+| Well barcode | A unique code for each well in a well plate, allowing for the tracking of specific samples or reactions. |
+| Plate barcode | A unique identifier for an entire plate, facilitating the management of all contained samples. |
+| Minibulk | A method where hundreds of cells, instead of just one, are loaded into a well to increase efficiency and reduce costs. |
+
+
+### Data Analysis & Software
+
+| Term | Definition |
+|:------|:------------|
+| FCS file | A file format for storing flow cytometry data, encompassing information from such experiments. |
+| FlowJo | A software application used to analyse flow cytometry data, aiding in managing and interpreting complex datasets. |
+| ScPipe | A software package for processing single-cell RNA sequencing data, focusing on demultiplexing, mapping, and quality control. |
+| Shiny | A web application framework for R, used to build interactive web applications for data analysis and visualisation directly from R. |
+| FCSparser | A Python package used for reading and converting FCS files into CSV format, facilitating flow cytometry data analysis. |
+| Channel Values | The measured fluorescence intensity values for each cell or particle in a flow cytometry experiment are used to identify and quantify specific properties of the sample. |
