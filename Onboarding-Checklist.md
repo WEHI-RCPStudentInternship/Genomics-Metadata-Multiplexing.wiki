@@ -26,7 +26,7 @@ To get started with the GMM project, please familiarise yourself with the follow
    > Disambiguation: This [wiki](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki) refers to the [GMM Intern/Open Source Contributor codebase](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing) (SECONDARY codebase)
    - Marek Cmero's [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator) (PRIMARY codebase)
    - [FCS Test Data](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Data)
-   - 2023-2024 Summer Codebase Dependecy: [fcsparser (PyPI)](https://pypi.org/project/fcsparser/)
+   - [fcsparser (PyPI)](https://pypi.org/project/fcsparser/): a software dependency used by the 2023-2024 Summer intake
 
 ## Miscellaneous
 - [Flow Cytometry Basics](https://www.youtube.com/watch?v=ZSF6QFofUts) - YouTube
