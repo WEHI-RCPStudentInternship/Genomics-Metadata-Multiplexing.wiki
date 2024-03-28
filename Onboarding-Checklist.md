@@ -1,6 +1,6 @@
 To get started with the GMM project, please familiarise yourself with the following resources:
 1. [Intake Presentations](#intake-presentations)
-2. [WEHI Sharepoint](#wehi-sharepoint-resources)
+2. [WEHI Sharepoint](#wehi-sharepoint)
 3. [Codebase Essentials](#codebase-essentials)
 4. [Miscellaneous](#miscellaneous)
 
@@ -12,8 +12,6 @@ To get started with the GMM project, please familiarise yourself with the follow
 | 2023 S2 | [Video]() <br> [Slides]() | - Advanced web application development using Shiny/Python. <br> - Aimed to automate the merging of FCS files and primer index files based on channel values. <br> - Addressed the technical challenge of ensuring data integrity through precise file indexing. |
 | 2023-2024 Summer | [Video](https://wehieduau.sharepoint.com/:v:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/Final%20Presentation%20Summer%202023%202024%20GMM.mp4?csf=1&web=1&e=QWChPd) <br> [Slides](https://wehieduau.sharepoint.com/:p:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023%20-%202024%20Summer%20Technical%20Notes/Final%20Presentation.pptx?d=wcb4c4e99ea554a9485e22c62a45c5bac&csf=1&web=1&e=ZxcRQ4) <br> [Summary](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023%20-%202024%20Summer%20Technical%20Notes/Student%20Internship%20Program%20One%20Page%20Summary%20(Genomics%20Metadata%20Multiplexing).docx?d=w08cff4fd371543c6aa77bd7031746cbc&csf=1&web=1&e=t9j4WT) | - Showcased the user-friendly web application that simplifies raw FCS file handling. <br> - Demonstrated the application's capability to save researchers time by automating file processing and merging. <br> - Discussed plans for enhancing the application's features and improving accessibility for all researchers. |
 | 2024 S1 | [Video]() <br> [Slides]() | - Reorganise documentation & provide missing explanations to directories with no README.md <br> - Set up testing infrastructure for code to be deployed <br> - Explore methods for deploying FCS web application onto WEHI servers |
-
-
 
 ## WEHI Sharepoint
    > Login to WEHI Sharepoint required
