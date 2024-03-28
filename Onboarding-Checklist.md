@@ -2,7 +2,7 @@ To get started with the GMM project, please familiarise yourself with the follow
 1. [Intake Presentations](#intake-presentations)
 2. [WEHI Sharepoint](#wehi-sharepoint)
 3. [Codebase Essentials](#codebase-essentials)
-4. [Miscellaneous](#miscellaneous)
+4. [GMM Concepts](#gmm-concepts)
 
 ## Intake Presentations
 | Intake | Presentations | Key Takeaways |
@@ -26,8 +26,9 @@ To get started with the GMM project, please familiarise yourself with the follow
    - [FCS Test Data](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Data): used to test Marek Cmero's codebase against this codebase
    - [fcsparser (PyPI)](https://pypi.org/project/fcsparser/): a software dependency used by the 2023-2024 Summer intake
 
-## Miscellaneous
-- [GMM Dictionary](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Dictionary) (authored by 2024 SM1)
+## GMM Concepts
+- [GMM Dictionary](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Dictionary) (authored by 2024 SM1): A comprehensive list of definitions to help onboarders learn about the project
+- [GMM Domain Overview](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Overview-of-Domain): Explains the objectives, & benefits of this project
 - [Flow Cytometry Basics](https://www.youtube.com/watch?v=ZSF6QFofUts) - YouTube
 
 
