@@ -27,6 +27,7 @@ To get started with the GMM project, please familiarise yourself with the follow
    - [fcsparser (PyPI)](https://pypi.org/project/fcsparser/): a software dependency used by the 2023-2024 Summer intake
 
 ## Miscellaneous
+- [GMM Dictionary](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Dictionary) (authored by 2024 SM1)
 - [Flow Cytometry Basics](https://www.youtube.com/watch?v=ZSF6QFofUts) - YouTube
 
 
