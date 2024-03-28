@@ -44,4 +44,4 @@ For more information, please visit the [Onboarding Checklist](https://github.com
    - [GMM GitHub Repo](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing)
    - [Shiny App for R and Python](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/Shiny-app/) and [Recorded Demo](https://wehieduau.sharepoint.com/:f:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023%20-%202024%20Summer%20Technical%20Notes/Shiny%20web?csf=1&web=1&e=rDSJiv)
    - [FCS Test Data](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Data)
-   - [celseq-sample-sheet-generator by Marek Cmero](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator)
+   - [celseq-sample-sheet-generator by Marek Cmero](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator) (PRIMARY codebase)
