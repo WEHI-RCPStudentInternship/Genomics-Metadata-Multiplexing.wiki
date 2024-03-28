@@ -6,7 +6,8 @@ The GMM project at WEHI aims to transform the handling and analysis of flow cyto
 
 The GMM project's workflow is centred around streamlining the conversion and merging flow cytometry data (.fcs files) into analysis-ready formats. Key to this process is the [GMM Workflow Diagram Ver 3.0](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/files/13985195/GMM.Workflow.Diagram.Ver.3.0.pdf), which provides a comprehensive overview of the project's stages.
 
-For more information, please visit [Genomics Metadata Multiplexing Student Interns Project](https://wehi-researchcomputing.github.io/students-genomics-metadata.html) and [Overview of Domain](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Overview-of-Domain) page.
+For more information, please visit 
+[Genomics Metadata Multiplexing Student Interns Project](https://wehi-researchcomputing.github.io/student-genomics-metadata.html) and [Overview of Domain](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Overview-of-Domain) page.
 
 ## Current Objectives
 
