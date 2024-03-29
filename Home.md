@@ -1,3 +1,9 @@
+This wiki page contains the following contents:
+1. [Overview](#overview)
+2. [Sister Repository](#sister-repository)
+3. [Current Objectives](#current-objectives)
+4. [Essential Wiki Pages](#essential-wiki-pages)
+
 ## Overview
 
 Welcome to the Genomics-Metadata-Multiplexing (GMM) Wiki.
@@ -30,7 +36,7 @@ Upon completion of testing, all interns & open source contributors are instructe
 - [ ] 3. Test & report the output of this & Marek Cmero's codebase
 - [ ] 4. Deploy Marek Cmero's codebase
 
-## Wiki Pages:
+## Essential Wiki Pages
 1. [Onboarding Checklist](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Onboarding-Checklist): a collection of resources that WEHI research software engineer interns & contributors MUST familiarise themselves with before contributing to the project
 2. [Overview of the Domain](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Overview-of-Domain): Gives a high level overview of the project's purpose, benefits & intended outcome
 3. [Dictionary](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Dictionary): A collection of GMM jargon to help familiarise oneself with the project
