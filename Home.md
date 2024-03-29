@@ -5,7 +5,8 @@ This wiki page contains the following contents:
 2. [Sister Repository](#sister-repository)
 3. [Current Objectives](#current-objectives)
 4. [Essential Wiki Pages](#essential-wiki-pages)
-5. [Miscellaneous](#miscellaneous)
+
+If needed, please consult the offical GMM's [WEHI Research Computing Platform](https://wehi-researchcomputing.github.io/student-genomics-metadata.html) & [FAQ](https://wehi-researchcomputing.github.io/faq) pages.
 
 ## Overview
 
@@ -42,7 +43,3 @@ Upon completion of testing, all interns & open source contributors are instructe
 2. [Overview of the Domain](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Overview-of-Domain): Gives a high level overview of the project's purpose, benefits & intended outcome
 3. [Dictionary](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Dictionary): A collection of GMM jargon to help familiarise oneself with the project
 4. [Contributors](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Contributors): A list of people who were or currently involved in the project
-
-## Miscellaneous
-- The GMM's [WEHI Research Computing Platform](https://wehi-researchcomputing.github.io/student-genomics-metadata.html) page
-- [FAQ](https://wehi-researchcomputing.github.io/faq) for WEHI research software engineer interns & contributors
