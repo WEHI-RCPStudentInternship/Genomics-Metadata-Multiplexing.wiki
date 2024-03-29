@@ -1,23 +1,34 @@
-# Welcome to the Genomics-Metadata-Multiplexing (GMM) Wiki
-
 ## Overview
+
+Welcome to the Genomics-Metadata-Multiplexing (GMM) Wiki.
 
 The GMM project at WEHI is tasked with automating processes within the [CEL-Seq2 workflow](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/files/13985195/GMM.Workflow.Diagram.Ver.3.0.pdf) via web applications. CEL-Seq2 is a single-cell RNA sequencing protocol used by researchers at WEHI.
 
 Within the CEL-Seq2 workflow, there exists a step known as cell sorting. WEHI uses Fluorescent Activated Cell Sorting (FACS), an application of [flow cytometry](https://www.youtube.com/watch?v=ZSF6QFofUts&ab_channel=Henrik%27sLab), via a machine that both sorts the cells & records flow cytometry metadata in the form of FCS (Flow Cytometry Standard) files. These FCS files are then analysed through an application called [FlowJo](https://www.flowjo.com/).
 
-These FCS files are then MANUALLY combined with a Index Primer file/spreadsheet (prepared several days before the FACS process by researchers) to produce an experiment spreadsheet. The experiment spreadsheet & the sorted samples are then used in the next step of the CEL-Seq2 workflow.
+These FCS files are then **MANUALLY** combined with a Index Primer file/spreadsheet (prepared several days before the FACS process by researchers) to produce an experiment spreadsheet. The experiment spreadsheet & the sorted samples are then used in the next step of the CEL-Seq2 workflow.
 
-The GMM project aims to implement a web application that AUTOMATES the aforementioned merge process between FCS files & the Index Primer file/spreadsheet. This web application is then deployed onto WEHI servers via R Shiny or Ondemand for researchers to use anytime.
+The GMM project aims to implement a web application that **AUTOMATES** the aforementioned merge process between FCS files & the Index Primer file/spreadsheet. This web application is then deployed onto WEHI servers via R Shiny or Ondemand for researchers to use anytime.
 
 For more information on the project's implementation, benefits & intended outcome, please visit the [Overview of Domain](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Overview-of-Domain) wiki page.
 
-## Current Objectives
+> NOTE: This repository was developed by WEHI's research software engineer interns & open source contributors.
 
-The project's transition to Shiny/R aims to:
-- **Leverage R's Rich Ecosystem**: Utilize the extensive packages and tools available in R for statistical analysis and visualisation.
-- **Enhance User Experience**: Improve the web application's interface and functionality, making it more intuitive for researchers.
-- **Streamline Development**: Simplify the codebase and maintenance by leveraging the native R support in Shiny.
+## Sister Repository
+
+Another repository, [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator), was concurrently developed by Marek Cmero, a Senior Research Officer at WEHI.
+
+> Due to shift in the GMM project's vision, Marek Cmero's repository will serve as the **PRIMARY** codebase for developing and deploying the web application onto WEHI servers.
+
+This repository exists as **testbed** for comparing the output of Marek Cmero's FCS merge application. 
+
+Upon completion of testing, all interns & open source contributors are instructed to continue the deployment process on Marek Cmero's repository under the ```gmm``` branch.
+
+## Current Objectives
+- [ ] 1. Gather FCS testing files & add appropriate README.md files within the ```Data``` directory in this codebase
+- [ ] 2. Set up testing infrastructure
+- [ ] 3. Test & report the output of this & Marek Cmero's codebase
+- [ ] 4. Deploy Marek Cmero's codebase
 
 ## Wiki Pages:
 1. [Onboarding Checklist](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Onboarding-Checklist): a collection of resources that WEHI research software engineer interns & contributors MUST familiarise themselves with before contributing to the project
