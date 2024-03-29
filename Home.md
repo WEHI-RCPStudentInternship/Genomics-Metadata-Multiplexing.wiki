@@ -6,13 +6,13 @@ This wiki page contains the following contents:
 3. [Current Objectives](#current-objectives)
 4. [Essential Wiki Pages](#essential-wiki-pages)
 
-If needed, please consult the offical GMM's [WEHI Research Computing Platform](https://wehi-researchcomputing.github.io/student-genomics-metadata.html) & [FAQ](https://wehi-researchcomputing.github.io/faq) pages.
+If needed, please consult the official GMM's [WEHI Research Computing Platform](https://wehi-researchcomputing.github.io/student-genomics-metadata.html) & [FAQ](https://wehi-researchcomputing.github.io/faq) pages.
 
 ## Overview
 
 The GMM project at WEHI is tasked with automating processes within the [CEL-Seq2 workflow](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/files/13985195/GMM.Workflow.Diagram.Ver.3.0.pdf) via web applications. CEL-Seq2 is a single-cell RNA sequencing protocol used by researchers at WEHI.
 
-Within the CEL-Seq2 workflow, there exists a step known as cell sorting. WEHI uses Fluorescent Activated Cell Sorting (FACS), an application of [flow cytometry](https://www.youtube.com/watch?v=ZSF6QFofUts&ab_channel=Henrik%27sLab), via a machine that both sorts the cells & records flow cytometry metadata in the form of FCS (Flow Cytometry Standard) files. These FCS files are then analysed through an application called [FlowJo](https://www.flowjo.com/).
+Within the CEL-Seq2 workflow, there exists a step known as cell sorting. WEHI uses Fluorescent Activated Cell Sorting (FACS), an application of [flow cytometry](https://www.youtube.com/watch?v=ZSF6QFofUts&ab_channel=Henrik%27sLab), via a machine that both sorts the cells & records flow cytometry metadata in the form of FCS (Flow Cytometry Standard) files. The FCS files are then analysed & processed through an application called [FlowJo](https://www.flowjo.com/).
 
 These FCS files are then **MANUALLY** combined with a Index Primer file/spreadsheet (prepared several days before the FACS process by researchers) to produce an experiment spreadsheet. The experiment spreadsheet & the sorted samples are then used in the next step of the CEL-Seq2 workflow.
 
@@ -35,8 +35,8 @@ Upon completion of testing, all interns & open source contributors are instructe
 ## Current Objectives
 - [ ] 1. Gather FCS testing files & add appropriate README.md files within the ```Data``` directory in this codebase
 - [ ] 2. Set up testing infrastructure
-- [ ] 3. Test & report the output of this & Marek Cmero's codebase
-- [ ] 4. Deploy Marek Cmero's codebase
+- [ ] 3. Test & report the output of this & Marek Cmero's web application
+- [ ] 4. Deploy Marek Cmero's web application onto WEHI's server
 
 ## Essential Wiki Pages
 1. [Onboarding Checklist](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Onboarding-Checklist): a collection of resources that WEHI research software engineer interns & contributors MUST familiarise themselves with before contributing to the project
