@@ -7,7 +7,7 @@ To get started with the GMM project, please familiarise yourself with the follow
 ## GMM Concepts
 - [GMM Dictionary](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Dictionary) (authored by 2024 SM1): A comprehensive list of definitions to help on-boarders learn about the project while watching past presentations
 - [GMM Domain Overview](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Overview-of-Domain): Explains the objectives, & benefits of this project
-- [Flow Cytometry Basics](https://www.youtube.com/watch?v=ZSF6QFofUts) - YouTube
+- [Flow Cytometry Basics](https://www.youtube.com/watch?v=ZSF6QFofUts): Important as FACS is an application of flow cytometry
 
 ## Intake Presentations
 | Intake | Presentations | Key Takeaways |
