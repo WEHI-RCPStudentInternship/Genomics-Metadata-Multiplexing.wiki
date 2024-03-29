@@ -1,3 +1,5 @@
+Welcome to the Genomics-Metadata-Multiplexing (GMM) wiki.
+
 This wiki page contains the following contents:
 1. [Overview](#overview)
 2. [Sister Repository](#sister-repository)
@@ -5,8 +7,6 @@ This wiki page contains the following contents:
 4. [Essential Wiki Pages](#essential-wiki-pages)
 
 ## Overview
-
-Welcome to the Genomics-Metadata-Multiplexing (GMM) Wiki.
 
 The GMM project at WEHI is tasked with automating processes within the [CEL-Seq2 workflow](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/files/13985195/GMM.Workflow.Diagram.Ver.3.0.pdf) via web applications. CEL-Seq2 is a single-cell RNA sequencing protocol used by researchers at WEHI.
 
