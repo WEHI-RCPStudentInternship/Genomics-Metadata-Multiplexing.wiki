@@ -15,3 +15,9 @@ The project's transition to Shiny/R aims to:
 - **Leverage R's Rich Ecosystem**: Utilize the extensive packages and tools available in R for statistical analysis and visualisation.
 - **Enhance User Experience**: Improve the web application's interface and functionality, making it more intuitive for researchers.
 - **Streamline Development**: Simplify the codebase and maintenance by leveraging the native R support in Shiny.
+
+## Wiki Contents:
+1. [Onboarding Checklist](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Onboarding-Checklist): a collection of resources that WEHI research software engineer interns & contributors MUST familiarise themselves with before contributing to the project
+2. [Overview of the Domain](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Overview-of-Domain): Gives a high level overview of the project's purpose, benefits & intended outcome
+3. [Dictionary](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Dictionary): A collection of GMM jargon to help familiarise oneself with the project
+4. [Contributors](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Contributors): A list of people who were or currently involved in the project
