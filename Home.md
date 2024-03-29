@@ -28,7 +28,7 @@ Another repository, [celseq-sample-sheet-generator](https://github.com/WEHIGenom
 
 > IMPORTANT: Due to shift in the GMM project's vision, Marek Cmero's repository will serve as the **PRIMARY** codebase for developing and deploying the web application onto WEHI servers.
 
-This repository exists as [**testbed**]() for comparing the output of Marek Cmero's FCS merge application. 
+This repository exists as [**testbed**](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure) for comparing the output of Marek Cmero's FCS merge application. 
 
 Upon completion of testing, all interns & open source contributors are instructed to continue the deployment process on Marek Cmero's repository under the [```gmm```]() branch.
 
@@ -42,4 +42,5 @@ Upon completion of testing, all interns & open source contributors are instructe
 1. [Onboarding Checklist](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Onboarding-Checklist): a collection of resources that WEHI research software engineer interns & contributors MUST familiarise themselves with before contributing to the project
 2. [Overview of the Domain](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Overview-of-Domain): Gives a high level overview of the project's purpose, benefits & intended outcome
 3. [Dictionary](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Dictionary): A collection of GMM jargon to help familiarise oneself with the project
-4. [Contributors](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Contributors): A list of people who were or currently involved in the project
+4. [Testing Infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure): Contains details about the logic used to compare this repository's & Marek Cmero's FCS merge application output, alongside the relevant findings
+5. [Contributors](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Contributors): A list of people who were or currently involved in the project
