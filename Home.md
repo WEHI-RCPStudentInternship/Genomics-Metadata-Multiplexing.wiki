@@ -25,7 +25,7 @@ For more information on the project's implementation, benefits & intended outcom
 
 Another repository, [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator), was concurrently developed by Marek Cmero, a Senior Research Officer at WEHI.
 
-> Due to shift in the GMM project's vision, Marek Cmero's repository will serve as the **PRIMARY** codebase for developing and deploying the web application onto WEHI servers.
+> IMPORTANT: Due to shift in the GMM project's vision, Marek Cmero's repository will serve as the **PRIMARY** codebase for developing and deploying the web application onto WEHI servers.
 
 This repository exists as [**testbed**]() for comparing the output of Marek Cmero's FCS merge application. 
 
@@ -45,5 +45,4 @@ Upon completion of testing, all interns & open source contributors are instructe
 
 ## Miscellaneous
 - The GMM's [WEHI Research Computing Platform](https://wehi-researchcomputing.github.io/student-genomics-metadata.html) page
-- [FAQ](https://wehi-researchcomputing.github.io/faq#what-happens-over-christmas--new-year--easter-period) for WEHI research software engineer interns & contributors
-
+- [FAQ](https://wehi-researchcomputing.github.io/faq) for WEHI research software engineer interns & contributors
