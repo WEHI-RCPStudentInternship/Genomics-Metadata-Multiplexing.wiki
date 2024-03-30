@@ -38,22 +38,22 @@ The aforementioned merge process was a point for automation raised by the 2023 S
 
 The GMM project aims to implement a web application that **AUTOMATES** the aforementioned merge process between FCS files & the Index Primer file/spreadsheet. This web application is to then be deployed onto WEHI servers via R Shiny or Ondemand for researchers to use anytime.
 
-### Objectives
-- **Efficient Processing**: Automate the conversion of raw FCS files into analysis-ready formats through advanced algorithms
-- **Seamless Merging**: Provide an intuitive interface to merge FCS files with varying metadata, ensuring easy data integration
-- **User-Friendly Platform**: Create an accessible Web Application for uploading, processing, and merging files
-- **Metadata Management**: Enable researchers to edit metadata attributes to align with analysis needs
-
-### Deliverables
+### Features
 - **File Processing**: Automatic processing of uploaded FCS files for quick merging
 - **Merging Interface**: Intuitive tools for selecting files, specifying merging parameters, and initiating the process
 - **Export and Sharing**: Options to export merged data in various formats and share with collaborators
+- **Metadata Management**: Enable researchers to edit metadata attributes to align with analysis needs
+- **WEHI Accessibility**: Application should be available on WEHI servers for researcher use
 
 ### Benefits
 - **Time Savings**: Researchers save significant time on data preparation and merging tasks
 - **Collaboration**: Enhanced collaboration through easy data sharing and exchange
 - **Accuracy**: Automated processes and validation ensure precise results
 - **User-Friendly**: The application caters to researchers with varying technical skills
+
+### Developer Notes:
+- Web application should be modular toeasily accommodate future CEL-Seq2 automations
+- Need to consider adding a page for video examples of how to use UI
 
 ## 1st Implementation
 
