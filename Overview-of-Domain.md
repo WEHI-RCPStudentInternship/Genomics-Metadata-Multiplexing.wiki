@@ -1,8 +1,8 @@
 This wiki page contains the following contents:
 1. [Project Context](#project-context): Why the GMM project exists & automating a section of FACS within the CEL-Seq2 workflow 
 2. [Web Application](#web-application): Overall goals of the FCS & Index primer merge application
-3. [2023 SM1 Implementation](#2023-sm1-implmentation): Contributions from the 3rd GMM intake
-4. [2023-2024 Summer Implementation](#2023-2024-summer-implmentation): Contributions from the 4th GMM Intake
+3. [1st Implementation](#1st-implmentation): Contributions from the 2023 SM2 intake
+4. [2nd Implementation](#2nd-implementation): Contributions from the 2023-2024 Summer Intake
 5. [The Future Of This Repository](#the-future-of-this-repository): Why this repository will not be deployed & it's new purpose as a testbed
 
 ## Project Context
@@ -55,13 +55,14 @@ The GMM project aims to implement a web application that **AUTOMATES** the afore
 - **Accuracy**: Automated processes and validation ensure precise results
 - **User-Friendly**: The application caters to researchers with varying technical skills
 
-## 2023 SM1 Implementation
+## 1st Implementation
+
+> NOTE: Developed by the 2023 SM2 intake
 
 
+## 2nd Implementation
 
-## 2023-2024 Summer Implementation
-
-
+> NOTE: Developed by the 2023-2024 Summer intake under the [Shiny-app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Shiny-app) directory
 
 ## The Future Of This Repository
 
