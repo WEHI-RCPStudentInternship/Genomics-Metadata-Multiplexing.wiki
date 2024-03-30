@@ -19,8 +19,9 @@ There exists a specific method of sequencing called CEL-Seq2. ```CEL-Seq2``` is 
 
 CEL-Seq2 consists of the following steps:
 
+<img alt="Diagram of CEL-Seq2 steps" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/cel-seq2-steps.png">
 
-For a more detailed explanation of the individual steps of the workflow, please consult the [2023 SM1 intake's presentation]() and their [CEL-Seq2 workflow diagram]().
+For a more detailed explanation of the individual steps of the workflow, please consult the [2023 SM1 intake's presentation](https://wehieduau.sharepoint.com/:v:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/FInal%20Presentation%20-%20Semester%201%202023%20-%20Genomics%20Metadata%20Multiplexing%20-%20Ian%20Lee,%20Junwei%20Liang,%20Jiayuan%20Liu-20230629_140435-Meeting%20Recording.mp4?csf=1&web=1&e=IrA3jC&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) and their [CEL-Seq2 workflow diagram](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/files/13985195/GMM.Workflow.Diagram.Ver.3.0.pdf).
 
 The GMM project exists to identify which parts of the CEL-Seq2 workflow can be automated via software applications. There is a particular focus to **AUTOMATE** manual processes that are both error prone & take a considerable amount of time to do. The 2022 SM1 intake for example, worked on creating a voice assistant that would help researchers create primer index files.
 
@@ -31,6 +32,8 @@ The current goal involves automating a step within the FACS stage. See below.
 WEHI uses Fluorescent Activated Cell Sorting (FACS), an application of [flow cytometry](https://www.youtube.com/watch?v=ZSF6QFofUts&ab_channel=Henrik%27sLab), via a machine that both sorts the cells & records flow cytometry metadata in the form of FCS (Flow Cytometry Standard) files. The FCS files are then analysed & processed through an application called [FlowJo](https://www.flowjo.com/).
 
 These FCS files are then **MANUALLY** combined with a Index Primer file/spreadsheet (prepared several days before the FACS process by researchers) to produce an experiment spreadsheet. The experiment spreadsheet & the sorted samples are then used in the next step of the CEL-Seq2 workflow.
+
+<img width="680" alt="Diagram of FACS workflow" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/facs-workflow.png">
 
 The aforementioned merge process was a point for automation raised by the 2023 SM1 intake. Errors in this process can result in dubious downstream analysis results and sacrifice of efficiency.
 
