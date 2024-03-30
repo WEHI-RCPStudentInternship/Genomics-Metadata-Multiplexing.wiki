@@ -1,10 +1,10 @@
 Welcome to the Genomics-Metadata-Multiplexing (GMM) wiki.
 
 This wiki page contains the following contents:
-1. [Overview](#overview)
-2. [Sister Repository](#sister-repository)
-3. [Current Objectives](#current-objectives)
-4. [Essential Wiki Pages](#essential-wiki-pages)
+1. [Overview](#overview): A brief explanation on the context of this project
+2. [Sister Repository](#sister-repository): The repository to be deployed to WEHI servers
+3. [Current Objectives](#current-objectives): A list of the remaining tasks
+4. [Essential Wiki Pages](#essential-wiki-pages): The other **must read** wiki pages
 
 If needed, please consult the official GMM's [WEHI Research Computing Platform](https://wehi-researchcomputing.github.io/student-genomics-metadata.html) & [FAQ](https://wehi-researchcomputing.github.io/faq) pages.
 
