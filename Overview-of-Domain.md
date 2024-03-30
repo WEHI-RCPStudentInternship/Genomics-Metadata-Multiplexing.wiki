@@ -41,7 +41,7 @@ The aforementioned merge process was a point for automation raised by the 2023 S
 
 The GMM project aims to implement a web application that **AUTOMATES** the aforementioned merge process between FCS files & the Index Primer file/spreadsheet. This web application is to then be deployed onto WEHI servers via R Shiny or Ondemand for researchers to use anytime.
 
-<img width="620" alt="Diagram of the FCS merge process" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/fcs-index-primer-merge.png">
+<img width="300" alt="Diagram of the FCS merge process" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/fcs-index-primer-merge.png">
 
 ### Features
 - **File Processing**: Automatic processing of uploaded FCS files for quick merging
@@ -63,11 +63,11 @@ The GMM project aims to implement a web application that **AUTOMATES** the afore
 
 ### 1st Implementation (fcs-log)
 - > NOTE: Developed by the 2023 SM2 intake under the [fcs-log]() directory
-- For more information (description, features, & limitations) see [FCSLOG wiki page]() 
+- For more information (description, features, & limitations) see [FCSLOG wiki page](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/FCSLOG) 
 
 ### 2nd Implementation (Shiny-app)
 - > NOTE: Developed by the 2023-2024 Summer intake under the [Shiny-app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Shiny-app) directory
-- For more information (description, features, & limitations) see [Shiny App wiki page]()
+- For more information (description, features, & limitations) see [Shiny App wiki page](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Shiny%E2%80%90app)
 
 ## The Future Of This Repository
 
