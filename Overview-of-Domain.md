@@ -57,6 +57,7 @@ The GMM project aims to implement a web application that **AUTOMATES** the afore
 ### Developer Notes:
 - Web application should be modular toeasily accommodate future CEL-Seq2 automations
 - Need to consider adding a page for video examples of how to use UI
+- WEHI servers are only capable of running full stack R Shiny code (i.e. backend cannot make calls to Python libraries)
 
 ## 1st Implementation
 
