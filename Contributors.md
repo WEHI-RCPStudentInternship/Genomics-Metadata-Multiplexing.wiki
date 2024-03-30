@@ -21,9 +21,9 @@
 | 2023 Semester 2 | Junwei Liang | junwliang1@student.unimelb.edu.au |
 | 2023 Semester 2 | Nguyen Linh Dan Le | nguyenlinhda@student.unimelb.edu.au |
 | 2023 Semester 2 | Aurora Zhou |  |
-| 2024 Winter | Gloria Huang |  |
-| 2024 Winter | Nandi Ruan | nandir@student.unimelb.edu.au |
-| 2024 Winter | James Putradi |  |
+| 2023-2024 Summer | Gloria Huang |  |
+| 2023-2024 Summer | Nandi Ruan | nandir@student.unimelb.edu.au |
+| 2023-2024 Summer | James Putradi |  |
 | 2024 Semester 1 | Sijia Zeng | zengsz@unimelb.edu.au |
 | 2024 Semester 1 | Jude Thaddeau Data | jdata@student.unimelb.edu.au |
 | 2024 Semester 1 | Sunchuangyu Huang | sunchuangyuh@student.unimelb.edu.au |
