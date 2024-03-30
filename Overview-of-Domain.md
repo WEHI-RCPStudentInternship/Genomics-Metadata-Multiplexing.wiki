@@ -1,3 +1,23 @@
+This wiki page contains the following contents:
+1. [Project Context](#project-context): Why the GMM project exists & automating a section of FACS within the CEL-Seq2 workflow 
+2. [Web Application](#web-application): Overall goals of the FCS & Index primer merge application
+3. [2023 SM1 Implementation](#2023-sm1-implmentation): Contributions from the 3rd GMM intake
+4. [2023-2024 Summer Implementation](#2023-2024-summer-implmentation): Contributions from the 4th GMM Intake
+5. [The Future Of This Repository](#the-future-of-this-repository): Why this repository will not be deployed & it's new purpose as a testbed
+
+## Project Context
+### Study of Genomics
+
+
+### CEL-Seq2 Workflow
+
+
+### Cell Isolation
+
+
+
+
+
 
 ## **GMM Workflow**
 
