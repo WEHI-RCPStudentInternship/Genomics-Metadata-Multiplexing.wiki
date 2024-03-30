@@ -6,18 +6,28 @@ This wiki page contains the following contents:
 5. [The Future Of This Repository](#the-future-of-this-repository): Why this repository will not be deployed & it's new purpose as a testbed
 
 ## Project Context
+
 ### Genomics & Sequencing
+
 ```Genomics``` is the study of genomes, focusing on the structure, function, evolution, and mapping of all genetic material within an organism. ```Sequencing``` involves determining the precise order of nucleotides in a DNA or RNA sequence. It is the exact sequence of these nucleotides that determines gene expression and therefore, the set of traits that define an organism. 
 
 Sequencing has a variety of applications, researchers for example can use sequencing data to identify a set of ordered nucleotides that may cause cancer or disease. Thereafter, development for treatments and cures may then follow.
 
 There exists a specific method of sequencing called CEL-Seq2. ```CEL-Seq2``` is a single-cell RNA sequencing protocol used by WEHI researchers & serves as the **FOCUS** for the GMM project.
 
-
 ### CEL-Seq2 Workflow
 
+CEL-Seq2 consists of the following steps:
+
+
+For a more detailed explanation of the individual steps of the workflow, please consult the [2023 SM1 intake's presentation]() and their [CEL-Seq2 workflow diagram]().
+
+The GMM project exists to identify which parts of the CEL-Seq2 workflow can be automated via software applications. There is a particular focus to **AUTOMATE** manual processes that are both error prone & take a considerable amount of time to do. The 2022 SM1 intake for example, worked on creating a voice assistant that would help researchers create primer index files.
+
+The current goal involves automating a step within the FACS stage. See below.
 
 ### Cell Isolation (FACS)
+
 
 
 ## Web Application
