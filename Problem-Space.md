@@ -41,7 +41,7 @@ The GMM project aims to implement a web application that **AUTOMATES** the afore
 
 <img width="300" alt="Diagram of the FCS merge process" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/fcs-index-primer-merge.png">
 
-### Features
+### Software Requirements
 - **File Processing**: Automatic processing of uploaded FCS files for quick merging
 - **Merging Interface**: Intuitive tools for selecting files, specifying merging parameters, and initiating the process
 - **Export and Sharing**: Options to export merged data in various formats and share with collaborators
