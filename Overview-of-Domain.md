@@ -71,3 +71,13 @@ The GMM project aims to implement a web application that **AUTOMATES** the afore
 
 ## The Future Of This Repository
 
+Another repository, [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator) written in  Python/Flask, was concurrently developed by Marek Cmero, a Senior Research Officer at WEHI. The codebase supports 3 operations being:
+1. Plate to layout spreadsheet: generates an index primer file based off a template spreadsheet
+2. Collate FCS Files: Combines all FCS files into one for operation 3
+3. Merge data into spreadsheet: Merges the collated FCS files with the index primer file
+
+Unlike Marek Cmero's celseq-sample-sheet-generator repository, [fcs-log]() only supports operations 2 & 3 with [questionable accuracy](), while [Shiny-app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Shiny-app) only supports operation 2 with a more robust method than the former. For this reason, it was decided that Marek Cmero's application will serve as the **PRIMARY** codebase for both **DEVELOPMENT** & **DEPLOYMENT** onto WEHI servers.
+
+Before deployment however, celseq-sample-sheet-generator needs to be extensively tested. To do this, the outputs of Shiny-app and celseq-sample-sheet-generator will be tested against each other to verify the integrity of the sample-sheet-generator codebase.
+
+For more information on testing, please visit the [Testing Infrastructure wiki page](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure).
