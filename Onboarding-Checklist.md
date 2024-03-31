@@ -5,8 +5,8 @@ To get started with the GMM project, please familiarise yourself with the follow
 4. [Codebase Essentials](#codebase-essentials)
 
 ## GMM Concepts
-- [GMM Dictionary](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Dictionary) (authored by 2024 SM1): A comprehensive list of definitions to help on-boarders learn about the project while watching past presentations
-- [GMM Domain Overview](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Overview-of-Domain): Explains the objectives, & benefits of this project
+- [Dictionary](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Dictionary) (authored by 2024 SM1): A comprehensive list of definitions to help on-boarders learn about the project while watching past presentations
+- [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space): Explains the project context, objectives & future of this repository
 - [Flow Cytometry Basics](https://www.youtube.com/watch?v=ZSF6QFofUts): Important as FACS is an application of flow cytometry
 
 ## Intake Presentations
@@ -27,6 +27,6 @@ To get started with the GMM project, please familiarise yourself with the follow
 
 ## Codebase Essentials
    - Marek Cmero's [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator) (PRIMARY codebase)
-      - > NOTE: The [Genemoics-Metadata-Multiplexing](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing) repository is the SECONDARY codebase
+      - > NOTE: The [Genemoics-Metadata-Multiplexing](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing) repository is the **SECONDARY** codebase
    - [FCS Test Data](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Data): used to test BOTH this repository's & Marek Cmero's web application for output comparison
    - [fcsparser (PyPI)](https://pypi.org/project/fcsparser/): a software dependency used by the 2023-2024 Summer intake
