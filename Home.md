@@ -28,9 +28,11 @@ Another repository, [celseq-sample-sheet-generator](https://github.com/WEHIGenom
 
 > IMPORTANT: Due to shift in the GMM project's vision, Marek Cmero's repository will serve as the **PRIMARY** codebase for developing and deploying the web application onto WEHI servers. To understand why, please read [The Future Of This Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#the-future-of-this-repository) section within the Problem Space wiki page.
 
-This repository exists as [**testbed**](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure) for comparing the output of Marek Cmero's FCS merge application. 
+This repository exists as [**testbed**](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure) for comparing the output of Marek Cmero's FCS merge application.
 
 Upon completion of testing, all interns & open source contributors are instructed to continue the deployment process on Marek Cmero's repository under the [```gmm```]() branch.
+
+For more information, visit the [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository) wiki page.
 
 ## Current Objectives
 - [ ] 1. Gather FCS testing files & add appropriate README.md files within the ```Data``` directory in this codebase
@@ -44,6 +46,6 @@ Upon completion of testing, all interns & open source contributors are instructe
 3. [Dictionary](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Dictionary): A collection of GMM jargon to help familiarise oneself with the project
 4. [FCSLOG](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/FCSLOG): Documentation for 1st attempt of the web application developed by the 2023 SM2 Intake
 5. [Shiny-app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Shiny%E2%80%90app): Documentation for 2nd attempt of the web application developed by the 2023-2024 Summer Intake
-8. [Sister Repository](): Information about the web application's features
+8. [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository): Information about the web application's features
 7. [Testing Infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure): Contains details about the logic used to compare this repository's & Marek Cmero's FCS merge application output, alongside the relevant findings
 8. [Contributors](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Contributors): A list of people who were or currently involved in the project
