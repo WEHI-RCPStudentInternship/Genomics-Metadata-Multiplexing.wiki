@@ -10,6 +10,7 @@ To get started with the GMM project, please familiarise yourself with the follow
 - [Flow Cytometry Basics](https://www.youtube.com/watch?v=ZSF6QFofUts): Important as FACS is an application of flow cytometry
 
 ## Intake Presentations
+A complete overview of the contributions of past intakes.
 | Intake | Presentations | Key Takeaways |
 |:--------|:--------|:---------------|
 | 2022 SM2 | [Video](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/_layouts/15/stream.aspx?id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2FGenomics%20Metadata%20Multiplexing%2F2022%20Semester%202%20%20Technical%20Notes%2FRecordings%2FStudent%20Presentation%2FSemester%20Summer%202022%2D2023%20Nan%2C%20Yujean%2C%20Luke%2C%20Christopher%20Student%20Presentations%2D20230309%5F120355%2DMeeting%20Recording%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview) <br> [Slides](https://wehieduau.sharepoint.com/:p:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2022%20Semester%202%20%20Technical%20Notes/Presentations/general%20presentation.pptx?d=w21df1fb16025419499e0b82385007d12&csf=1&web=1&e=DQPQiJ) | - Provided the first mockup of the CEL-Seq2 workflow with brief explanations <br> - Attempted to automate the recording of Index Primer files via voice assistant|
