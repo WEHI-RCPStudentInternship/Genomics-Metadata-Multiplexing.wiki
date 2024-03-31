@@ -3,6 +3,8 @@ To get started with the GMM project, please familiarise yourself with the follow
 2. [Intake Presentations](#intake-presentations)
 3. [WEHI Sharepoint](#wehi-sharepoint)
 4. [Codebase Essentials](#codebase-essentials)
+5. [Sister Repository](#sister-repository)
+6. [Viewing Raw FCS Files](#viewing-raw-fcs-files)
 
 ## GMM Concepts
 - [Dictionary](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Dictionary) (authored by 2024 SM1): A comprehensive list of definitions to help on-boarders learn about the project while watching past presentations
@@ -27,7 +29,16 @@ A complete overview of the contributions of past intakes.
    - Web Application (developed by 2023-2024 Summer): [Shiny for R codebase](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/Shiny-app/Shiny%20for%20R/app_R_final.R), [Shiny for R demo](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/_layouts/15/stream.aspx?id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2FGenomics%20Metadata%20Multiplexing%2F2023%2D2024%20Summer%20Technical%20Notes%2FShiny%20web%2FShiny%20for%20R%2Fapp%5FR%5Ffinal%2Emov&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview), [Shiny for Python codebase](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/Shiny-app/Shiny%20for%20Python/app_python_final.py) & [Shiny for Python demo](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/_layouts/15/stream.aspx?id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2FGenomics%20Metadata%20Multiplexing%2F2023%2D2024%20Summer%20Technical%20Notes%2FShiny%20web%2FShiny%20for%20Python%2Fapp%5Fpython%5Ffinal%2Emov&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
 
 ## Codebase Essentials
-   - Marek Cmero's [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator) (PRIMARY codebase)
-      - > NOTE: The [Genemoics-Metadata-Multiplexing](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing) repository is the **SECONDARY** codebase
+   - [fcs-log]() the 1st implementation developed by the 2023 SM2 intake
+      - View the [FCSLOG](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/FCSLOG) wiki page
+   - [Shiny-app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Shiny-app) the 2nd implementation developed by the 2023-2024 Summer intake
+      - View the [Shiny-app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Shiny%E2%80%90app) wiki page
    - [FCS Test Data](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Data): used to test BOTH this repository's & Marek Cmero's web application for output comparison
    - [fcsparser (PyPI)](https://pypi.org/project/fcsparser/): a software dependency used by the 2023-2024 Summer intake
+
+## Sister Repository
+   - Marek Cmero's [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator) (PRIMARY codebase)
+      - View the [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository) wiki page
+   - [This](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing) repository is the **SECONDARY** codebase
+
+## Viewing Raw FCS Files
