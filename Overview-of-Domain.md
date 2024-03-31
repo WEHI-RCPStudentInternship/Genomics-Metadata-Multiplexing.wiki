@@ -62,12 +62,12 @@ The GMM project aims to implement a web application that **AUTOMATES** the afore
 - WEHI servers are only capable of running full stack R Shiny code (i.e. backend cannot make calls to Python libraries)
 
 ### 1st Implementation (fcs-log)
-- > NOTE: Developed by the 2023 SM2 intake under the [fcs-log]() directory
-- For more information (description, features, & limitations) see [FCSLOG wiki page](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/FCSLOG) 
+- Developed by the 2023 SM2 intake under the [fcs-log]() directory
+- For more information (description, features, & limitations) see [FCSLOG](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/FCSLOG) wiki page
 
 ### 2nd Implementation (Shiny-app)
-- > NOTE: Developed by the 2023-2024 Summer intake under the [Shiny-app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Shiny-app) directory
-- For more information (description, features, & limitations) see [Shiny App wiki page](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Shiny%E2%80%90app)
+- Developed by the 2023-2024 Summer intake under the [Shiny-app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Shiny-app) directory
+- For more information (description, features, & limitations) see [Shiny App](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Shiny%E2%80%90app) wiki page
 
 ## The Future Of This Repository
 
@@ -80,4 +80,4 @@ Unlike Marek Cmero's celseq-sample-sheet-generator repository, [fcs-log]() only 
 
 Before deployment however, celseq-sample-sheet-generator needs to be extensively tested. To do this, the outputs of Shiny-app and celseq-sample-sheet-generator will be tested against each other to verify the integrity of the sample-sheet-generator codebase.
 
-For more information on testing, please visit the [Testing Infrastructure wiki page](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure).
+For more information on testing, please visit the [Testing Infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure) wiki page.
