@@ -6,7 +6,7 @@ This wiki page contains the following contents:
 5. [Backend](#backend)
 
 ## Description
-```FCSLOG``` is the official name of the 2023 SM2 intake's implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase can be found within the [fcs-log]() directory.
+```FCSLOG``` is the official name of the 2023 SM2 intake's implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase can be found within the [fcslog](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/fcslog) directory.
 
 This web application is capable of merging **FCS files** with their corresponding **Index Primer spreadsheets** to produce an **Flow Cytometry Experiment spreadsheet**. The Experiment spreadsheet is used during the Sequencing and demultiplexing steps. See the [CEL-Seq2 workflow diagram](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/files/13985195/GMM.Workflow.Diagram.Ver.3.0.pdf) for more information.
 
@@ -20,7 +20,7 @@ Useful resources related to this codebase:
 - Preview functionality for exporting files
 
 ## Architecture Overview
-<img alt="Overview of the application's architecture" src="">
+<img alt="Overview of the application's architecture" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/fcslog-architecture-overview.pdf">
 
 ## Frontend
 
