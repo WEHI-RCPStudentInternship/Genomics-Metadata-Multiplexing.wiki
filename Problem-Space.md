@@ -65,8 +65,8 @@ The GMM project aims to implement a web application that **AUTOMATES** the afore
 - Need to consider adding a page for video examples of how to use UI
 - WEHI servers are only capable of running full stack R Shiny code (i.e. backend cannot make calls to Python libraries)
 
-### 1st Implementation (fcs-log)
-- Developed by the 2023 SM2 intake under the [fcs-log]() directory
+### 1st Implementation (fcslog)
+- Developed by the 2023 SM2 intake under the [fcslog](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/fcslog) directory
 - For more information (description, features, & limitations) see [FCSLOG](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/FCSLOG) wiki page
 
 ### 2nd Implementation (Shiny-app)
@@ -86,7 +86,7 @@ Another repository, [celseq-sample-sheet-generator](https://github.com/WEHIGenom
 2. Collate FCS Files: Combines all FCS files into one for operation 3
 3. Merge data into spreadsheet: Merges the collated FCS files with the index primer file
 
-Unlike Marek Cmero's celseq-sample-sheet-generator repository, [fcs-log]() only supports operations 2 & 3 with [questionable accuracy](), while [Shiny-app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Shiny-app) only supports operation 2 with a more robust method than the former. It was decided that Marek Cmero's application will serve as the **PRIMARY** codebase for both **DEVELOPMENT** & **DEPLOYMENT** onto WEHI servers due to the additional operation(s) the applications provides over the intern implmentations.
+Unlike Marek Cmero's celseq-sample-sheet-generator repository, [fcslog](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/fcslog) only supports operations 2 & 3 with [questionable accuracy](), while [Shiny-app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Shiny-app) only supports operation 2 with a more robust method than the former. It was decided that Marek Cmero's application will serve as the **PRIMARY** codebase for both **DEVELOPMENT** & **DEPLOYMENT** onto WEHI servers due to the additional operation(s) the applications provides over the intern implmentations.
 
 Before deployment however, celseq-sample-sheet-generator needs to be extensively tested. To do this, the outputs of Shiny-app and celseq-sample-sheet-generator will be tested against each other to verify the integrity of the sample-sheet-generator codebase.
 
