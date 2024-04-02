@@ -4,7 +4,7 @@ This wiki page contains the following contents:
 3. [Input File Rules](#input-file-rules)
 4. [Automatic FCS and Index Primer Organisation](#automatic-fcs-and-index-primer-organisation)
 5. [Merge Mechanism](#merge-mechanism)
-6. [Frontend Web Design](#frontend-web-design)
+6. [Frontend Design](#frontend-design)
 
 ## Description
 ```FCSLOG``` is the official name of the 2023 SM2 intake's implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase can be found within the [fcs-log]() directory.
@@ -17,6 +17,9 @@ To view this intake's presentation, [click here](https://wehieduau.sharepoint.co
 - Outputs a Flow Cytometry Experiment Spreadsheet within a **minute**
 - Automatically records the FCS and Index Primer files used to make the Experiment spreadsheet
 - Preview functionality for exporting files
+
+## Architecture Overview
+
 
 ## Input File Rules
 - Requires at least 1 FCS file along with 1 corresponding Index Primer file
@@ -58,5 +61,5 @@ Adopting a refined approach, users now input Excel (.xlsx) files already analyze
 - Compensation Function: used to correct for spectral overlap between fluorochromes in flow cytometry data; functions might be different between both software
 - FlowJo Plugins: plugins such as FlowClean can omit or manipulate data
 
-## Frontend Web Design
+## Frontend Designs
 The frontend was designed via wireframes. The website has a total of 5 pages being the Home, Tutorial, Generator and Contact pages. The wireframe designs can be downloaded [here](https://pypi.org/project/fcsparser/).
