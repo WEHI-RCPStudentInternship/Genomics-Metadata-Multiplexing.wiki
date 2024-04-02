@@ -1,6 +1,7 @@
 This wiki page contains the following contents:
 1. [Description](#description)
 2. [Features](#features)
+3. [Input File Rules](#input-file-rules)
 
 ## Description
 ```FCSLOG``` is the official name of the 2023 SM2 intake's implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase can be found within the [fcs-log]() directory.
@@ -13,3 +14,13 @@ To view this intake's presentation, [click here](https://wehieduau.sharepoint.co
 - Outputs a Flow Cytometry Experiment Spreadsheet within a **minute**
 - Automatically records the FCS and Index Primer files used to make the Experiment spreadsheet
 - Preview functionality for exporting files
+
+## Input File Rules
+- Requires at least 1 FCS file along with 1 corresponding Index Primer file
+- FCS files:
+    - Naming Convention: FCS_LC(Number).fcs
+    - Example: FCS_LC370.fcs
+- Index Primer files:
+    - Naming Convention: LC(Number)_Primer.xlsx
+    - Example: LC370_Primer.xlsx
+- NOTE: The corresponding file of FCS_LC370.fcs is LC370_Primer.xlsx as they share the same number
