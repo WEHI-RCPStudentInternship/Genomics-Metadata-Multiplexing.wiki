@@ -17,7 +17,9 @@ There exists a specific method of sequencing called CEL-Seq2. ```CEL-Seq2``` is 
 
 CEL-Seq2 consists of the following steps:
 
-<img alt="Diagram of CEL-Seq2 steps" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/cel-seq2-steps.png">
+<a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/gmm-images/cel-seq2-steps.png">
+    <img alt="Diagram of CEL-Seq2 steps" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/gmm-images/cel-seq2-steps.png">
+</a>
 
 For a more detailed explanation of the individual steps of the workflow, please consult the [2023 SM1 intake's presentation](https://wehieduau.sharepoint.com/:v:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/FInal%20Presentation%20-%20Semester%201%202023%20-%20Genomics%20Metadata%20Multiplexing%20-%20Ian%20Lee,%20Junwei%20Liang,%20Jiayuan%20Liu-20230629_140435-Meeting%20Recording.mp4?csf=1&web=1&e=IrA3jC&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) and their [CEL-Seq2 workflow diagram](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/files/13985195/GMM.Workflow.Diagram.Ver.3.0.pdf).
 
@@ -31,7 +33,9 @@ WEHI uses Fluorescent Activated Cell Sorting (FACS), an application of [flow cyt
 
 These FCS files are then **MANUALLY** combined with a Index Primer file/spreadsheet (prepared several days before the FACS process by researchers) to produce an experiment spreadsheet. The experiment spreadsheet & the sorted samples are then used in the next step of the CEL-Seq2 workflow.
 
-<img width="680" alt="Diagram of FACS workflow" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/facs-workflow.png">
+<a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/gmm-images/facs-workflow.png">
+    <img width="680" alt="Diagram of FACS workflow" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/gmm-images/facs-workflow.png">
+</a>
 
 The aforementioned merge process was a point for automation raised by the 2023 SM1 intake. Errors in this process can result in dubious downstream analysis results and sacrifice of efficiency.
 
@@ -39,7 +43,9 @@ The aforementioned merge process was a point for automation raised by the 2023 S
 
 The GMM project aims to implement a web application that **AUTOMATES** the aforementioned merge process between FCS files & the Index Primer file/spreadsheet. This web application is to then be deployed onto WEHI servers via R Shiny or Ondemand for researchers to use anytime.
 
-<img width="300" alt="Diagram of the FCS merge process" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/fcs-index-primer-merge.png">
+<a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/gmm-images/fcs-index-primer-merge.png">
+    <img width="300" alt="Diagram of the FCS merge process" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/gmm-images/fcs-index-primer-merge.png">
+</a>
 
 ### Software Requirements
 - **File Processing**: Automatic processing of uploaded FCS files for quick merging
