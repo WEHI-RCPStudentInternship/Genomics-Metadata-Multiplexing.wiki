@@ -3,6 +3,8 @@ This wiki page contains the following contents:
 2. [Features](#features)
 3. [Input File Rules](#input-file-rules)
 4. [Automatic FCS and Index Primer Organisation](#automatic-fcs-and-index-primer-organisation)
+5. [Merge Mechanism](#merge-mechanism)
+6. [Frontend Web Design](#frontend-web-design)
 
 ## Description
 ```FCSLOG``` is the official name of the 2023 SM2 intake's implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase can be found within the [fcs-log]() directory.
@@ -44,9 +46,12 @@ The merge process has 2 steps:
 The merge mechanism had 2 backend designs. The 2nd design is currently used.
 
 ### Design 1
-Initially, the approach involved using fcsparser to extract data from raw FCS files for merging into an Excel sheet. However, this method's limitations became apparent when comparing its output with FlowJo's analytical results.
+Initially, the approach involved using [fcsparser](https://pypi.org/project/fcsparser/) to extract data from raw FCS files for merging into an Excel sheet. However, this method's limitations became apparent when comparing its output with FlowJo's analytical results.
 
 Drawback: This design fell short as FlowJo not only parses but also analyses data, affecting the integrity of information derived from raw FCS files. Consequently, it was determined that input files should be pre-processed through FlowJo and exported as CSV files for merging.
 
 ### Design 2
 Adopting a refined approach, users now input Excel (.xlsx) files already analyzed by FlowJo into our generator. This method ensures the merged CSV file retains the analytical accuracy and detail necessary for subsequent research phases.
+
+## Frontend Web Design
+The frontend was designed via wireframes. The website has a total of 5 pages being the Home, Tutorial, Generator and Contact pages. The wireframe designs can be downloaded [here](https://pypi.org/project/fcsparser/).
