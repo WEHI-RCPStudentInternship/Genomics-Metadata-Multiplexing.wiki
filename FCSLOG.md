@@ -2,6 +2,7 @@ This wiki page contains the following contents:
 1. [Description](#description)
 2. [Features](#features)
 3. [Input File Rules](#input-file-rules)
+4. [Automatic FCS and Index Primer Organisation](#automatic-fcs-and-index-primer-organisation)
 
 ## Description
 ```FCSLOG``` is the official name of the 2023 SM2 intake's implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase can be found within the [fcs-log]() directory.
@@ -26,4 +27,17 @@ To view this intake's presentation, [click here](https://wehieduau.sharepoint.co
 - NOTE: The corresponding file of FCS_LC370.fcs is LC370_Primer.xlsx as they share the same plate number
 - The [merging mechanism]() relies on string comparison to know which files to pair and merge together
 
+## Automatic FCS and Index Primer Organisation
+After the merge process, the web application will sort the constituent files into an Index Primer or FCS directory, as seen below:
 
+<img alt="Diagram of automatic file organisation" src="">
+
+## Merge Mechanism
+The merge mechanism is what is responsible for collating the FCS and Index Primer files together. 
+
+This intake had 2 backend implementations.
+
+### Design 1
+
+
+### Design 2
