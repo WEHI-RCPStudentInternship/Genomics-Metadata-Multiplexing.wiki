@@ -33,11 +33,20 @@ After the merge process, the web application will sort the constituent files int
 <img alt="Diagram of automatic file organisation" src="">
 
 ## Merge Mechanism
-The merge mechanism is what is responsible for collating the FCS and Index Primer files together. 
+The merge mechanism is what is responsible for collating the FCS and Index Primer files together to produce the experiment spreadsheet.
 
-This intake had 2 backend implementations.
+The merge process has 2 steps:
+1. Merge by Column: merges the corresponding FCS & Index Primer files together
+2. Merge by Row: merges the resultant files from step 1 to produce the Experiment spreadsheet
+
+<img alt="Diagram of the merge mechanism" src="">
+
+The merge mechanism had 2 backend designs. The 2nd design is currently used.
 
 ### Design 1
+Initially, the approach involved using fcsparser to extract data from raw FCS files for merging into an Excel sheet. However, this method's limitations became apparent when comparing its output with FlowJo's analytical results.
 
+Drawback: This design fell short as FlowJo not only parses but also analyses data, affecting the integrity of information derived from raw FCS files. Consequently, it was determined that input files should be pre-processed through FlowJo and exported as CSV files for merging.
 
 ### Design 2
+Adopting a refined approach, users now input Excel (.xlsx) files already analyzed by FlowJo into our generator. This method ensures the merged CSV file retains the analytical accuracy and detail necessary for subsequent research phases.
