@@ -16,3 +16,4 @@ This wiki page contains the following contents:
 2. Development must be related to one of the following topics:
     - Testing: comparing the outputs of the celseq-sample-sheet-generator to the Genomics-Metadata-Multiplexing repository
     - Deployment: matters relating to making the web application available to WEHI's internal servers
+3. When the testing & deployment phases are done, the gmm branch may be merged to [main]()
