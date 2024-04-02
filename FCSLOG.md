@@ -52,7 +52,7 @@ After the merge process, the web application will sort the constituent files int
 
 ## Backend
 
-The backend uses [Flask API (Python)](https://flask.palletsprojects.com/en/3.0.x/) and some additional dependencies that vary according to the [merge mechanism](#merge-mechanism) design. Additionally the backend architecture is as follows:
+The backend uses [Flask API (Python)](https://flask.palletsprojects.com/en/3.0.x/), [Jupyter](https://docs.jupyter.org/en/latest/) for testing, and some additional dependencies that vary according to the [merge mechanism](#merge-mechanism) design. Additionally the backend architecture is as follows:
 
 <a title="Click to see full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/fcslog-images/fcslog-backend-overview.png">
     <img width="450" alt="Diagram of backend architecture" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/fcslog-images/fcslog-backend-overview.png">
@@ -72,11 +72,17 @@ The merge process has 2 steps:
 The merge mechanism had 2 backend designs. The 2nd design is currently used.
 
 ### Design 1
+
+> Software Dependencies: standard Python libraries (e.g. [os](https://docs.python.org/3/library/os.html) and [glob](https://docs.python.org/3/library/glob.html)), [pandas](https://pandas.pydata.org/docs/), [FlowCytometryTools](https://eyurtsev.github.io/FlowCytometryTools/), [fcsparser](https://pypi.org/project/fcsparser/), [openpyxl](https://openpyxl.readthedocs.io/en/stable/), and [flowkit](https://flowkit.readthedocs.io/en/latest/)
+
 Initially, the approach involved using [fcsparser](https://pypi.org/project/fcsparser/) to extract data from raw FCS files for merging into an Excel sheet. However, this method's limitations became apparent when comparing its output with FlowJo's analytical results.
 
 Drawback: This design fell short as FlowJo not only parses but also analyses data, affecting the integrity of information derived from raw FCS files. Consequently, it was determined that input files should be pre-processed through FlowJo and exported as CSV files for merging.
 
 ### Design 2
+
+> Software Dependencies: same as [design 1](#design-1) with the addition of [numpy](https://numpy.org/doc/stable/)
+
 Adopting a refined approach, users now input Excel (.xlsx) files already analyzed by [FlowJo](https://www.flowjo.com/) into our generator. This method ensures the merged CSV file retains the analytical accuracy and detail necessary for subsequent research phases.
 
 ### Differences between FlowJo & fcsparser
