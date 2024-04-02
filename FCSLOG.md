@@ -12,7 +12,9 @@ This wiki page contains the following contents:
 
 This web application is capable of merging **FCS files** with their corresponding **Index Primer spreadsheets** to produce an **Flow Cytometry Experiment spreadsheet**. The Experiment spreadsheet is used during the Sequencing and demultiplexing steps. See the [CEL-Seq2 workflow diagram](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/files/13985195/GMM.Workflow.Diagram.Ver.3.0.pdf) for more information.
 
-To view this intake's presentation, [click here](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/_layouts/15/stream.aspx?id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2FGenomics%20Metadata%20Multiplexing%2FFinal%20Presentation%20%2D%20Semester%202%202023%20%2D%20Genomics%20Metadata%20Multiplexing%2D20231017%5F150540%2DMeeting%20Recording%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview).
+Useful resources related to this codebase:
+- [2023 SM2 Presentation](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/_layouts/15/stream.aspx?id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2FGenomics%20Metadata%20Multiplexing%2FFinal%20Presentation%20%2D%20Semester%202%202023%20%2D%20Genomics%20Metadata%20Multiplexing%2D20231017%5F150540%2DMeeting%20Recording%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
+- [2023 SM2 Technical Notes](https://wehieduau.sharepoint.com/:f:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023-2024%20Summer%20Technical%20Notes?csf=1&web=1&e=whvY9o)
 
 ## Features
 - Outputs a Flow Cytometry Experiment Spreadsheet within a **minute**
