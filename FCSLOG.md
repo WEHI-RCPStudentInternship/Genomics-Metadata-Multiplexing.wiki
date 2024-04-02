@@ -18,9 +18,12 @@ To view this intake's presentation, [click here](https://wehieduau.sharepoint.co
 ## Input File Rules
 - Requires at least 1 FCS file along with 1 corresponding Index Primer file
 - FCS files:
-    - Naming Convention: FCS_LC(Number).fcs
+    - Naming Convention: FCS_LC(Plate Number).fcs
     - Example: FCS_LC370.fcs
 - Index Primer files:
-    - Naming Convention: LC(Number)_Primer.xlsx
+    - Naming Convention: LC(Plate Number)_Primer.xlsx
     - Example: LC370_Primer.xlsx
-- NOTE: The corresponding file of FCS_LC370.fcs is LC370_Primer.xlsx as they share the same number
+- NOTE: The corresponding file of FCS_LC370.fcs is LC370_Primer.xlsx as they share the same plate number
+- The [merging mechanism]() relies on string comparison to know which files to pair and merge together
+
+
