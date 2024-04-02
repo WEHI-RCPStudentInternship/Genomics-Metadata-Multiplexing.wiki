@@ -14,7 +14,7 @@ This web application is capable of merging **FCS files** with their correspondin
 
 Useful resources related to this codebase:
 - [2023 SM2 Presentation](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/_layouts/15/stream.aspx?id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2FGenomics%20Metadata%20Multiplexing%2FFinal%20Presentation%20%2D%20Semester%202%202023%20%2D%20Genomics%20Metadata%20Multiplexing%2D20231017%5F150540%2DMeeting%20Recording%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
-- [2023 SM2 Technical Notes](https://wehieduau.sharepoint.com/:f:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023-2024%20Summer%20Technical%20Notes?csf=1&web=1&e=whvY9o)
+- [2023 SM2 Technical Notes](https://wehieduau.sharepoint.com/:f:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023%20Semester%202%20Technical%20Notes?csf=1&web=1&e=5UJ6UB)
 
 ## Features
 - Outputs a Flow Cytometry Experiment Spreadsheet within a **minute**
