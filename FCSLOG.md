@@ -4,6 +4,7 @@ This wiki page contains the following contents:
 3. [Architecture Overview](#architecture-overview)
 4. [Frontend](#frontend)
 5. [Backend](#backend)
+6. [Installation and Use](#installation-and-use)
 
 ## Description
 ```FCSLOG``` is the official name of the 2023 SM2 intake's implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase, written in [Flask API (Python)](https://flask.palletsprojects.com/en/3.0.x/), can be found within the [fcslog](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/fcslog) directory.
@@ -89,3 +90,26 @@ Adopting a refined approach, users now input Excel (.xlsx) files already analyze
 - Data Transformations: fluorescent values may be manipulated differently
 - Compensation Function: used to correct for spectral overlap between fluorochromes in flow cytometry data; functions might be different between both software
 - FlowJo Plugins: plugins such as FlowClean can omit or manipulate data
+
+## Installation and Use
+
+### Setting Up Flask
+1. Clone the [Genomics-Metadata-Multiplexing](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing) repository where appropriate.
+2. Open terminal and change directory (i.e. cd) to Genomics-Metadata-Multiplexing
+3. **Create** the virtual environment: ```python3 -m venv .venv```
+4. **Activate** the virtual environment: ```. .venv/bin/activate ```
+5. Install Flask: ```pip3 install Flask```
+
+### Installing Backend Dependencies
+1. Install packages used for data processing:
+    - os: ```pip3 install os```
+    - shutil: ```pip3 install shutil```
+    - pandas: ```pip3 install pandas``` (for creating the dataframe for extracted data) 
+    - openpyxl: ```pip3 install openxyl ``` (for read/parse excel file)
+2. Install packages for FCS parsing:
+    - [fcsparser](https://pypi.org/project/fcsparser/ ): ```pip3 install fcsparser```
+    - [flowio](https://github.com/whitews/flowio): ```pip3 install flowio```
+
+### Using The App
+1. Move to the ```fcslog``` directory
+2. Run the app: ```python3 main.py```
