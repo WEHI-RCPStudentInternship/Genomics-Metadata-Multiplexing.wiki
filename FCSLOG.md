@@ -51,7 +51,7 @@ Initially, the approach involved using [fcsparser](https://pypi.org/project/fcsp
 Drawback: This design fell short as FlowJo not only parses but also analyses data, affecting the integrity of information derived from raw FCS files. Consequently, it was determined that input files should be pre-processed through FlowJo and exported as CSV files for merging.
 
 ### Design 2
-Adopting a refined approach, users now input Excel (.xlsx) files already analyzed by FlowJo into our generator. This method ensures the merged CSV file retains the analytical accuracy and detail necessary for subsequent research phases.
+Adopting a refined approach, users now input Excel (.xlsx) files already analyzed by [FlowJo](https://www.flowjo.com/) into our generator. This method ensures the merged CSV file retains the analytical accuracy and detail necessary for subsequent research phases.
 
 ## Frontend Web Design
 The frontend was designed via wireframes. The website has a total of 5 pages being the Home, Tutorial, Generator and Contact pages. The wireframe designs can be downloaded [here](https://pypi.org/project/fcsparser/).
