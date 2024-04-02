@@ -2,10 +2,8 @@ This wiki page contains the following contents:
 1. [Description](#description)
 2. [Features](#features)
 3. [Architecture Overview](#architecture-overview)
-4. [Input File Rules](#input-file-rules)
-5. [Automatic FCS and Index Primer Organisation](#automatic-fcs-and-index-primer-organisation)
-6. [Merge Mechanism](#merge-mechanism)
-7. [Frontend Design](#frontend-design)
+4. [Frontend](#frontend)
+5. [Backend](#backend)
 
 ## Description
 ```FCSLOG``` is the official name of the 2023 SM2 intake's implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase can be found within the [fcs-log]() directory.
@@ -24,7 +22,12 @@ Useful resources related to this codebase:
 ## Architecture Overview
 <img alt="Overview of the application's architecture" src="">
 
-## Input File Rules
+## Frontend
+
+### User Interface & Wireframes
+The frontend was designed via wireframes. The website has a total of 5 pages being the Home, Tutorial, Generator and Contact pages. The wireframe designs can be downloaded [here](https://pypi.org/project/fcsparser/).
+
+### Input File Rules
 - Requires at least 1 FCS file along with 1 corresponding Index Primer file
 - FCS files:
     - Naming Convention: FCS_LC(Plate Number).fcs
@@ -35,12 +38,14 @@ Useful resources related to this codebase:
 - NOTE: The corresponding file of FCS_LC370.fcs is LC370_Primer.xlsx as they share the same plate number
 - The [merging mechanism]() relies on string comparison to know which files to pair and merge together
 
-## Automatic FCS and Index Primer Organisation
+### Automatic FCS and Index Primer Organisation
 After the merge process, the web application will sort the constituent files into an Index Primer or FCS directory, as seen below:
 
 <img alt="Diagram of automatic file organisation" src="">
 
-## Merge Mechanism
+## Backend
+
+### Merge Mechanism
 The merge mechanism is what is responsible for collating the FCS and Index Primer files together to produce the experiment spreadsheet.
 
 The merge process has 2 steps:
@@ -63,6 +68,3 @@ Adopting a refined approach, users now input Excel (.xlsx) files already analyze
 - Data Transformations: fluorescent values may be manipulated differently
 - Compensation Function: used to correct for spectral overlap between fluorochromes in flow cytometry data; functions might be different between both software
 - FlowJo Plugins: plugins such as FlowClean can omit or manipulate data
-
-## Frontend Designs
-The frontend was designed via wireframes. The website has a total of 5 pages being the Home, Tutorial, Generator and Contact pages. The wireframe designs can be downloaded [here](https://pypi.org/project/fcsparser/).
