@@ -12,3 +12,7 @@ This wiki page contains the following contents:
 
 
 ## Before Contributing To This Repository
+1. All code developed by interns & open source contributors must be made on the [gmm]() branch
+2. Development must be related to one of the following topics:
+    - Testing: comparing the outputs of the celseq-sample-sheet-generator to the Genomics-Metadata-Multiplexing repository
+    - Deployment: matters relating to making the web application available to WEHI's internal servers
