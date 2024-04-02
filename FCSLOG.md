@@ -1,10 +1,11 @@
 This wiki page contains the following contents:
 1. [Description](#description)
 2. [Features](#features)
-3. [Input File Rules](#input-file-rules)
-4. [Automatic FCS and Index Primer Organisation](#automatic-fcs-and-index-primer-organisation)
-5. [Merge Mechanism](#merge-mechanism)
-6. [Frontend Design](#frontend-design)
+3. [Architecture Overview](#architecture-overview)
+4. [Input File Rules](#input-file-rules)
+5. [Automatic FCS and Index Primer Organisation](#automatic-fcs-and-index-primer-organisation)
+6. [Merge Mechanism](#merge-mechanism)
+7. [Frontend Design](#frontend-design)
 
 ## Description
 ```FCSLOG``` is the official name of the 2023 SM2 intake's implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase can be found within the [fcs-log]() directory.
@@ -19,7 +20,7 @@ To view this intake's presentation, [click here](https://wehieduau.sharepoint.co
 - Preview functionality for exporting files
 
 ## Architecture Overview
-
+<img alt="Overview of the application's architecture" src="">
 
 ## Input File Rules
 - Requires at least 1 FCS file along with 1 corresponding Index Primer file
