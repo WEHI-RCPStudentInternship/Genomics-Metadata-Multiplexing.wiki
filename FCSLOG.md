@@ -6,7 +6,7 @@ This wiki page contains the following contents:
 5. [Backend](#backend)
 
 ## Description
-```FCSLOG``` is the official name of the 2023 SM2 intake's implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase can be found within the [fcslog](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/fcslog) directory.
+```FCSLOG``` is the official name of the 2023 SM2 intake's implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase, written in [Flask API (Python)](https://flask.palletsprojects.com/en/3.0.x/), can be found within the [fcslog](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/fcslog) directory.
 
 This web application is capable of merging **FCS files** with their corresponding **Index Primer spreadsheets** to produce an **Flow Cytometry Experiment spreadsheet**. The Experiment spreadsheet is used during the Sequencing and demultiplexing steps. See the [CEL-Seq2 workflow diagram](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/files/13985195/GMM.Workflow.Diagram.Ver.3.0.pdf) for more information.
 
@@ -20,12 +20,17 @@ Useful resources related to this codebase:
 - Preview functionality for exporting files
 
 ## Architecture Overview
-<img alt="Overview of the application's architecture" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/fcslog-architecture-overview.pdf">
+<a title="Click to see full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/fcslog-images/fcslog-architecture-overview.png">
+    <img width="650" alt="Overview of the application's architecture" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/fcslog-images/fcslog-architecture-overview.png">
+</a>
 
 ## Frontend
+The frontend utilises [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) & [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS).
 
 ### User Interface & Wireframes
-The frontend was designed via wireframes. The website has a total of 5 pages being the Home, Tutorial, Generator and Contact pages. The wireframe designs can be downloaded [here](https://pypi.org/project/fcsparser/).
+The frontend was designed via wireframes. The website has a total of 5 pages being the Home, Tutorial, Generator and Contact pages. The following are links to the frontend resources:
+- [Wireframes](https://wehieduau.sharepoint.com/:b:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023%20Semester%202%20Technical%20Notes/Diagram/[Wireframe.pdf](https://wehieduau.sharepoint.com/:b:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023%20Semester%202%20Technical%20Notes/Diagram/Wireframe.pdf?csf=1&web=1&e=sjkOLU)?csf=1&web=1&e=sjkOLU)
+- [UI Workflow](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/fcslog-images/fcslog-ui-workflow.png)
 
 ### Input File Rules
 - Requires at least 1 FCS file along with 1 corresponding Index Primer file
@@ -41,9 +46,17 @@ The frontend was designed via wireframes. The website has a total of 5 pages bei
 ### Automatic FCS and Index Primer Organisation
 After the merge process, the web application will sort the constituent files into an Index Primer or FCS directory, as seen below:
 
-<img alt="Diagram of automatic file organisation" src="">
+<a title="Click to see full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/fcslog-images/fcslog-automatic-file-sorting.png">
+    <img width="450" alt="Diagram of automatic file organisation" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/fcslog-images/fcslog-automatic-file-sorting.png">
+</a>
 
 ## Backend
+
+The backend uses [Flask API (Python)](https://flask.palletsprojects.com/en/3.0.x/) and some additional dependencies that vary according to the [merge mechanism](#merge-mechanism) design. Additionally the backend architecture is as follows:
+
+<a title="Click to see full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/fcslog-images/fcslog-backend-overview.png">
+    <img width="450" alt="Diagram of backend architecture" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/fcslog-images/fcslog-backend-overview.png">
+</a>
 
 ### Merge Mechanism
 The merge mechanism is what is responsible for collating the FCS and Index Primer files together to produce the experiment spreadsheet.
@@ -52,7 +65,9 @@ The merge process has 2 steps:
 1. Merge by Column: merges the corresponding FCS & Index Primer files together
 2. Merge by Row: merges the resultant files from step 1 to produce the Experiment spreadsheet
 
-<img alt="Diagram of the merge mechanism" src="">
+<a title="Click to see full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/fcslog-images/fcslog-merge-mechanism.png">
+    <img width="450" alt="Diagram of the merge mechanism" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/fcslog-images/fcslog-merge-mechanism.png">
+</a>
 
 The merge mechanism had 2 backend designs. The 2nd design is currently used.
 
