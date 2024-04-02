@@ -53,5 +53,10 @@ Drawback: This design fell short as FlowJo not only parses but also analyses dat
 ### Design 2
 Adopting a refined approach, users now input Excel (.xlsx) files already analyzed by [FlowJo](https://www.flowjo.com/) into our generator. This method ensures the merged CSV file retains the analytical accuracy and detail necessary for subsequent research phases.
 
+### Differences between FlowJo & fcsparser
+- Data Transformations: fluorescent values may be manipulated differently
+- Compensation Function: used to correct for spectral overlap between fluorochromes in flow cytometry data; functions might be different between both software
+- FlowJo Plugins: plugins such as FlowClean can omit or manipulate data
+
 ## Frontend Web Design
 The frontend was designed via wireframes. The website has a total of 5 pages being the Home, Tutorial, Generator and Contact pages. The wireframe designs can be downloaded [here](https://pypi.org/project/fcsparser/).
