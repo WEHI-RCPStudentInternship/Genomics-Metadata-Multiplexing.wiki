@@ -1,6 +1,9 @@
 This wiki page contains the following contents:
 1. [Description](#description)
 2. [Analysis Of Flow Cytometry Tools](#analysis-of-flow-cytometry-tools)
+3. [Web Application](#web-application)
+4. [Limitations](#limitations)
+5. [The Future Of This Implementation](#the-future-of-this-implementation)
 
 ## Description
 ```Shiny-app``` is the official name of the 2023-2024 Summer intake's **PARTIAL** implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase is found under the [Shiny-app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Shiny-app) directory and has 2 implementations:
@@ -47,3 +50,11 @@ Useful resources related to this codebase:
     - CSV files were generated from an older version of FlowJo
     - FlowJo used scale values with additional transform(s)
 > CONCLUSION: default to using **SCALE** values but provide the option to use both
+
+## Web Application
+
+
+## Limitations
+
+
+## The Future Of This Implementation
