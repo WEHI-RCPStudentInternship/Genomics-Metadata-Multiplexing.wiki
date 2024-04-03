@@ -5,6 +5,7 @@ This wiki page contains the following contents:
 4. [Frontend](#frontend)
 5. [Backend](#backend)
 6. [Installation and Use](#installation-and-use)
+7. [The Future Of This Implementation](#the-future-of-this-implementation)
 
 ## Description
 ```FCSLOG``` is the official name of the 2023 SM2 intake's implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase, written in [Flask API (Python)](https://flask.palletsprojects.com/en/3.0.x/), can be found within the [fcslog](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/fcslog) directory.
@@ -113,3 +114,10 @@ Adopting a refined approach, users now input Excel (.xlsx) files already analyze
 ### Using The App
 1. Move to the ```fcslog``` directory
 2. Run the app: ```python3 main.py```
+
+## The Future Of This Implementation
+As per the [The Future Of This Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#the-future-of-this-repository) section within the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space) wiki page. This implementation will **NOT** be further developed or deployed.
+
+Instead fcslog web application will be used to test the integrity of [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator)'s 3rd operation, being the merge data into spreadsheet.
+
+See the [Testing Infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure) wiki page for more information.
