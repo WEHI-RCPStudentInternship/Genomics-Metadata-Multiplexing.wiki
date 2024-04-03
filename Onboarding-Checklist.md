@@ -4,7 +4,8 @@ To get started with the GMM project, please familiarise yourself with the follow
 3. [WEHI Sharepoint](#wehi-sharepoint)
 4. [Codebase Essentials](#codebase-essentials)
 5. [Sister Repository](#sister-repository)
-6. [Viewing Raw FCS Files](#viewing-raw-fcs-files)
+6. [Flow Cytometry Software Packages](#flow-cytometry-software-packages)
+7. [Viewing Raw FCS Files](#viewing-raw-fcs-files)
 
 ## GMM Concepts
 - [Dictionary](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Dictionary) (authored by 2024 SM1): A comprehensive list of definitions to help on-boarders learn about the project while watching past presentations
@@ -34,11 +35,17 @@ A complete overview of the contributions of past intakes.
    - [Shiny-app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Shiny-app) the 2nd implementation developed by the 2023-2024 Summer intake
       - View the [Shiny-app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Shiny%E2%80%90app) wiki page
    - [FCS Test Data](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Data): used to test BOTH this repository's & Marek Cmero's web application for output comparison
-   - [fcsparser (PyPI)](https://pypi.org/project/fcsparser/): a software dependency used by the 2023-2024 Summer intake
 
 ## Sister Repository
    - Marek Cmero's [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator) (PRIMARY codebase)
       - View the [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository) wiki page
    - [This](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing) repository is the **SECONDARY** codebase
+
+## Flow Cytometry Software Packages
+The following are software packages used in the intern web implementations and the sister repository
+- [FlowJo](https://www.flowjo.com/): 
+- [fcsparser (PyPI)](https://pypi.org/project/fcsparser/): 
+- [FlowCytometryTools (FlowIO)](https://eyurtsev.github.io/FlowCytometryTools/): 
+- [FlowKit](https://flowkit.readthedocs.io/en/latest/): 
 
 ## Viewing Raw FCS Files
