@@ -6,6 +6,8 @@ This wiki page contains the following contents:
 - The first was written in [Flask API (Python)](https://flask.palletsprojects.com/en/3.0.x/), and found within the [Shiny for Python](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Shiny-app/Shiny%20for%20Python) sub-directory 
 - The second was written in [R Shiny](https://www.rdocumentation.org/packages/shiny/versions/1.8.1.1), and found within the [Shiny for R](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Shiny-app/Shiny%20for%20R) sub-directory. 
 
+The 2 implementations convert FCS files into CSV files.
+
 It is important to note that **BOTH** implementations output the same values given the same data. Furthermore, this implementation is considered **PARTIAL** as although it merges multiple FCS files together, it does **NOT** merge the Index Primer files that is needed to produce the Experiement spreadsheet.
 
 Before the development of the FCS merge app, an analysis into the differences between flow cytometry tools such as [FlowJo](https://www.flowjo.com/), [FCSParser](https://pypi.org/project/fcsparser/), [FlowCytometryTools (FlowIO)](https://eyurtsev.github.io/FlowCytometryTools/) and [FlowKit](https://flowkit.readthedocs.io/en/latest/) was conducted to ascertain which software package was best suited to help in the FCS merge process. Naturally, this analysis will form a part of this wiki page.
