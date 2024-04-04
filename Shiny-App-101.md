@@ -280,41 +280,62 @@ This file defines the user interface of your Shiny app. It determines what the a
 
 ```r
 # R/server.R
+# R/server.R
 library(shiny)
 library(randomForest)
 library(RCurl)  # For fetching online data
 library(data.table)  # Potentially for data manipulation
 
+# Load data and build model (These steps could also be moved to server.R if dynamic updating is needed)
+weather <- read.csv(text = getURL("https://raw.githubusercontent.com/dataprofessor/data/master/weather-weka.csv"))
+weather$outlook <- as.factor(weather$outlook)
+weather$play <- as.factor(weather$play)
+
+model <- randomForest(play ~ ., data = weather, ntree = 500, mtry = 4, importance = TRUE)
+
 # Server logic
 server <- function(input, output, session) {
+    
+    # Prepare the input data for prediction
+    datasetInput <- reactive({  
+        # Create a data frame with input values
+        df <- data.frame(
+            outlook = factor(input$outlook, levels = levels(weather$outlook)),
+            temperature = as.numeric(input$temperature),
+            humidity = as.numeric(input$humidity),
+            windy = as.logical(input$windy)
+        )
 
-  # Prepare the input data for prediction
-  datasetInput <- reactive({  
-    # Create a data frame with input values
-    df <- data.frame(
-      outlook = as.character(input$outlook),
-      temperature = as.numeric(input$temperature),
-      humidity = as.numeric(input$humidity),
-      windy = as.logical(input$windy),
-      stringsAsFactors = FALSE
-    )
-
-    # Convert factors as needed
-    df$outlook <- factor(df$outlook, levels = c("overcast", "rainy", "sunny"))
-    return(df)
-  })
-  
-  # Compute and display the prediction
-  observeEvent(input$submitbutton, {
-    # Ensure model is available and then make predictions
-    test <- datasetInput()
-    prediction <- predict(model, newdata = test)
-    probabilities <- predict(model, newdata = test, type = "prob")
-    output$contents <- renderPrint({ "Calculation complete." })
-    output$tabledata <- renderTable({
-      data.frame(Prediction=prediction, Probabilities=round(probabilities, 3))
+        return(df)
     })
-  })
+    
+    # Compute and display the prediction
+    # Inside server.R, within observeEvent()
+    observeEvent(input$submitbutton, {
+        test <- datasetInput()
+        print(str(weather), str(test))
+        # Now predict
+        prediction <- tryCatch({
+            predict(model, newdata = test)
+        }, error = function(e) {
+            print(e)
+        })
+        probabilities <- tryCatch({
+            predict(model, newdata = test, type = "prob")
+        }, error = function(e) {
+            data.frame(Yes = NA, No = NA)
+        })
+        
+        output$contents <- renderPrint({ "Calculation complete." })
+        output$tabledata <- renderTable({
+            if (is.na(prediction)) {
+                data.frame(Prediction = "Error: Prediction not possible with provided input")
+            } else {
+                data.frame(Prediction = prediction, Probabilities = round(probabilities, 3))
+            }
+        })
+    })
+    
 }
 
 ```
