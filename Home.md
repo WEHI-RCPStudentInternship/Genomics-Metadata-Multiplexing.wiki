@@ -39,7 +39,7 @@ For more information, visit the [Sister Repository](https://github.com/WEHI-Rese
 - [ ] 2. Add README.md files specifically for test data, and if possible find more FCS and Index Primer Test
 - [ ] 3. Set up [testing infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure)
 - [ ] 4. Test and report the output of this and Marek Cmero's web application
-- [ ] 5. [Deploy]() Marek Cmero's web application onto WEHI's server
+- [ ] 5. [Deploy](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Deployment-Overhail) Marek Cmero's web application onto WEHI's server
 
 ## Essential Wiki Pages
 1. [Onboarding Checklist](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Onboarding-Checklist): a collection of resources that WEHI research software engineer interns & contributors MUST familiarise themselves with before contributing to the project
