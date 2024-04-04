@@ -41,9 +41,7 @@ A complete overview of the contributions of past intakes.
 
 ## Flow Cytometry Software Packages
 The following are software packages used in the intern web implementations and the sister repository
-- [FlowJo](https://www.flowjo.com/): 
-- [fcsparser (PyPI)](https://pypi.org/project/fcsparser/): 
-- [FlowCytometryTools (FlowIO)](https://eyurtsev.github.io/FlowCytometryTools/): 
-- [FlowKit](https://flowkit.readthedocs.io/en/latest/): 
+- [FlowJo](https://www.flowjo.com/), [FlowCytometryTools (FlowIO)](https://eyurtsev.github.io/FlowCytometryTools/), and [FlowKit](https://flowkit.readthedocs.io/en/latest/) are software tools used for single-cell flow cytometry data analysis
+- [FCSParser (PyPI)](https://pypi.org/project/fcsparser/) is a Python package that reads FCS files
 
 ## Viewing Raw FCS Files
