@@ -1,3 +1,5 @@
+<img align=left src='https://shiny.posit.co/images/shiny-solo.png' alt='shiny logo' height=30 />
+
 This wiki adopted from [Web Apps in R: Building your First Web Application in R](https://www.youtube.com/playlist?list=PLtqF5YXg7GLkxx_GGXDI_EiAvkhY9olbe) series.
 
 ## What is Shiny
@@ -25,4 +27,6 @@ The communication between the UI and Server components is a critical aspect of a
 
 Shiny also includes features for handling reactivity and output rendering more efficiently, such as `reactive expressions` for caching and reusing calculations, and `render functions` for generating different types of outputs (e.g., tables, plots). These advanced features enable the development of highly responsive and complex applications.
 
-By leveraging R and Shiny, users can create powerful web applications that are both interactive and visually appealing, making data analysis and visualization more accessible and engaging. Whether for data exploration, educational purposes, or showcasing research findings, Shiny applications offer a versatile platform for sharing insights and engaging with your audience.
+For demos, please visit [Shiny Gallery](https://shiny.posit.co/r/gallery/).
+
+By leveraging R and Shiny, users can create powerful web applications that are both interactive and visually appealing, making data analysis and visualisation more accessible and engaging. Whether for data exploration, educational purposes, or showcasing research findings, Shiny applications offer a versatile platform for sharing insights and engaging with your audience.
