@@ -2,7 +2,9 @@ This wiki page contains the following contents:
 1. [Description](#description)
 2. [Features](#features)
 3. [Input Files](#input-files)
-4. [Goal Overview For The GMM Team](#goal-overview-for-the-gmm-team)
+4. [Project Structure](#project-structure)
+5. [Dependencies And Usage](#dependencies-and-usage)
+6. [Goal Overview For The GMM Team](#goal-overview-for-the-gmm-team)
 
 ## Description
 The sister repository, [```celseq-sample-sheet-generator```](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator), was concurrently developed by Marek Cmero, a Senior Research Officer at WEHI.
@@ -26,6 +28,19 @@ In order to support the 3 operations mentioned above, an assortment of the follo
 - **FCS file**: output file generated FACS machine.
 - **Sample sheet (i.e. Index Primer)**: contains cell indexes; this is what we want to merge the data into.
 - **Template sheet**: template for the sample sheet. If the user has started from a plate spreadsheet, they will want to use this template to insert the correct samples into the right well-position row. The indexes are always the same per row, so the template stays the same. If the user just wants to add the FACS data to their existing spreadsheet, they will upload a sample sheet instead of a template sheet.
+
+## Project Structure
+- ```app.py```: This is the main Python script that runs the Flask application
+- ```fcs_data.csv```: This is a CSV file that stores the processed FCS data
+- ```prototypes/```: This directory contains Jupyter notebooks used for prototyping the data processing scripts
+- ```static/```: This directory contains static files for the Flask application
+- ```templates/```: This directory contains HTML templates for the Flask application
+- ```uploads/```: This directory is where the uploaded FCS files are stored
+
+## Dependencies And Usage
+1. Ensure you have Python and Flask installed on your machine.
+2. Run the ```app.py``` script to start the Flask application.
+3. Navigate to the application in your web browser to upload and process FCS files.
 
 ## Goal Overview For The GMM Team
 Since this repository is now the **PRIMARY** codebase for development and deployment, all interns and open source contributors part of GMM team are tasked with 2 more tasks to finish this project:
