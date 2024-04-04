@@ -19,7 +19,7 @@ The structure of a Shiny R application consists of **3 components**:
 
 The communication between the UI and Server components is a critical aspect of a Shiny application's functionality. This is managed by Shiny's reactive programming model, which automatically updates the output in the UI based on changes in user input. This model allows for a dynamic and interactive user experience, as the application can respond in real-time to user actions.
 
-<img src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/assets/62606765/f1dc7d61-e8e9-45d5-800f-2d0ae3d2c3c6" width=500px align=center />
+<img src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/assets/62606765/f1dc7d61-e8e9-45d5-800f-2d0ae3d2c3c6" width=800px align=center />
 
 ### Additional Features
 
