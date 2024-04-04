@@ -134,7 +134,7 @@ your_shiny_app/
 └── README.md
 ```
 
-### Code snippet
+### Code Snippet
 
 ```r
 # R/plot.R
