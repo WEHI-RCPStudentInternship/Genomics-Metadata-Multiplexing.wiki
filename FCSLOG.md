@@ -116,8 +116,8 @@ Adopting a refined approach, users now input Excel (.xlsx) files already analyze
 2. Run the app: ```python3 main.py```
 
 ## The Future Of This Implementation
-As per the [The Future Of This Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#the-future-of-this-repository) section within the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space) wiki page. This implementation will **NOT** be further developed or deployed.
+As per the [The Future Of This Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#the-future-of-this-repository) section within the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space) wiki page, this implementation will **NOT** be further developed or deployed.
 
-Instead fcslog web application will be used to test the integrity of [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator)'s 3rd operation, being the merge data into spreadsheet.
+Instead the fcslog codebase will be used to test the integrity of [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator)'s 3rd operation, being the merge data into spreadsheet (i.e. FCS + Index Primer(s) = Experiment).
 
 See the [Testing Infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure) wiki page for more information.
