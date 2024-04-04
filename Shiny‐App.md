@@ -105,6 +105,8 @@ For the Shiny for Python implementation, see the [README.md](https://github.com/
 </a>
 
 ## Limitations
+The limitations mentioned in this section explains why there were exists a Python and R versions.
+
 This codebase has problems with deployment on WEHI's [Milton HPC on Open OnDemand](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/_layouts/15/Doc.aspx?sourcedoc=%7B488B868B-75AA-460E-AEA8-ACE0EF2CC5E2%7D&file=Technical%20Notes%20Shiny.docx&action=default&mobileredirect=true&isSPOFile=1) platform due to:
 - Do not have permission to install Flowkit and FCSparser on default Python interpreter
 - Tried to bypass restrictions using virtual environments:
