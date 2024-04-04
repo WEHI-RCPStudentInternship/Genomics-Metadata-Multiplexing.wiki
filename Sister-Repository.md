@@ -17,13 +17,17 @@ Written in Python using [Flask API](https://flask.palletsprojects.com/en/3.0.x/)
 To understand **WHY** the sister repository is the **PRIMARY** codebase for development and deployment, please read the [The Future Of This Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#the-future-of-this-repository) section within the Problem Space wiki page.
 
 ## Features
-The web application has 3 features:
-1. Plate Layout to Spreadsheet: Users can generate a sample (primer index) spreadsheet from a colour-coded plate design
-2. Collate FCS Data: The application can collate (i.e. merge) data from multiple FCS files into a single CSV file
-3. Merge FCS Data: The application can merge FCS data with a primer index spreadsheet to make an experiment spreadsheet
+The web application has 3 operations:
+1. **Plate Layout to Spreadsheet**: Users can generate a sample (primer index) spreadsheet from a colour-coded plate design
+2. **Collate FCS Data**: The application can collate (i.e. merge) data from multiple FCS files into a single CSV file
+3. **Merge FCS Data**: The application can merge FCS data with a primer index spreadsheet to make an experiment spreadsheet
 
 ## Input Files
-
+In order to support the 3 operations mentioned above, an assortment of the following files are needed depending on the operation:
+- **Plate spreadsheet**: a representation of the plate for a given experiment. This contains the well locations for the colour-coded sample locations. This is parsed and turned into a row-wise tsv representation.
+- **FCS file**: output file generated FACS machine.
+- **Sample sheet (i.e. Index Primer)**: contains cell indexes; this is what we want to merge the data into.
+- **Template sheet**: template for the sample sheet. If the user has started from a plate spreadsheet, they will want to use this template to insert the correct samples into the right well-position row. The indexes are always the same per row, so the template stays the same. If the user just wants to add the FACS data to their existing spreadsheet, they will upload a sample sheet instead of a template sheet.
 
 ## Testing
 
