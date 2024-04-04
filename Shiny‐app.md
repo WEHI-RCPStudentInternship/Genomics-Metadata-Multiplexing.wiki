@@ -52,6 +52,41 @@ Useful resources related to this codebase:
 > CONCLUSION: default to using **SCALE** values but provide the option to use both
 
 ## Web Application
+The Shiny for R and Shiny for Python have the **same** user interface. Both implementations have the following features:
+- Upload one or multiple FCS files;
+- Parse into scale-value results and channel-value results automatically
+- FCS merge mechanism
+- Display merged dataset on screen (either scale-value or channel-value)
+- Download a CSV file in the value-format you choose
+
+The following are links to video demos:
+- [Shiny for R](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/_layouts/15/stream.aspx?id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2FGenomics%20Metadata%20Multiplexing%2F2023%2D2024%20Summer%20Technical%20Notes%2FShiny%20web%2FShiny%20for%20R%2Fapp%5FR%5Ffinal%2Emov&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopiedShareExpControl%2Eview)
+- [Shiny for Python](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/_layouts/15/stream.aspx?id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2FGenomics%20Metadata%20Multiplexing%2F2023%2D2024%20Summer%20Technical%20Notes%2FShiny%20web%2FShiny%20for%20Python%2Fapp%5Fpython%5Ffinal%2Emov&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopiedShareExpControl%2Eview)
+
+### Software Dependencies
+For the Shiny for Python implementation, see the [README.md]() for installation instructions
+<table>
+    <tr>
+        <th>Shiny for R</th>
+        <th>Shiny for Python</th>
+    </tr>
+    <tr>
+        <th>
+            - FCSParser, FlowKit, Shiny, Pandas and pathlib
+        </th>
+        <th>
+            - R Libraries: Reticulate and Shiny <br>
+            - Uses a Python script, see func.py <br>
+            - Choose a Python interpreter with FCSParser and FlowKit within func.py <br>
+            - Numpy
+        </th>
+    </tr>
+</table>
+
+### Shiny for Python Backend Logic
+
+
+### Shiny for R Backend Logic
 
 
 ## Limitations
