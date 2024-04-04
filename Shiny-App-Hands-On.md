@@ -61,25 +61,31 @@ library(shinythemes)
 ### Define User Interface (UI)
 
 ```{r}
-ui <- fluidPage(theme = shinytheme("cerulean"),
-                navbarPage(
-                    "My first app",
-                    tabPanel("Navbar 1",
-                             sidebarPanel(
-                                 tags$h3("Input:"),
-                                 # field: [inputID, label, value]
-                                 textInput("txt1", "Given Name:", ""),
-                                 textInput("txt2", "Surname:", "")
-                             ),
-                             mainPanel(
-                                 h1("Header 1"),
-                                 h4("Output 1"),
-                                 verbatimTextOutput("txtout")
-                             )
-                    ),
-                    tabPanel("Navbar 2", "This panel is intentionally left blank"),
-                    tabPanel("Navbar 3", "This panel is intentionally left blank")
-                )
+# Define the user interface (UI) of the application
+ui <- fluidPage(
+    theme = shinytheme("cerulean"),   # Apply the 'cerulean' theme from shinythemes
+    navbarPage(
+        "My first app",               # Title of the navigation bar (navbar)
+        tabPanel(
+            "Navbar 1",               # Title of the first tab in the navbar
+            sidebarPanel(             # Defines a sidebar panel for inputs
+                tags$h3("Input:"),    # Header (h3) in the sidebar indicating the section for input
+                # Text input for a given name with an empty default value
+                textInput("txt1", "Given Name:", ""),
+                # Text input for a surname with an empty default value
+                textInput("txt2", "Surname:", "")
+            ),
+            mainPanel(                # Defines the main panel for output display
+                h1("Header 1"),       # Header (h1) at the top of the main panel
+                h4("Output 1"),       # Smaller header (h4) indicating the section for output
+                # Output display area where the server's text output will be shown
+                verbatimTextOutput("txtout")
+            )
+        ),
+        # Additional tabs in the navbar with placeholder content
+        tabPanel("Navbar 2", "This panel is intentionally left blank"),
+        tabPanel("Navbar 3", "This panel is intentionally left blank")
+    )
 )
 ```
 
@@ -88,8 +94,11 @@ This section defines the UI layout using a `fluidPage` with a cerulean theme fro
 ### Define Server Function
 
 ```{r}
+# Define the server logic of the application
 server <- function(input, output) {
+    # Create a reactive text output based on user input
     output$txtout <- renderText({
+        # Concatenate the values from the text input fields 'txt1' and 'txt2'
         paste(input$txt1, input$txt2, sep = " ")
     })
 }
@@ -98,6 +107,7 @@ server <- function(input, output) {
 ### Create Shiny Application
 
 ```{r}
+# Run the application by combining the UI and server components
 shinyApp(ui = ui, server = server)
 ```
 
