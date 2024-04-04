@@ -113,7 +113,7 @@ shinyApp(ui = ui, server = server)
 
 Once the application runs, it will open in your default web browser or within an RStudio pane (if using RStudio). You can interact with the application by entering a given name and surname, which will be concatenated and displayed in the output area on the web page.
 
-## Interactive Histogram
+## Interactive Histogram Application
 
 To create a Shiny app that displays a histogram of air quality data using `ggplot2`, we'll organise the code by splitting it into several files, each dedicated to a specific part of the app. 
 
@@ -219,3 +219,121 @@ Set up and run the Shiny app. It loads the shiny library, sources the UI and ser
 # Run application via
 shiny::runApp()
 ```
+
+## Play Golf Application
+
+### Project Structure
+
+```
+play_golf_app/
+│
+├── app.R                  # app.R: Initializes and runs the Shiny app.
+│
+├── R/
+│   ├── ui.R               # R/ui.R: Contains the UI definition.
+│   ├── server.R           # R/server.R: Contains the server logic.
+```
+
+### Code Snippet
+
+
+```r
+# R/ui.R
+library(shiny)
+library(shinythemes)
+
+# Define UI for app
+ui <- fluidPage(theme = shinytheme("united"),
+  
+  # Page header
+  headerPanel('Play Golf?'),
+  
+  # Sidebar for input parameters
+  sidebarPanel(
+    HTML("<h3>Input parameters</h3>"),
+    selectInput("outlook", label = "Outlook:", 
+                choices = list("Sunny" = "sunny", "Overcast" = "overcast", "Rainy" = "rainy"), 
+                selected = "Rainy"),
+    sliderInput("temperature", "Temperature:",
+                min = 64, max = 86,
+                value = 70),
+    sliderInput("humidity", "Humidity:",
+                min = 65, max = 96,
+                value = 90),
+    selectInput("windy", label = "Windy:", 
+                choices = list("Yes" = "TRUE", "No" = "FALSE"), 
+                selected = "TRUE"),
+    actionButton("submitbutton", "Submit", class = "btn btn-primary")
+  ),
+  
+  # Main panel for displaying output
+  mainPanel(
+    tags$label(h3('Status/Output')),  # Status/Output Text Box
+    verbatimTextOutput('contents'),
+    tableOutput('tabledata')  # Prediction results table
+  )
+)
+```
+
+This file defines the user interface of your Shiny app. It determines what the app looks like and contains the elements that the user will interact with.
+
+
+```r
+# R/server.R
+library(shiny)
+library(randomForest)
+library(RCurl)  # For fetching online data
+library(data.table)  # Potentially for data manipulation
+
+# Server logic
+server <- function(input, output, session) {
+
+  # Prepare the input data for prediction
+  datasetInput <- reactive({  
+    # Create a data frame with input values
+    df <- data.frame(
+      outlook = as.character(input$outlook),
+      temperature = as.numeric(input$temperature),
+      humidity = as.numeric(input$humidity),
+      windy = as.logical(input$windy),
+      stringsAsFactors = FALSE
+    )
+
+    # Convert factors as needed
+    df$outlook <- factor(df$outlook, levels = c("overcast", "rainy", "sunny"))
+    return(df)
+  })
+  
+  # Compute and display the prediction
+  observeEvent(input$submitbutton, {
+    # Ensure model is available and then make predictions
+    test <- datasetInput()
+    prediction <- predict(model, newdata = test)
+    probabilities <- predict(model, newdata = test, type = "prob")
+    output$contents <- renderPrint({ "Calculation complete." })
+    output$tabledata <- renderTable({
+      data.frame(Prediction=prediction, Probabilities=round(probabilities, 3))
+    })
+  })
+}
+
+```
+
+This file contains the server logic of your Shiny app. It defines how the app responds to user inputs and computes the outputs.
+
+```r
+# app.R
+library(shiny)
+# Assuming 'ui.R' and 'server.R' are in the same directory as 'app.R'
+source("ui.R")
+source("server.R")
+
+# Load data and build model (These steps could also be moved to server.R if dynamic updating is needed)
+weather <- read.csv(text = getURL("https://raw.githubusercontent.com/dataprofessor/data/master/weather-weka.csv"))
+model <- randomForest(play ~ ., data = weather, ntree = 500, mtry = 4, importance = TRUE)
+
+# Run the application
+shinyApp(ui = ui, server = server)
+```
+
+Serves as the main script to run the app, sourcing the UI and server scripts. It also includes the steps to load the data and train the model. Depending on the application's needs, you might choose to load and train the model directly within server.R to keep the model up-to-date or handle dynamic datasets.
