@@ -35,10 +35,11 @@ Upon completion of testing, all interns & open source contributors are instructe
 For more information, visit the [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository) wiki page.
 
 ## Current Objectives
-- [ ] 1. Gather FCS testing files & add appropriate README.md files within the ```Data``` directory in this codebase
-- [ ] 2. Set up testing infrastructure
-- [ ] 3. Test & report the output of this & Marek Cmero's web application
-- [ ] 4. Deploy Marek Cmero's web application onto WEHI's server
+- [ ] 1. Reorganise the current codebase by separating [FCSLOG](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/FCSLOG) and [Shiny-app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Shiny%E2%80%90app) implementations
+- [ ] 2. Add README.md files specifically for test data, and if possible find more FCS and Index Primer Test
+- [ ] 3. Set up [testing infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure)
+- [ ] 4. Test and report the output of this and Marek Cmero's web application
+- [ ] 5. [Deploy]() Marek Cmero's web application onto WEHI's server
 
 ## Essential Wiki Pages
 1. [Onboarding Checklist](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Onboarding-Checklist): a collection of resources that WEHI research software engineer interns & contributors MUST familiarise themselves with before contributing to the project
