@@ -357,4 +357,79 @@ model <- randomForest(play ~ ., data = weather, ntree = 500, mtry = 4, importanc
 shinyApp(ui = ui, server = server)
 ```
 
-Serves as the main script to run the app, sourcing the UI and server scripts. It also includes the steps to load the data and train the model. Depending on the application's needs, you might choose to load and train the model directly within server.R to keep the model up-to-date or handle dynamic datasets.
+It serves as the main script to run the app, sourcing the UI and server scripts. It also includes the steps to load the data and train the model. Depending on the application's needs, you might choose to load and train the model directly within the server.R to keep the model up-to-date or handle dynamic datasets.
+
+
+
+## BMI Calculator
+
+This Shiny application demonstrates how to build and run a simple web application using the Shiny package in R. The application allows users to input their height and weight, calculates their Body Mass Index (BMI), and displays the result. This example showcases the interaction between UI inputs and server-side processing to produce dynamic web content.
+
+### Code Snippet
+
+```r
+# ui.R
+ui <- fluidPage(
+    theme = shinytheme("united"),
+    navbarPage("BMI Calculator:",
+        tabPanel("Home",
+            sidebarPanel(
+                HTML("<h3>Input parameters</h3>"),
+                sliderInput("height", "Height", value = 175, min = 40, max = 250),
+                sliderInput("weight", "Weight", value = 70, min = 20, max = 100),
+                actionButton("submitbutton", "Submit", class = "btn btn-primary")
+            ),
+            mainPanel(
+                tags$label(h3('Status/Output')),
+                verbatimTextOutput('contents'),
+                tableOutput('tabledata')
+            )
+        ),
+        tabPanel("About",
+            titlePanel("About"),
+            div(includeMarkdown("about.md"), align="justify")
+        )
+    )
+)
+```
+
+```
+# server.R
+server <- function(input, output, session) {
+    datasetInput <- reactive({
+        bmi <- input$weight / ((input$height/100) ^ 2)
+        bmi <- data.frame(BMI = bmi)
+    })
+    
+    output$contents <- renderPrint({
+        if (input$submitbutton > 0) {
+            isolate("Calculation complete.")
+        } else {
+            "Server is ready for calculation."
+        }
+    })
+    
+    output$tabledata <- renderTable({
+        if (input$submitbutton > 0) {
+            isolate(datasetInput())
+        }
+    })
+}
+```
+
+```
+# Create Shiny Application
+shinyApp(ui = ui, server = server)
+```
+
+
+## Conclusion
+
+
+Shiny by RStudio makes it extraordinarily simple for R users to turn analyses into interactive web applications that anyone can use. Much of the complexity involved in web development is abstracted away, allowing you to focus on the functionality of your application rather than the underlying technology. The process is akin to assembling a set of Lego blocks: you select the necessary components, configure them to handle the data and user inputs correctly, and assemble them to build your application. Each part, from input handlers to reactive expressions and output renderers, is designed to work seamlessly together, ensuring that your script executes the intended tasks efficiently.
+
+With Shiny, the intricacy of web development is reduced to straightforward R scripting. Whether it's constructing the UI with `fluidPage` and various layout functions, processing user inputs with `reactive` expressions, or generating outputs with `render` functions, the development process is intuitive and accessible. Shiny even simplifies deploying and sharing your applications, offering options for hosting on a personal server or the web via platforms like shinyapps.io.
+
+For those new to Shiny, the package's comprehensive [gallery](https://shiny.rstudio.com/gallery/) is an invaluable resource, showcasing a wide range of applications with source code to learn from. The [Shiny User's Guide](https://shiny.rstudio.com/articles/) provides detailed documentation and tutorials to help you get started and advance your skills.
+
+Shiny empowers R users to build and share web applications with minimal fuss. By abstracting away the complexities of web programming, you can concentrate on what you do best: analysing data and building interactive tools to explore those analyses. The simplicity of piecing together the components of your application, much like building with Lego, makes Shiny a powerful tool in your data science toolkit. For further exploration and information, visit the [Shiny Dev Center](https://shiny.rstudio.com/tutorial/) where you can find extensive tutorials, articles, and examples to guide you through building Shiny applications.
