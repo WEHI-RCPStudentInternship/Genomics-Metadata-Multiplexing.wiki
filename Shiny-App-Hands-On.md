@@ -112,3 +112,110 @@ shinyApp(ui = ui, server = server)
 ```
 
 Once the application runs, it will open in your default web browser or within an RStudio pane (if using RStudio). You can interact with the application by entering a given name and surname, which will be concatenated and displayed in the output area on the web page.
+
+## Interactive Histogram
+
+To create a Shiny app that displays a histogram of air quality data using `ggplot2`, we'll organise the code by splitting it into several files, each dedicated to a specific part of the app. 
+
+### Project Structure
+
+The project will be structured as follows, with each file dedicated to a particular aspect of the application:
+
+```
+your_shiny_app/
+│
+├── app.R           # app.R: Initializes and runs the Shiny app.
+│
+├── R/              # R/ui.R: Contains the UI definition.
+│   ├── ui.R
+│   ├── server.R    # R/server.R: Contains the server logic.
+│   └── plot.R      # R/plot.R: Contains the plotting logic using ggplot2.
+│
+└── README.md
+```
+
+### Code snippet
+
+```r
+# R/plot.R
+library(ggplot2)
+
+generatePlot <- function(data, bins) {
+  data <- na.omit(data)  # Remove missing values from the data
+  ggplot(data, aes(x = Ozone)) +  # Create a ggplot object for ozone data
+    geom_histogram(bins = bins, fill = "#75AADB", color = "black") +  # Add histogram layer
+    theme_minimal() +  # Use a minimal theme for the plot
+    labs(x = "Ozone Level", y = "Frequency", title = "Histogram of Ozone Levels")  # Add labels
+}
+```
+
+* Lines 1-2: Load the ggplot2 package and define a function generatePlot that takes a dataset and a number of bins as arguments.
+* Line 3: Remove missing values (NAs) from the dataset to prepare for plotting.
+* Lines 4-7: Construct the histogram using ggplot2. This includes setting the aesthetic (aes) to use the Ozone column for the x-axis, defining the histogram look with geom_histogram, applying a minimal theme for aesthetic purposes, and labeling the axes and the plot.
+
+```r
+# R/server.R
+source("R/plot.R")
+
+server <- function(input, output) {
+  output$distPlot <- renderPlot({
+    bins <- input$bins  # Get the number of bins from the user input
+    generatePlot(airquality, bins)  # Call the plotting function with the input value
+  })
+}
+```
+
+* Line 1: Sources the plot.R file, making the generatePlot function available.
+* Lines 3-7: Defines the server-side logic for the Shiny app. It uses renderPlot to dynamically create the histogram based on the number of bins specified by the user (input$bins). This input is obtained from the UI slider component.
+
+```r
+# R/ui.R
+library(shiny)
+
+# Define UI for app
+ui <- fluidPage(
+  
+  titlePanel("Ozone Levels Histogram"),  # App title
+  
+  sidebarLayout(  # Layout with sidebar and main panel
+    
+    sidebarPanel(  # Sidebar for inputs
+      sliderInput("bins",
+                  "Number of bins:",
+                  min = 1,
+                  max = 50,
+                  value = 30)  # Slider input for number of bins
+    ),
+    
+    mainPanel(  # Main panel for displaying outputs
+      plotOutput("distPlot")  # Display the histogram plot
+    )
+  )
+)
+```
+
+* Line 1: Load the shiny package.
+* Lines 3-17: Define the user interface (UI) for the app. It includes:
+* A title panel (titlePanel) for the app's title.
+* A sidebar layout (sidebarLayout) that contains:
+* A sidebar panel (sidebarPanel) with a slider input (sliderInput) that allows the user to select the number of bins for the histogram.
+* A main panel (mainPanel) where the histogram (plotOutput) will be displayed.
+
+```r
+# app.R
+library(shiny)
+
+# Source UI and server components
+source("R/ui.R")
+source("R/server.R")
+
+# Create Shiny app
+shinyApp(ui = ui, server = server)
+```
+
+Set up and run the Shiny app. It loads the shiny library, sources the UI and server logic from their respective files, and then initializes the app with shinyApp, specifying the UI and server components.
+
+```r
+# Run application via
+shiny::runApp()
+```
