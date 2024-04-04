@@ -30,3 +30,75 @@ Shiny also includes features for handling reactivity and output rendering more e
 For demos, please visit [Shiny Gallery](https://shiny.posit.co/r/gallery/).
 
 By leveraging R and Shiny, users can create powerful web applications that are both interactive and visually appealing, making data analysis and visualisation more accessible and engaging. Whether for data exploration, educational purposes, or showcasing research findings, Shiny applications offer a versatile platform for sharing insights and engaging with your audience.
+
+## Simple Shiny Application
+
+This basic application demonstrates the core concepts of building and running a Shiny application, showcasing the interaction between UI inputs and server-side processing to produce dynamic web content. This code snippet illustrates the basics of creating a web application using the Shiny package in R. The application enables users to input their given name and surname, which are then concatenated and displayed as output in the application.
+
+Main Components
+
+* User Interface (UI): This is defined with `fluidPage`, incorporates a theme from `shinyThemes`, and is structured with a navbar containing tabs, a sidebar for inputs, and a main panel for output.
+* Server Function: Processes inputs and generates outputs. Here, it concatenates the given name and surname.
+* Shiny Application Object: Created by combining the UI and server components, making the application ready.
+
+Run the Application:
+
+* Copy the entire code snippet into an R script file (`.R`).
+* Make sure you're in the directory containing the script or set the working directory to this location with `setwd("/path/to/directory")`.
+* Run the script in R. This can be done in RStudio by clicking the "Run App" button or by sourcing the script file with `source("/path/to/your_script.R")`.
+
+
+### library dependencies
+
+```{r}
+# If you haven't already installed the shiny and shinythemes packages, you can do so by running:
+# install.packages("shiny")
+# install.packages("shinythemes")
+library(shiny)
+library(shinythemes)
+```
+
+### Define User Interface (UI)
+
+```{r}
+ui <- fluidPage(theme = shinytheme("cerulean"),
+                navbarPage(
+                    "My first app",
+                    tabPanel("Navbar 1",
+                             sidebarPanel(
+                                 tags$h3("Input:"),
+                                 # field: [inputID, label, value]
+                                 textInput("txt1", "Given Name:", ""),
+                                 textInput("txt2", "Surname:", "")
+                             ),
+                             mainPanel(
+                                 h1("Header 1"),
+                                 h4("Output 1"),
+                                 verbatimTextOutput("txtout")
+                             )
+                    ),
+                    tabPanel("Navbar 2", "This panel is intentionally left blank"),
+                    tabPanel("Navbar 3", "This panel is intentionally left blank")
+                )
+)
+```
+
+This section defines the UI layout using a `fluidPage` with a cerulean theme from `shinythemes`. It includes a navigation bar (`navbarPage`) with three tabs. The first tab contains a sidebar for input (with two text fields for given name and surname) and a main panel for displaying output.
+
+### Define Server Function
+
+```{r}
+server <- function(input, output) {
+    output$txtout <- renderText({
+        paste(input$txt1, input$txt2, sep = " ")
+    })
+}
+```
+
+### Create Shiny Application
+
+```{r}
+shinyApp(ui = ui, server = server)
+```
+
+Once the application runs, it will open in your default web browser or within an RStudio pane (if using RStudio). You can interact with the application by entering a given name and surname, which will be concatenated and displayed in the output area on the web page.
