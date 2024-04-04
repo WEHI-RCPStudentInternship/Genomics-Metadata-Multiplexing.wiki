@@ -49,4 +49,5 @@ For more information, visit the [Sister Repository](https://github.com/WEHI-Rese
 5. [Shiny-app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Shiny%E2%80%90app): Documentation for 2nd attempt of the web application developed by the 2023-2024 Summer Intake
 8. [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository): Information about the web application's features
 7. [Testing Infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure): Contains details about the logic used to compare this repository's & Marek Cmero's FCS merge application output, alongside the relevant findings
+8. [Deployment Overhaul](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Deployment-Overhail): Contains details about how the sister repository will be redeployed onto WEHI servers
 8. [Contributors](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Contributors): A list of people who were or currently involved in the project
