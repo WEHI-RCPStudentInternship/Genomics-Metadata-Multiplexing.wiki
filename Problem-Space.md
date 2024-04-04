@@ -65,6 +65,11 @@ The GMM project aims to implement a web application that **AUTOMATES** the afore
 - Need to consider adding a page for video examples of how to use UI
 - WEHI servers are only capable of running full stack R Shiny code (i.e. backend cannot make calls to Python libraries)
 
+### Deployment
+The web application will need to be deployed exclusively onto WEHI's servers for 2 reasons:
+1. Although this codebase is public, the data and files uploaded to the application is confidential to WEHI
+2. Deployment onto external platforms such as AWS costs money
+
 ### 1st Implementation (fcslog)
 - Developed by the 2023 SM2 intake under the [fcslog](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/fcslog) directory
 - For more information (description, features, and limitations) see [FCSLOG](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/FCSLOG) wiki page
