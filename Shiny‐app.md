@@ -74,7 +74,7 @@ The following are links to video demos:
 - [Shiny for Python](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/_layouts/15/stream.aspx?id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2FGenomics%20Metadata%20Multiplexing%2F2023%2D2024%20Summer%20Technical%20Notes%2FShiny%20web%2FShiny%20for%20Python%2Fapp%5Fpython%5Ffinal%2Emov&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopiedShareExpControl%2Eview)
 
 ### Software Dependencies
-For the Shiny for Python implementation, see the [README.md]() for installation instructions
+For the Shiny for Python implementation, see the [README.md](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Shiny-app/Shiny%20for%20R) for installation instructions
 <table>
     <tr>
         <th>Shiny for R</th>
