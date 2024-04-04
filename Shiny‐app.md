@@ -84,10 +84,14 @@ For the Shiny for Python implementation, see the [README.md]() for installation 
 </table>
 
 ### Shiny for Python Backend Logic
-
+<a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/shiny-app-images/shiny-app-python-backend-logic.png">
+    <img width="610" alt="Diagram of the Shiny for Python backend logic" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/shiny-app-images/shiny-app-python-backend-logic.png">
+</a>
 
 ### Shiny for R Backend Logic
-
+<a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/shiny-app-images/shiny-app-r-backend-logic.png">
+    <img width="610" alt="Diagram of the Shiny for R backend logic" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/shiny-app-images/shiny-app-r-backend-logic.png">
+</a>
 
 ## Limitations
 
