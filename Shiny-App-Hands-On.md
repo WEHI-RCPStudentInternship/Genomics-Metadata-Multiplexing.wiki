@@ -4,7 +4,7 @@ This wiki adopted from [Web Apps in R: Building your First Web Application in R]
 
 ## What is Shiny
 
-Shiny is an R package that enables users to develop interactive web applications directly within R. It is designed to facilitate the creation of web applications by those already familiar with R, without the need for extensive web development experience. Shiny applications have many uses, from displaying simple data visualisations to hosting more complex analytical tools. To enhance the functionality and appearance of Shiny applications, several extension packages are available, such as Shiny themes for customising the look and Shiny dashboards for creating dashboards. Once developed, Shiny applications can be deployed on a personal server or hosted on the web via platforms like shinyapps.io, allowing for easy access and sharing.
+Shiny is an R package that enables users to develop interactive web applications directly within R. It is designed to facilitate the creation of web applications for those already familiar with R without the need for extensive web development experience. Shiny applications have many uses, from displaying simple data visualisations to hosting more complex analytical tools. Several extension packages are available to enhance the functionality and appearance of Shiny applications, such as Shiny themes for customising the look and Shiny dashboards for creating dashboards. Once developed, Shiny applications can be deployed on a personal server or hosted on the web via platforms like shinyapps.io, allowing for easy access and sharing.
 
 ## Structure of Shiny Web App
 
@@ -60,7 +60,7 @@ library(shinythemes)
 
 ### Define User Interface (UI)
 
-```{r}
+```r
 # Define the user interface (UI) of the application
 ui <- fluidPage(
     theme = shinytheme("cerulean"),   # Apply the 'cerulean' theme from shinythemes
@@ -93,7 +93,7 @@ This section defines the UI layout using a `fluidPage` with a cerulean theme fro
 
 ### Define Server Function
 
-```{r}
+```r
 # Define the server logic of the application
 server <- function(input, output) {
     # Create a reactive text output based on user input
@@ -106,7 +106,7 @@ server <- function(input, output) {
 
 ### Create Shiny Application
 
-```{r}
+```r
 # Run the application by combining the UI and server components
 shinyApp(ui = ui, server = server)
 ```
