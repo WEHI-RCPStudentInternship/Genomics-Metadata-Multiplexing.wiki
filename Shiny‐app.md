@@ -111,3 +111,8 @@ This codebase has problems with deployment on WEHI's [Milton HPC on Open OnDeman
     - FlowKit requires Python version ≥ 3.7, but virtual environments are stuck at 3.6 and do not know how upgrade
 
 ## The Future Of This Implementation
+As per the [The Future Of This Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#the-future-of-this-repository) section within the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space) wiki page, this implementation will NOT be further developed or deployed.
+
+Instead the Shiny-app codebase will be used to test the integrity of [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator)'s 3rd operation, being the merge data into spreadsheet (i.e. FCS + Index Primer(s) = Experiment).
+
+See the [Testing Infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure) wiki page for more information.
