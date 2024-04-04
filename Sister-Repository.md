@@ -2,9 +2,7 @@ This wiki page contains the following contents:
 1. [Description](#description)
 2. [Features](#features)
 3. [Input Files](#input-files)
-4. [Testing](#testing)
-5. [Deployment Overhaul](#deployment-overhaul)
-6. [Before Contributing To This Repository](#before-contributing-to-this-repository)
+4. [Goal Overview For The GMM Team](#goal-overview-for-the-gmm-team)
 
 ## Description
 The sister repository, [```celseq-sample-sheet-generator```](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator), was concurrently developed by Marek Cmero, a Senior Research Officer at WEHI.
@@ -29,15 +27,20 @@ In order to support the 3 operations mentioned above, an assortment of the follo
 - **Sample sheet (i.e. Index Primer)**: contains cell indexes; this is what we want to merge the data into.
 - **Template sheet**: template for the sample sheet. If the user has started from a plate spreadsheet, they will want to use this template to insert the correct samples into the right well-position row. The indexes are always the same per row, so the template stays the same. If the user just wants to add the FACS data to their existing spreadsheet, they will upload a sample sheet instead of a template sheet.
 
-## Testing
+## Goal Overview For The GMM Team
+Since this repository is now the **PRIMARY** codebase for development and deployment, all interns and open source contributors part of GMM team are tasked with 2 more tasks to finish this project:
+1. Testing: The 3 operations mentioned above need to be tested for validity
+2. Deployment Overhaul: The web application needs to be redesigned to exclusively run on WEHI resources only 
 
-
-## Deployment Overhaul
-
-
-## Before Contributing To This Repository
+### Before Contributing To The Sister Repository
 1. All code developed by interns & open source contributors must be made on the [gmm]() branch
 2. Development must be related to one of the following topics:
     - Testing: comparing the outputs of the celseq-sample-sheet-generator to the Genomics-Metadata-Multiplexing repository
     - Deployment: matters relating to making the web application available to WEHI's internal servers
 3. When the testing & deployment phases are done, the gmm branch may be merged to [main]()
+
+### Testing
+Due to the lack of test data, this codebase needs to tested extensively before the deployment overhaul phase. For an **OVERVIEW** of how testing will be conducted, read the [The Future Of This Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#the-future-of-this-repository) section within the Problem Space wiki page. Otherwise, refer to the [Testing Infastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure) wiki page.
+
+### Deployment Overhaul
+The web application is currently deployed externally on AWS Elastic Beanstalk which is costing WEHI money. The web application needs to be deployment on [WEHI's Milton HPC on Ondemand](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/_layouts/15/Doc.aspx?sourcedoc=%7B488B868B-75AA-460E-AEA8-ACE0EF2CC5E2%7D&file=Technical%20Notes%20Shiny.docx&action=default&mobileredirect=true&isSPOFile=1) to prevent expenses.
