@@ -8,6 +8,9 @@ This wiki page contains the following contents:
 
 If needed, please consult the official GMM's [WEHI Research Computing Platform](https://wehi-researchcomputing.github.io/student-genomics-metadata.html) & [FAQ](https://wehi-researchcomputing.github.io/faq) pages.
 
+For development, visit the GMM **(SECONDARY)** [codebase](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing).
+> NOTE: This repository was developed by WEHI's research software engineer interns & open source contributors.
+
 ## Overview
 
 The GMM project at WEHI is tasked with automating processes within the [CEL-Seq2 workflow](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/files/13985195/GMM.Workflow.Diagram.Ver.3.0.pdf) via web applications. CEL-Seq2 is a single-cell RNA sequencing protocol used by researchers at WEHI.
@@ -19,8 +22,6 @@ These FCS files are then **MANUALLY** combined with a Index Primer file/spreadsh
 The GMM project aims to implement a web application that **AUTOMATES** the aforementioned merge process between FCS files & the Index Primer file/spreadsheet. This web application is then deployed onto WEHI servers via R Shiny or Ondemand for researchers to use anytime.
 
 For more information on the project's implementation, benefits & future, please visit the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space) wiki page.
-
-> NOTE: This repository was developed by WEHI's research software engineer interns & open source contributors.
 
 ## Sister Repository
 
