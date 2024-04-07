@@ -40,6 +40,8 @@ renv::restore()
 
 This will start the process of restoring the packages as specified in your `renv.lock` file, ensuring that you have the correct versions of packages that were used in the development environment.
 
+If there is no activated project, please select the option: `1. Activate the project and use the project library`.
+
 ## Step 4: Running the Code
 
 **Run `app.R`:**
