@@ -15,8 +15,8 @@ The 2 implementations convert FCS files into CSV files. FlowKit was used instead
 
 It is important to note that **BOTH** implementations output the same values given the same data. Furthermore, this implementation is considered **PARTIAL** as although it merges multiple FCS files together, it does **NOT** merge the Index Primer files that is needed to produce the Experiement spreadsheet.
 
-<a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown-assets/shiny-app-images/shiny-app-project-scope.png">
-    <img width="610" alt="Diagram of Shiny-app project scope" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown-assets/shiny-app-images/shiny-app-project-scope.png">
+<a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/shiny_app_images/shiny_app_project_scope.png">
+    <img width="610" alt="Diagram of Shiny-app project scope" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/shiny_app_images/shiny_app_project_scope.png">
 </a>
 
 Before the development of the FCS merge app, an analysis into the differences between flow cytometry tools such as [FlowJo](https://www.flowjo.com/), [FCSParser](https://pypi.org/project/fcsparser/), [FlowCytometryTools (FlowIO)](https://eyurtsev.github.io/FlowCytometryTools/) and [FlowKit](https://flowkit.readthedocs.io/en/latest/) was conducted to ascertain which software package was best suited to help in the FCS merge process. Naturally, this analysis will form a part of this wiki page.
@@ -42,16 +42,16 @@ Useful resources related to this codebase:
 - ```Channel``` values are **TRANSFORMED** scale values and fall into two types:
     - ```Scatter``` channel requires a **linear** transformation
     - ```Fluoro``` channel requires a **logicle** transformation
-<a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown-assets/shiny-app-images/shiny-app-channel-types.png">
-    <img width="610" alt="Diagram of Channel value breakdown" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown-assets/shiny-app-images/shiny-app-channel-types.png">
+<a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/shiny_app_images/shiny_app_channel_types.png">
+    <img width="610" alt="Diagram of Channel value breakdown" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/shiny_app_images/shiny_app_channel_types.png">
 </a>
 
 ### Scaling Factor For Channel Values
 - Scatter channel is scaled up by a unit of 1024
 - Fluoro channel is scaled up by a unit of 1022
 > CONCLUSION: FlowKit essentially outputs the **SAME** values as FlowJo (i.e. very close to 100%)
-<a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown-assets/shiny-app-images/shiny-app-flowjo-flowkit-comparison.png">
-    <img width="610" alt="Diagram of scaling factor analysis" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown-assets/shiny-app-images/shiny-app-flowjo-flowkit-comparison.png">
+<a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/shiny_app_images/shiny_app_flowjo_flowkit_comparison.png">
+    <img width="610" alt="Diagram of scaling factor analysis" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/shiny_app_images/shiny_app_flowjo_flowkit_comparison.png">
 </a>
 
 ### Values Used By Subject Matter Experts
@@ -95,13 +95,13 @@ For the Shiny for Python implementation, see the [README.md](https://github.com/
 </table>
 
 ### Shiny for Python Backend Logic
-<a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown-assets/shiny-app-images/shiny-app-python-backend-logic.png">
-    <img width="610" alt="Diagram of the Shiny for Python backend logic" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown-assets/shiny-app-images/shiny-app-python-backend-logic.png">
+<a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/shiny_app_images/shiny_app_python_backend_logic.png">
+    <img width="610" alt="Diagram of the Shiny for Python backend logic" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/shiny_app_images/shiny_app_python_backend_logic.png">
 </a>
 
 ### Shiny for R Backend Logic
-<a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown-assets/shiny-app-images/shiny-app-r-backend-logic.png">
-    <img width="610" alt="Diagram of the Shiny for R backend logic" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown-assets/shiny-app-images/shiny-app-r-backend-logic.png">
+<a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/shiny_app_images/shiny_app_r_backend_logic.png">
+    <img width="610" alt="Diagram of the Shiny for R backend logic" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/shiny_app_images/shiny_app_r_backend_logic.png">
 </a>
 
 ## Limitations
