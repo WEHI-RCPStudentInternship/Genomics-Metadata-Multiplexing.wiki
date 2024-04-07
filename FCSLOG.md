@@ -16,7 +16,8 @@ The Experiment spreadsheet is used during the Sequencing and demultiplexing step
 
 Useful resources related to this codebase:
 - [2023 SM2 Presentation](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/_layouts/15/stream.aspx?id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2FGenomics%20Metadata%20Multiplexing%2FFinal%20Presentation%20%2D%20Semester%202%202023%20%2D%20Genomics%20Metadata%20Multiplexing%2D20231017%5F150540%2DMeeting%20Recording%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
-- [2023 SM2 Technical Notes](https://wehieduau.sharepoint.com/:f:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023%20Semester%202%20Technical%20Notes?csf=1&web=1&e=5UJ6UB)
+- [2023 SM2 Technical Notes](https://wehieduau.sharepoint.com/:f:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023%20Semester%202%20Technical%20Notes?csf=1&web=1&e=5UJ6UB)\
+- [2023 SM2 Logbook](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023%20Semester%202%20Technical%20Notes/2023%20Semester%202/2023%20S2%20Project%20Logbook.docx?d=wf19f1c1abfd447d880534266aaad8c0f&csf=1&web=1&e=TZGc6n)
 
 ## Features
 - Outputs a Flow Cytometry Experiment Spreadsheet within a **minute**
