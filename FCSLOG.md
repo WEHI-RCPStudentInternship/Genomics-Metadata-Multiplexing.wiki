@@ -24,8 +24,8 @@ Useful resources related to this codebase:
 - Preview functionality for exporting files
 
 ## Architecture Overview
-<a title="Click to see full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown-assets/fcslog-images/fcslog-architecture-overview.png">
-    <img width="650" alt="Overview of the application's architecture" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown-assets/fcslog-images/fcslog-architecture-overview.png">
+<a title="Click to see full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/fcslog_images/fcslog_architecture_overview.png">
+    <img width="650" alt="Overview of the application's architecture" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/fcslog_images/fcslog_architecture_overview.png">
 </a>
 
 ## Frontend
@@ -34,7 +34,7 @@ The frontend utilises [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) 
 ### User Interface & Wireframes
 The frontend was designed via wireframes. The website has a total of 5 pages being the Home, Tutorial, Generator and Contact pages. The following are links to the frontend resources:
 - [Wireframes](https://wehieduau.sharepoint.com/:b:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023%20Semester%202%20Technical%20Notes/Diagram/[Wireframe.pdf](https://wehieduau.sharepoint.com/:b:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023%20Semester%202%20Technical%20Notes/Diagram/Wireframe.pdf?csf=1&web=1&e=sjkOLU)?csf=1&web=1&e=sjkOLU)
-- [UI Workflow](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/wiki-assets/fcslog-images/fcslog-ui-workflow.png)
+- [UI Workflow](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/fcslog_images/fcslog_ui_workflow.png)
 
 ### Input File Rules
 - Requires at least 1 FCS file along with 1 corresponding Index Primer file
@@ -45,21 +45,21 @@ The frontend was designed via wireframes. The website has a total of 5 pages bei
     - Naming Convention: LC(Plate Number)_Primer.xlsx
     - Example: LC370_Primer.xlsx
 - NOTE: The corresponding file of FCS_LC370.fcs is LC370_Primer.xlsx as they share the same plate number
-- The [merging mechanism]() relies on string comparison to know which files to pair and merge together
+- The [merging mechanism](#merge-mechanism) relies on string comparison to know which files to pair and merge together
 
 ### Automatic FCS and Index Primer Organisation
 After the merge process, the web application will sort the constituent files into an Index Primer or FCS directory, as seen below:
 
-<a title="Click to see full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown-assets/fcslog-images/fcslog-automatic-file-sorting.png">
-    <img width="450" alt="Diagram of automatic file organisation" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown-assets/fcslog-images/fcslog-automatic-file-sorting.png">
+<a title="Click to see full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/fcslog_images/fcslog_automatic_file_sorting.png">
+    <img width="450" alt="Diagram of automatic file organisation" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/fcslog_images/fcslog_automatic_file_sorting.png">
 </a>
 
 ## Backend
 
 The backend uses [Flask API (Python)](https://flask.palletsprojects.com/en/3.0.x/), [Jupyter](https://docs.jupyter.org/en/latest/) for testing, and some additional dependencies that vary according to the [merge mechanism](#merge-mechanism) design. Additionally the backend architecture is as follows:
 
-<a title="Click to see full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown-assets/fcslog-images/fcslog-backend-overview.png">
-    <img width="450" alt="Diagram of backend architecture" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown-assets/fcslog-images/fcslog-backend-overview.png">
+<a title="Click to see full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/fcslog_images/fcslog_backend_overview.png">
+    <img width="450" alt="Diagram of backend architecture" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/fcslog_images/fcslog_backend_overview.png">
 </a>
 
 ### Merge Mechanism
@@ -69,8 +69,8 @@ The merge process has 2 steps:
 1. Merge by Column: merges the corresponding FCS & Index Primer files together
 2. Merge by Row: merges the resultant files from step 1 to produce the Experiment spreadsheet
 
-<a title="Click to see full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown-assets/fcslog-images/fcslog-merge-mechanism.png">
-    <img width="450" alt="Diagram of the merge mechanism" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown-assets/fcslog-images/fcslog-merge-mechanism.png">
+<a title="Click to see full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/fcslog_images/fcslog_merge_mechanism.png">
+    <img width="450" alt="Diagram of the merge mechanism" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/fcslog_images/fcslog_merge_mechanism.png">
 </a>
 
 The merge mechanism had 2 backend designs. The 2nd design is currently used.
