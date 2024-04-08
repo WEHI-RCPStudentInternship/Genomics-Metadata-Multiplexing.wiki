@@ -9,6 +9,11 @@ The contents of this wiki page include:
 
 Testing will cover functional, performance, usability, and compatibility aspects of both projects, with an emphasis on automated processes for continuous validation.
 
+### Test Data
+Files relating to FCS, Index Primer, and other template files can be found within the [sample_data](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/sample_data) directory.
+
+NOTE: Currently waiting for Sijia to organise index primer files
+
 ## Scope
 
 - Functional verification of the Shiny/R version of Marek's code and its integration with student work.
@@ -16,8 +21,6 @@ Testing will cover functional, performance, usability, and compatibility aspects
 - Efficiency evaluation in terms of processing time and resource utilisation.
 
 ## Test Setup
-
-### Test Data
 
 **Marek's Code**: Identify and prepare representative FCS files and corresponding plate designs that were previously used with Marek's Flask app for testing.
 
