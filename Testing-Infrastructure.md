@@ -1,5 +1,12 @@
 The contents of this wiki page include:
-1. [Test Data](#test-data): The data used to compare parse in the intern & sister codebases for output comparison
+1. [Objectives](#objectives)
+2. [Scope](#scope)
+3. [Test Data](#test-data)
+4. [Test Setup](#test-setup)
+5. [Test Execution](#)
+6. [Result Comparison And Marginal Error Handling](#result-comparison-and-marginal-error-handling)
+7. [CI/CD](#cicd)
+8. [Miscellaneous](#miscellaneous)
 
 ## Objectives
 
@@ -9,23 +16,21 @@ The contents of this wiki page include:
 
 Testing will cover functional, performance, usability, and compatibility aspects of both projects, with an emphasis on automated processes for continuous validation.
 
-### Test Data
-Files relating to FCS, Index Primer, and other template files can be found within the [sample_data](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/sample_data) directory.
-
-NOTE: Currently waiting for Sijia to organise index primer files
-
 ## Scope
 
 - Functional verification of the Shiny/R version of Marek's code and its integration with student work.
 - Precision and accuracy assessment in data processing, specially with FlowJO processing.
 - Efficiency evaluation in terms of processing time and resource utilisation.
 
+## Test Data
+
+Files relating to FCS, Index Primer, and other template files can be found within the [sample_data](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/sample_data) directory.
+
 ## Test Setup
 
 **Marek's Code**: Identify and prepare representative FCS files and corresponding plate designs that were previously used with Marek's Flask app for testing.
 
 **Student Work**: Utilize outputs from the student project as a baseline for expected results, ensuring these are processed with FlowJo to align with the chosen methodology.
-
 
 ### Test Env
 
@@ -56,7 +61,7 @@ Implement a GitHub Actions workflow:
 
 **Method**: Time the processing of test datasets and mirror resource usage, comparing these metrics to historical data from Marek's Flask app
 
-## Result comparison and marginal error handling
+## Result Comparison And Marginal Error Handling
 
 Implement a comparison script that calculates SHA256 checksums of the output files against the baseline checksums to ensure integrity and accuracy.
 
