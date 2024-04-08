@@ -45,3 +45,7 @@ The following are software packages used in the intern web implementations and t
 - [FCSParser (PyPI)](https://pypi.org/project/fcsparser/) is a Python package that reads FCS files
 
 ## Viewing Raw FCS Files
+1. Install the preferred flow cytometry analysis software on your computer e.g. FlowJo or Flowkit.
+2. Open the software and import the FCS file(s) you want to view.
+3. Explore the data using the software's visualization and analysis tools.
+4. Save and export your analysis results as needed.
