@@ -22,7 +22,7 @@
 
 **Install renv Package:**
 
-If you haven't installed `renv` yet, you can do so by running:
+If you haven't installed `renv` yet, you can do so by running in `R console`:
 
 ```r
 install.packages("renv")
