@@ -1,3 +1,5 @@
+## Test Scopes & Objectives
+
 | Aspect        | Objectives                                                                                                                      | Scope                                                                                                                                                     |
 |---------------|---------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Functional    | Ensure that the GMM and CELSeq projects retain core functionalities and performance post-migration to the WEHI Milton Cloud.   | Functional verification of the Shiny/R version of Marek's code and its integration with student work.                                                     |
@@ -7,19 +9,19 @@
 | Usability     |                                                                                                                                  | Testing will cover functional, performance, usability, and compatibility aspects of both projects, with an emphasis on automated processes for continuous validation. |
 
 
-## Test Data
+### Test Data
 
 Files relating to FCS, Index Primer, and other template files can be found within the [sample_data](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/sample_data) directory.
 
-## Test Flow
+### Test Flow
 
 <img width="1370" alt="image" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/assets/62606765/9e5e3088-ec49-4e76-a212-87d40b41da1e">
 
 **Marek's Code**: Identify and prepare representative FCS files and corresponding plate designs that were previously used with Marek's Flask app for testing.
 
-**Student Work**: Utilize outputs from the student project as a baseline for expected results, ensuring these are processed with FlowJo to align with the chosen methodology.
+**Student Work**: Utilise outputs from the student project as a baseline for expected results, ensuring these are processed with FlowJo to align with the chosen methodology.
 
-### Test Env
+### Test Environment Setup
 
 - Configure a Shiny/R server environment that closely mirrors the target deployment environment on WEHI Milton Cloud.
 - Ensure the environment is equipped with the latest of FlowJo, necessary for pre-processing FCS files.
