@@ -8,7 +8,7 @@ This wiki page contains the following contents:
 
 If needed, please consult the official GMM's [WEHI Research Computing Platform](https://wehi-researchcomputing.github.io/student-genomics-metadata.html) & [FAQ](https://wehi-researchcomputing.github.io/faq) pages.
 
-For development, visit the GMM **(SECONDARY)** [codebase](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing).
+For development, visit the GMM **(PRIMARY)** [codebase](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing).
 > NOTE: This repository was developed by WEHI's research software engineer interns & open source contributors.
 
 ## Overview
@@ -27,11 +27,9 @@ For more information on the project's implementation, benefits & future, please 
 
 Another repository, [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator), was concurrently developed by Marek Cmero, a Senior Research Officer at WEHI.
 
-> IMPORTANT: Due to shift in the GMM project's vision, Marek Cmero's repository will serve as the **PRIMARY** codebase for developing and deploying the web application onto WEHI servers. To understand why, please read [The Future Of This Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#the-future-of-this-repository) section within the Problem Space wiki page.
+> IMPORTANT: Due to a shift in the GMM project's vision, Marek Cmero's repository will serve as the **SECONDARY** codebase for developing the FCS and Index Primer merge web application. To understand why, please read [The Future Of This Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#the-future-of-this-repository) section within the Problem Space wiki page.
 
-This repository exists as [**testbed**](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure) for comparing the output of Marek Cmero's FCS merge application.
-
-Upon completion of testing, all interns & open source contributors are instructed to continue the deployment process on Marek Cmero's repository under the [```gmm```]() branch.
+Marek Cmero's Python/Flask codebase will serve as the backend, while the intern's will make a frontend R Shiny interface.
 
 For more information, visit the [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository) wiki page.
 
