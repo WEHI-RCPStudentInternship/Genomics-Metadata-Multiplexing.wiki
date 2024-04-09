@@ -14,7 +14,7 @@ Written in Python using [Flask API](https://flask.palletsprojects.com/en/3.0.x/)
 - Extract well metadata from FCS files and convert this to a well position naming scheme (e.g., A1, A2 etc.)
 - Take a row-wise sample (experiment) spreadsheet and integrate FACS data into it, merging by plate, sample ID and well position.
 
-To understand **WHY** the sister repository is the **PRIMARY** codebase for development and deployment, please read the [The Future Of This Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#the-future-of-this-repository) section within the Problem Space wiki page.
+To understand **WHY** the sister repository is the **SECONDARY** codebase for development and deployment, please read the [The Future Of This Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#the-future-of-this-repository) section within the Problem Space wiki page.
 
 ## Features
 The web application has 3 operations:
@@ -43,19 +43,12 @@ In order to support the 3 operations mentioned above, an assortment of the follo
 3. Navigate to the application in your web browser to upload and process FCS files.
 
 ## Goal Overview For The GMM Team
-Since this repository is now the **PRIMARY** codebase for development and deployment, all interns and open source contributors part of GMM team are tasked with 2 more tasks to finish this project:
+Since this repository is now the **SECONDARY** codebase, all interns and open source contributors part of GMM team are tasked with 2 more tasks to finish this project:
 1. Testing: The 3 operations mentioned above need to be tested for validity
 2. Deployment Overhaul: The web application needs to be redesigned to exclusively run on WEHI resources only 
-
-### Before Contributing To The Sister Repository
-1. All code developed by interns & open source contributors must be made on the [gmm]() branch
-2. Development must be related to one of the following topics:
-    - Testing: comparing the outputs of the celseq-sample-sheet-generator to the Genomics-Metadata-Multiplexing repository
-    - Deployment: matters relating to making the web application available to WEHI's internal servers
-3. When the testing & deployment phases are done, the gmm branch may be merged to [main]()
 
 ### Testing
 Due to the lack of test data, this codebase needs to tested extensively before the deployment overhaul phase. For an **OVERVIEW** of how testing will be conducted, read the [The Future Of This Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#the-future-of-this-repository) section within the Problem Space wiki page. Otherwise, refer to the [Testing Infastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure) wiki page.
 
 ### Deployment Overhaul
-The web application is currently deployed externally on AWS Elastic Beanstalk which is costing WEHI money. The web application needs to be deployment on [WEHI's Milton HPC on Ondemand](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/_layouts/15/Doc.aspx?sourcedoc=%7B488B868B-75AA-460E-AEA8-ACE0EF2CC5E2%7D&file=Technical%20Notes%20Shiny.docx&action=default&mobileredirect=true&isSPOFile=1) to prevent expenses.
+The web application is currently deployed externally on AWS Elastic Beanstalk which is costing WEHI money. The web application needs to be deployment on [WEHI's Milton HPC on Ondemand or via internal R Shiny servers](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/_layouts/15/Doc.aspx?sourcedoc=%7B488B868B-75AA-460E-AEA8-ACE0EF2CC5E2%7D&file=Technical%20Notes%20Shiny.docx&action=default&mobileredirect=true&isSPOFile=1) to prevent expenses.
