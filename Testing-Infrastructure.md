@@ -1,16 +1,11 @@
-## Objectives
+| Aspect        | Objectives                                                                                                                      | Scope                                                                                                                                                     |
+|---------------|---------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Functional    | Ensure that the GMM and CELSeq projects retain core functionalities and performance post-migration to the WEHI Milton Cloud.   | Functional verification of the Shiny/R version of Marek's code and its integration with student work.                                                     |
+| Compatibility | Validate compatibility with existing WEHI workflows, focusing on data accuracy and processing efficiency.                       | Precision and accuracy assessment in data processing, especially with FlowJO processing.                                                                  |
+| Automation    | Automate testing processes to facilitate continuous integration and delivery.                                                    |                                                                                                                                                           |
+| Performance   |                                                                                                                                  | Efficiency evaluation in terms of processing time and resource utilization.                                                                               |
+| Usability     |                                                                                                                                  | Testing will cover functional, performance, usability, and compatibility aspects of both projects, with an emphasis on automated processes for continuous validation. |
 
-- Ensure that the GMM and CELSeq projects retain core functionalities and performance post-migration to the WEHI Milton Cloud
-- Validate compatibility with existing WEHI workflows, focusing on data accuracy and processing efficiency
-- Automate testing processes to facilitate continuous integration and delivery
-
-Testing will cover functional, performance, usability, and compatibility aspects of both projects, with an emphasis on automated processes for continuous validation.
-
-## Scope
-
-- Functional verification of the Shiny/R version of Marek's code and its integration with student work.
-- Precision and accuracy assessment in data processing, specially with FlowJO processing.
-- Efficiency evaluation in terms of processing time and resource utilisation.
 
 ## Test Data
 
