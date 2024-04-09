@@ -1,13 +1,3 @@
-The contents of this wiki page include:
-1. [Objectives](#objectives)
-2. [Scope](#scope)
-3. [Test Data](#test-data)
-4. [Test Setup](#test-setup)
-5. [Test Execution](#)
-6. [Result Comparison And Marginal Error Handling](#result-comparison-and-marginal-error-handling)
-7. [CI/CD](#cicd)
-8. [Miscellaneous](#miscellaneous)
-
 ## Objectives
 
 - Ensure that the GMM and CELSeq projects retain core functionalities and performance post-migration to the WEHI Milton Cloud
@@ -26,7 +16,9 @@ Testing will cover functional, performance, usability, and compatibility aspects
 
 Files relating to FCS, Index Primer, and other template files can be found within the [sample_data](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/sample_data) directory.
 
-## Test Setup
+## Test Flow
+
+<img width="1370" alt="image" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/assets/62606765/9e5e3088-ec49-4e76-a212-87d40b41da1e">
 
 **Marek's Code**: Identify and prepare representative FCS files and corresponding plate designs that were previously used with Marek's Flask app for testing.
 
@@ -67,7 +59,7 @@ Implement a comparison script that calculates SHA256 checksums of the output fil
 
 For fields requiring specific scrutiny, extract these values and use a predefined script to compare them, incorporating logic to handle marginal decimal precision errors. Define acceptable margins based on lab standards.
 
-## CI/CD
+## GitHub Actions
 
 Detail the CI/CD pipeline incorporating the testing scripts, ensuring that any push to the repository triggers the workflow, automatically running the test suite against the latest codebase.
 
