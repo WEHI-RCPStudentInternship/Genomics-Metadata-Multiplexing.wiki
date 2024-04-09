@@ -35,7 +35,7 @@ For more information, visit the [Sister Repository](https://github.com/WEHI-Rese
 
 ## Current Objectives
 - [ ] 1. Reorganise the current codebase by separating [FCSLOG](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/FCSLOG) and [Shiny-app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Shiny%E2%80%90app) implementations
-- [ ] 2. Add README.md files specifically for test data, and if possible find more FCS and Index Primer Test
+- [x] 2. Add README.md files specifically for test data, and if possible find more FCS and Index Primer Test
 - [ ] 3. Set up [testing infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure)
 - [ ] 4. Test and report the output of this and Marek Cmero's web application
 - [ ] 5. [Deploy](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Deployment-Overhaul) Marek Cmero's web application onto WEHI's server
