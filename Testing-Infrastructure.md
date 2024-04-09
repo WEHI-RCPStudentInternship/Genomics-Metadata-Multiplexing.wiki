@@ -35,23 +35,11 @@ Implement a GitHub Actions workflow:
 - Automates the deployment and testing of the Shiny/R application.
 - Triggers tests on every commit to ensure continuous validation of changes.
 
-### Functional Verification
-
-**Objective**: Ensure the migrated app retains all intended functionalities post-migration, including file upload, processing, and result output generation.
-
-**Method**: Compare app functionalities against a checklist derived from the original and student projects' requirements.
-
-### Precision and Accuracy
-
-**Objective**: Validate that the processing results of the integrated app match the expected outcomes derived from the baseline student results and meet the precision standards.
-
-**Method**: Use SHA256 checksums to compare the final output files. For critical fields where specific accuracy is needed, extract these fields an compare their values, allowing a marginal error as defined by the lab's acceptable thresholds.
-
-### Efficiency Evaluation
-
-**Objective**: Assess the app's processing time and resource usage to ensure it meets or exceeds the efficiency benchmarks established by the original Flask application.
-
-**Method**: Time the processing of test datasets and mirror resource usage, comparing these metrics to historical data from Marek's Flask app
+| Category               | Objective                                                                 | Method                                                                                                                                                               |
+|------------------------|---------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Functional Verification| Ensure the migrated app retains all intended functionalities post-migration, including file upload, processing, and result output generation. | Compare app functionalities against a checklist derived from the original and student projects' requirements.                                                       |
+| Precision and Accuracy | Validate that the processing results of the integrated app match the expected outcomes derived from the baseline student results and meet the precision standards. | Use SHA256 checksums to compare the final output files. For critical fields where specific accuracy is needed, extract these fields and compare their values, allowing a marginal error as defined by the lab's acceptable thresholds. |
+| Efficiency Evaluation  | Assess the app's processing time and resource usage to ensure it meets or exceeds the efficiency benchmarks established by the original Flask application. | Time the processing of test datasets and mirror resource usage, comparing these metrics to historical data from Marek's Flask app.                                  |
 
 ## Result Comparison And Marginal Error Handling
 
