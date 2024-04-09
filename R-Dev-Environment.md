@@ -1,22 +1,16 @@
 ## Step 1: Install R and RStudio
 
-**Download R:**
-
-1. Go to the [Comprehensive R Archive Network (CRAN)](https://cran.r-project.org/).
-2. Select the download link appropriate for your operating system (Windows, macOS, or Linux).
-3. Follow the installation instructions provided on the CRAN website for your OS.
-
-**Download RStudio:**
-
-1. Visit the [RStudio download page](https://www.rstudio.com/products/rstudio/download/).
-2. Choose the RStudio Desktop version that is suitable for your OS.
-3. Download and install RStudio.
+Before development, make sure you install the latest `R` and `RStudio`. FYI you can download from here:
+- [Comprehensive R Archive Network (CRAN)](https://cran.r-project.org/).
+- [RStudio download page](https://www.rstudio.com/products/rstudio/download/).
 
 ## Step 2: Setup Working Directory
 
 1. Open RStudio.
-2. Go to `Session` > `Set Working Directory` > `Choose Directory...`.
+2. Go to `Session` > `Set Working Directory` > `Choose Directory...`, or use `setwd()` command.
 3. Select the directory you wish to use for your R development work.
+
+You should navigation your environment under `~/Genomics-Metadata-Multiplexing/gmm`.
 
 ## Step 3: Use renv to Restore the Development Environment
 
@@ -55,6 +49,6 @@ source("app.R")
 
 **Important Note:**
 
-Running any other files directly (other than `app.R`) will result in errors, as `app.R` is set as the main file that initializes and runs the application or analysis.
+Running any other files directly (other than `app.R`) will result in errors, as `app.R` is set as the main file that initialises and runs the application or analysis.
 
 By following these steps, you should now have a fully functional R development environment, with all necessary packages installed and ready to run your main code file, `app.R`.
