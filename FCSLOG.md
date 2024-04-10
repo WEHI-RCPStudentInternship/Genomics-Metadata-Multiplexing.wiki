@@ -10,6 +10,8 @@ This wiki page contains the following contents:
 ## Description
 ```FCSLOG``` is the official name of the 2023 SM2 intake's implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase, written in [Flask API (Python)](https://flask.palletsprojects.com/en/3.0.x/), can be found within the [fcslog](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/fcslog) directory.
 
+> NOTE: This FCSLOG web application is **INCOMPLETE** as neither the frontend or FlaskAPI backend were made. The merge process is done via CLI using the [```main.py```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/fcslog/main.py) file.
+
 This web application is capable of merging **raw .fcs files** with their corresponding **Index Primer spreadsheets** to produce an **Flow Cytometry Experiment (excel) spreadsheet**. This process aims to emulate the parsing capabilities of FlowJo while introducing additional functionalities to improve data integration and analysis.
 
 The Experiment spreadsheet is used during the Sequencing and demultiplexing steps. See the [CEL-Seq2 workflow diagram](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/files/13985195/GMM.Workflow.Diagram.Ver.3.0.pdf) for more information.
@@ -74,7 +76,7 @@ The merge process has 2 steps:
     <img width="450" alt="Diagram of the merge mechanism" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/fcslog_images/fcslog_merge_mechanism.png">
 </a>
 
-The merge mechanism had 2 backend designs. The 2nd design is currently used.
+The merge mechanism had 3 backend designs. [Design 3](#design-3) is being used despite it's lack of documentation.
 
 ### Design 1
 
@@ -95,28 +97,11 @@ Adopting a refined approach, users now input Excel (.xlsx) files already analyze
 - Compensation Function: used to correct for spectral overlap between fluorochromes in flow cytometry data; functions might be different between both software
 - FlowJo Plugins: plugins such as FlowClean can omit or manipulate data
 
+### Design 3
+Despite being the **CURRENT** implementation, the 2023 Semester 2 intake did ***NOT*** document this implementation. The implementation is found within [```main.py```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/fcslog/main.py).
+
 ## Installation and Use
-
-### Setting Up Flask
-1. Clone the [Genomics-Metadata-Multiplexing](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing) repository where appropriate.
-2. Open terminal and change directory (i.e. cd) to Genomics-Metadata-Multiplexing
-3. **Create** the virtual environment: ```python3 -m venv .venv```
-4. **Activate** the virtual environment: ```. .venv/bin/activate ```
-5. Install Flask: ```pip3 install Flask```
-
-### Installing Backend Dependencies
-1. Install packages used for data processing:
-    - os: ```pip3 install os```
-    - shutil: ```pip3 install shutil```
-    - pandas: ```pip3 install pandas``` (for creating the dataframe for extracted data) 
-    - openpyxl: ```pip3 install openxyl ``` (for read/parse excel file)
-2. Install packages for FCS parsing:
-    - [fcsparser](https://pypi.org/project/fcsparser/ ): ```pip3 install fcsparser```
-    - [flowio](https://github.com/whitews/flowio): ```pip3 install flowio```
-
-### Using The App
-1. Move to the ```fcslog``` directory
-2. Run the app: ```python3 main.py```
+Please refer to the [README.md](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/fcslog) file within the ```fcslog``` directory
 
 ## The Future Of This Implementation
 As per the [The Future Of This Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#the-future-of-this-repository) section within the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space) wiki page, this implementation will **NOT** be further developed or deployed.
