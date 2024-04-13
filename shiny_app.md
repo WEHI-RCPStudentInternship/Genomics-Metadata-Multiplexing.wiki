@@ -7,13 +7,13 @@ This wiki page contains the following contents:
 
 ## Description
 
-```Shiny-app``` is the official name of the 2023-2024 Summer intake's **PARTIAL** implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase is found under the [Shiny-app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Shiny-app) directory and has 2 implementations:
-- The first was written in [Flask API (Python)](https://flask.palletsprojects.com/en/3.0.x/), and found within the [Shiny for Python](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Shiny-app/Shiny%20for%20Python) sub-directory 
-- The second was written in [R Shiny](https://www.rdocumentation.org/packages/shiny/versions/1.8.1.1), and found within the [Shiny for R](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Shiny-app/Shiny%20for%20R) sub-directory. 
+```shiny_app``` is the official name of the 2023-2024 Summer intake's **PARTIAL** implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase is found under the [shiny_app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/shiny_app) directory and has 2 implementations:
+- The first was written in [Flask API (Python)](https://flask.palletsprojects.com/en/3.0.x/), and found within the [```shiny_for_python```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/shiny_app/shiny_for_python) sub-directory 
+- The second was written in [R Shiny](https://www.rdocumentation.org/packages/shiny/versions/1.8.1.1), and found within the [```shiny_for_r```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/shiny_app/shiny_for_r) sub-directory. 
 
 The 2 implementations convert FCS files into CSV files. FlowKit was used instead of FlowJo for automatic file conversion and merging.
 
-It is important to note that **BOTH** implementations output the same values given the same data. Furthermore, this implementation is considered **PARTIAL** as although it merges multiple FCS files together, it does **NOT** merge the Index Primer files that is needed to produce the Experiement spreadsheet.
+It is important to note that **BOTH** implementations output the same values given the same data. Furthermore, this implementation is considered **PARTIAL** as although it merges multiple FCS files together, it does **NOT** merge the Index Primer files that is needed to produce the Experiment spreadsheet.
 
 <a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/shiny_app_images/shiny_app_project_scope.png">
     <img width="610" alt="Diagram of Shiny-app project scope" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/shiny_app_images/shiny_app_project_scope.png">
@@ -63,14 +63,14 @@ Useful resources related to this codebase:
 > CONCLUSION: default to using **SCALE** values but provide the option to use both
 
 ## Web Application
-The Shiny for R and Shiny for Python have the **same** user interface. Both implementations have the following features:
+The [```shiny_for_python```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/shiny_app/shiny_for_python) and [```shiny_for_r```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/shiny_app/shiny_for_r) have the **SAME** user interface. Both implementations have the following features:
 - Upload one or multiple FCS files;
 - Parse into scale-value results and channel-value results automatically
 - FCS merge mechanism
 - Display merged dataset on screen (either scale-value or channel-value)
 - Download a CSV file in the value-format you choose
 
-The following are links to video demos:
+The following are links to **VIDEO DEMOS**:
 - [Shiny for R](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/_layouts/15/stream.aspx?id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2FGenomics%20Metadata%20Multiplexing%2F2023%2D2024%20Summer%20Technical%20Notes%2FShiny%20web%2FShiny%20for%20R%2Fapp%5FR%5Ffinal%2Emov&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopiedShareExpControl%2Eview)
 - [Shiny for Python](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/_layouts/15/stream.aspx?id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2FGenomics%20Metadata%20Multiplexing%2F2023%2D2024%20Summer%20Technical%20Notes%2FShiny%20web%2FShiny%20for%20Python%2Fapp%5Fpython%5Ffinal%2Emov&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopiedShareExpControl%2Eview)
 
@@ -78,8 +78,8 @@ The following are links to video demos:
 For the Shiny for Python implementation, see the [README.md](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Shiny-app/Shiny%20for%20R) for installation instructions
 <table>
     <tr>
-        <th>Shiny for R</th>
-        <th>Shiny for Python</th>
+        <th>shiny_for_r</th>
+        <th>shiny_for_python</th>
     </tr>
     <tr>
         <th>
@@ -94,12 +94,12 @@ For the Shiny for Python implementation, see the [README.md](https://github.com/
     </tr>
 </table>
 
-### Shiny for Python Backend Logic
+### shiny_for_python Backend Logic
 <a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/shiny_app_images/shiny_app_python_backend_logic.png">
     <img width="610" alt="Diagram of the Shiny for Python backend logic" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/shiny_app_images/shiny_app_python_backend_logic.png">
 </a>
 
-### Shiny for R Backend Logic
+### shiny_for_r Backend Logic
 <a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/shiny_app_images/shiny_app_r_backend_logic.png">
     <img width="610" alt="Diagram of the Shiny for R backend logic" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/shiny_app_images/shiny_app_r_backend_logic.png">
 </a>
@@ -116,6 +116,6 @@ This codebase has problems with deployment on WEHI's [Milton HPC on Open OnDeman
 ## The Future Of This Implementation
 As per the [The Future Of This Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#the-future-of-this-repository) section within the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space) wiki page, this implementation will NOT be further developed or deployed.
 
-Instead the Shiny-app codebase will be used to test the integrity of [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator)'s 2nd operation, being the collate FCS files (i.e. merge multiple FCS files together).
+Instead the [shiny_app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/shiny_app) codebase will be used to test the integrity of [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator)'s 2nd operation, being the collate FCS files (i.e. merge multiple FCS files together).
 
 See the [Testing Infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure) wiki page for more information.
