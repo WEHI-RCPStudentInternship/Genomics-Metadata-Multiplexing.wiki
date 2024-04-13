@@ -74,9 +74,9 @@ The web application will need to be deployed exclusively onto WEHI's servers for
 - Developed by the 2023 SM2 intake under the [fcslog](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/fcslog) directory
 - For more information (description, features, and limitations) see [FCSLOG](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/FCSLOG) wiki page
 
-### 2nd Implementation (Shiny-app)
-- Developed by the 2023-2024 Summer intake under the [Shiny-app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Shiny-app) directory
-- For more information (description, features, and limitations) see [Shiny App](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Shiny%E2%80%90app) wiki page
+### 2nd Implementation (shiny_app)
+- Developed by the 2023-2024 Summer intake under the [shiny_app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/shiny_app) directory
+- For more information (description, features, and limitations) see [Shiny App](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/shiny_app) wiki page
 
 ### Sister Repository (celseq-sample-sheet-generator)
 - Developed by Marek Cmero, a Senior Research Officer at WEHI under a **SEPARATE** repository called [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator)
@@ -90,10 +90,10 @@ Another repository, [celseq-sample-sheet-generator](https://github.com/WEHIGenom
 2. Collate FCS Files: Combines all FCS files into one for operation 3
 3. Merge data into spreadsheet: Merges the collated FCS files with the index primer file
 
-Unlike Marek Cmero's celseq-sample-sheet-generator repository, [fcslog](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/fcslog) supports operation 3, while [Shiny-app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Shiny-app) supports operation 2. 
+Unlike Marek Cmero's celseq-sample-sheet-generator repository, [fcslog](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/fcslog) supports operation 3, while [shiny_app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/shiny_app) supports operation 2. 
 
 It was decided that Marek Cmero's application will serve as the **SECONDARY** codebase for **DEVELOPMENT** as it will serve as the backend for the intern's 3rd web implementation. The backend will be **DEPLOYED** onto WEHI servers due to the additional operation(s) the applications provides over the intern's backend implmentations.
 
-Before deployment however, celseq-sample-sheet-generator needs to be extensively tested. To do this, the outputs of fcslog will serve as the benchmark for the sample-sheet-generator's 3rd operation, while the outputs of Shiny-app will serve as the benchmark for celseq-sample-sheet-generator's 2nd operation. The way in which the 1st operation will be tested is still under consideration.
+Before deployment however, celseq-sample-sheet-generator needs to be extensively tested. To do this, the outputs of ```fcslog``` will serve as the benchmark for the sample-sheet-generator's 3rd operation, while the outputs of ```shiny_app``` will serve as the benchmark for celseq-sample-sheet-generator's 2nd operation. The way in which the 1st operation will be tested is still under consideration.
 
 For more information on testing, please visit the [Testing Infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure) wiki page.
