@@ -34,7 +34,7 @@ Marek Cmero's Python/Flask codebase will serve as the backend, while the intern'
 For more information, visit the [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository) wiki page.
 
 ## Current Objectives
-- [ ] 1. Reorganise the current codebase by separating [FCSLOG](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/FCSLOG) and [shiny_app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/shiny_app) implementations
+- [x] 1. Reorganise the current codebase by separating [FCSLOG](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/FCSLOG) and [shiny_app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/shiny_app) implementations
 - [x] 2. Add README.md files specifically for test data, and if possible find more FCS and Index Primer Test
 - [ ] 3. Set up [testing infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure)
 - [ ] 4. Test and report the output of this and Marek Cmero's web application
