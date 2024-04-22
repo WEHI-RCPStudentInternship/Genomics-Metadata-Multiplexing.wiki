@@ -7,9 +7,9 @@ This wiki page contains the following contents:
 
 ## Description
 
-```shiny_app``` is the official name of the 2023-2024 Summer intake's **PARTIAL** implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase is found under the [shiny_app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/shiny_app) directory and has 2 implementations:
-- The first was written in [Flask API (Python)](https://flask.palletsprojects.com/en/3.0.x/), and found within the [```shiny_for_python```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/shiny_app/shiny_for_python) sub-directory 
-- The second was written in [R Shiny](https://www.rdocumentation.org/packages/shiny/versions/1.8.1.1), and found within the [```shiny_for_r```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/shiny_app/shiny_for_r) sub-directory. 
+```shiny_app``` is the official name of the 2023-2024 Summer intake's **PARTIAL** implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase is found under the [shiny_app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/past_implementations/shiny_app) directory and has 2 implementations:
+- The first was written in [Flask API (Python)](https://flask.palletsprojects.com/en/3.0.x/), and found within the [```shiny_for_python```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/past_implementations/shiny_app/shiny_for_python) sub-directory 
+- The second was written in [R Shiny](https://www.rdocumentation.org/packages/shiny/versions/1.8.1.1), and found within the [```shiny_for_r```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/past_implementations/shiny_app/shiny_for_r) sub-directory. 
 
 The 2 implementations convert FCS files into CSV files. FlowKit was used instead of FlowJo for automatic file conversion and merging.
 
@@ -63,7 +63,7 @@ Useful resources related to this codebase:
 > CONCLUSION: default to using **SCALE** values but provide the option to use both
 
 ## Web Application
-The [```shiny_for_python```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/shiny_app/shiny_for_python) and [```shiny_for_r```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/shiny_app/shiny_for_r) have the **SAME** user interface. Both implementations have the following features:
+The [```shiny_for_python```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/past_implementations/shiny_app/shiny_for_python) and [```shiny_for_r```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/past_implementations/shiny_app/shiny_for_r) have the **SAME** user interface. Both implementations have the following features:
 - Upload one or multiple FCS files;
 - Parse into scale-value results and channel-value results automatically
 - FCS merge mechanism
@@ -115,7 +115,3 @@ This codebase has problems with deployment on WEHI's [Milton HPC on Open OnDeman
 
 ## The Future Of This Implementation
 As per the [The Future Of This Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#the-future-of-this-repository) section within the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space) wiki page, this implementation will NOT be further developed or deployed.
-
-Instead the [shiny_app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/shiny_app) codebase will be used to test the integrity of [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator)'s 2nd operation, being the collate FCS files (i.e. merge multiple FCS files together).
-
-See the [Testing Infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure) wiki page for more information.
