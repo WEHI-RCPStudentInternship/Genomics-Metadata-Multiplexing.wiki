@@ -8,9 +8,9 @@ This wiki page contains the following contents:
 7. [The Future Of This Implementation](#the-future-of-this-implementation)
 
 ## Description
-```FCSLOG``` is the official name of the 2023 SM2 intake's implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase, written in [Flask API (Python)](https://flask.palletsprojects.com/en/3.0.x/), can be found within the [fcslog](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/fcslog) directory.
+```FCSLOG``` is the official name of the 2023 SM2 intake's implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase, written in [Flask API (Python)](https://flask.palletsprojects.com/en/3.0.x/), can be found within the [fcslog](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/past_implementations/fcslog) directory.
 
-> NOTE: This FCSLOG web application is **INCOMPLETE** as neither the frontend or FlaskAPI backend were made. The merge process is done via CLI using the [```main.py```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/fcslog/main.py) file.
+> NOTE: This FCSLOG web application is **INCOMPLETE** as neither the frontend or FlaskAPI backend were made. The merge process is done via CLI using the [```main.py```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/past_implementations/fcslog/main.py) file.
 
 This web application is capable of merging **raw .fcs files** with their corresponding **Index Primer spreadsheets** to produce an **Flow Cytometry Experiment (excel) spreadsheet**. This process aims to emulate the parsing capabilities of FlowJo while introducing additional functionalities to improve data integration and analysis.
 
@@ -98,10 +98,10 @@ Adopting a refined approach, users now input Excel (.xlsx) files already analyze
 - FlowJo Plugins: plugins such as FlowClean can omit or manipulate data
 
 ### Design 3
-Despite being the **CURRENT** implementation, the 2023 Semester 2 intake did ***NOT*** document this implementation. The implementation is found within [```main.py```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/fcslog/main.py).
+Despite being the **CURRENT** implementation, the 2023 Semester 2 intake did ***NOT*** document this implementation. The implementation is found within [```main.py```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/past_implementations/fcslog/main.py).
 
 ## Installation and Use
-Please refer to the [README.md](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/fcslog) file within the ```fcslog``` directory
+Please refer to the [README.md](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/past_implementations/fcslog/README.md) file within the ```fcslog``` directory
 
 ## The Future Of This Implementation
 As per the [The Future Of This Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#the-future-of-this-repository) section within the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space) wiki page, this implementation will **NOT** be further developed or deployed.
