@@ -76,16 +76,20 @@ The web application will need to be deployed exclusively onto WEHI's servers for
 
 ### 1st Implementation (fcslog)
 - Developed by the 2023 SM2 intake under the [fcslog](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/fcslog) directory
-- For more information (description, features, and limitations) see [FCSLOG](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/FCSLOG) wiki page
+- For more information (description, features, and limitations) see the [FCSLOG](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/FCSLOG) wiki page
 
 ### 2nd Implementation (shiny_app)
 - Developed by the 2023-2024 Summer intake under the [shiny_app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/shiny_app) directory
-- For more information (description, features, and limitations) see [Shiny App](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/shiny_app) wiki page
+- For more information (description, features, and limitations) see the [Shiny App](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/shiny_app) wiki page
 
 ### Sister Repository (celseq-sample-sheet-generator)
 - Developed by Marek Cmero, a Senior Research Officer at WEHI under a **SEPARATE** repository called [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator)
 - For more information see [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository) wiki page
 - To understand why the sister repository is the **SECONDARY** codebase please read [The Future Of This Repository](#the-future-of-this-repository) section
+
+### 3rd Implementation (gmm)
+- Kickstarted by the 2024 Semester 2 intake under the [gmm](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/gmm) directory
+- For more information (description, features, and limitations) see the [gmm](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/gmm) wiki page
 
 ## The Future Of This Repository
 
@@ -96,8 +100,6 @@ Another repository, [celseq-sample-sheet-generator](https://github.com/WEHIGenom
 
 Unlike Marek Cmero's celseq-sample-sheet-generator repository, [fcslog](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/fcslog) supports operation 3, while [shiny_app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/shiny_app) supports operation 2. 
 
-It was decided that Marek Cmero's application will serve as the **SECONDARY** codebase for **DEVELOPMENT** as it will serve as the backend for the intern's 3rd web implementation. The backend will be **DEPLOYED** onto WEHI servers due to the additional operation(s) the applications provides over the intern's backend implmentations.
+It was decided that Marek Cmero's application will be converted into an R Shiny codebase via a [3rd Implementation](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/gmm). This implementation will be **DEPLOYED** onto WEHI servers due to the additional operation(s) the applications provides over the intern's backend implementations.
 
-Before deployment however, celseq-sample-sheet-generator needs to be extensively tested. To do this, the outputs of ```fcslog``` will serve as the benchmark for the sample-sheet-generator's 3rd operation, while the outputs of ```shiny_app``` will serve as the benchmark for celseq-sample-sheet-generator's 2nd operation. The way in which the 1st operation will be tested is still under consideration.
-
-For more information on testing, please visit the [Testing Infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure) wiki page.
+For more information on how the 3rd implementation will be tested, please visit the [Testing Infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure) wiki page.
