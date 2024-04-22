@@ -1,7 +1,8 @@
 This wiki page contains the following contents:
-1. [Project Context](#project-context): Why the GMM project exists and automating a section of FACS within the CEL-Seq2 workflow 
-2. [Web Application](#web-application): Overall goals of the FCS and Index primer merge application and current implementations
-3. [The Future Of This Repository](#the-future-of-this-repository): Why this repository will not be deployed and it's new purpose as a testbed
+1. [Project Context](#project-context): Why the GMM project exists and automating a section of FACS within the CEL-Seq2 workflow
+2. [Sample Data](#sample-data): A collection of FCS files, Index Primer spreadsheets, and other resources acquired by past intakes
+3. [Web Application](#web-application): Overall goals of the FCS and Index primer merge application and current implementations
+4. [The Future Of This Repository](#the-future-of-this-repository): Why this repository will not be deployed and it's new purpose as a testbed
 
 ## Project Context
 
@@ -38,6 +39,9 @@ These FCS files are then **MANUALLY** combined with a Index Primer file/spreadsh
 </a>
 
 The aforementioned merge process was a point for automation raised by the 2023 SM1 intake. Errors in this process can result in dubious downstream analysis results and sacrifice of efficiency.
+
+## Sample Data
+A collection of FCS files, index primer files and other resources can be found in the [```sample_data```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/sample_data) directory within the repository.
 
 ## Web Application
 
