@@ -54,6 +54,8 @@ install.packages("renv")  # you can try re-run app.R after intall renv
 install.packages(c("shiny", "shinyjs", "shinythemes", "shinycssloaders", "shinyalert", "DT", "articulate"))
 ```
 
+![image](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/assets/62606765/3b2f3da5-849c-4891-abca-197dab91d5f7)
+
 
 ## Running the Application Locally
 
