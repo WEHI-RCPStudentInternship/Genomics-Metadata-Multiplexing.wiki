@@ -2,41 +2,44 @@
 
 This guide provides step-by-step instructions for running the Genomics Metadata Multiplexing (GMM) Shiny application on the Milton OnDemand server and locally on your machine.
 
-## Prerequisites
-
-Before proceeding, ensure you have the following prerequisites installed on your system:
-
-- **Git**: For cloning the repository.
-- **R**: The application is built in R, so ensure you have R installed.
-- **RStudio** (Optional): For a more user-friendly experience running the app locally.
-
 ## Running on Milton OnDemand Server
 
 Follow these steps to run the app on the Milton OnDemand server:
 
-1. **Load Python Module**: The application requires Python for certain operations. Load the Python module using the command:
+```bash
+# clone the latest repository
+git clone https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing.git gmm
+```
 
-    ```bash
-    module load python/3.9.17
-    ```
+```bash
+# go to project working directory
+cd ./gmm
+```
 
-2. **Clone the Repository**: Use Git to clone the GMM repository to your workspace on the server:
+```bash
+# load python and R module
+module load python/3.9.17
+module load R/4.3.2
+```
 
-    ```bash
-    git clone https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing.git gmm
-    ```
+```bash
+# open R console
+R
+```
 
-3. **Change Working Directory**: Navigate to the cloned repository directory:
+```R
+# run app.R
+source("app.R")
+```
 
-    ```bash
-    cd ./gmm
-    ```
+`app.R` will run `setup.R` to config all develop environment including config R virtual environment and download required packages.
 
-4. **Run the App**: Use RScript to run the `app.R` script. The script includes embedded environment configuration in `R/setup.R`, which installs all necessary packages based on user input:
+The prompt will ask user input for running the project, please select `YES` for download or project configuration.
 
-    ```bash
-    RScript app.R
-    ```
+It might pops a prompt ask for CRAN download location, please select Australia (option 3).
+
+After installation, the application will open in http://127.0.0.1/[port number].
+
 
 ## Running the Application Locally
 
