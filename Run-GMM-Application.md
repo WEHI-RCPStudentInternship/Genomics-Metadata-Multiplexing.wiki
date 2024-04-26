@@ -2,9 +2,9 @@
 
 This guide provides step-by-step instructions for running the Genomics Metadata Multiplexing (GMM) Shiny application on the Milton OnDemand server and locally on your machine.
 
-## Running on Milton OnDemand Server
+## Running on Milton OnDemand Server / Milton Desktop 
 
-Follow these steps to run the app on the Milton OnDemand server:
+Follow these steps to run the app:
 
 ```bash
 # clone the latest repository
@@ -38,7 +38,7 @@ The prompt will ask user input for running the project, please select `YES` for 
 
 It might pops a prompt ask for CRAN download location, please select Australia (option 3).
 
-After installation, the application will open in http://127.0.0.1/[port number], you should see this console output `Listening on http://127.0.0.1:[port]`.
+After installation, the application will open in http://127.0.0.1/[port], you should see this console output `Listening on http://127.0.0.1:[port]`.
 
 > IF MISSING PACKAGE ISSUE HAPPENS, please download packages use the following line:
 
