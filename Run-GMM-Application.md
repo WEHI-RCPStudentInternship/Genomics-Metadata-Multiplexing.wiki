@@ -38,7 +38,7 @@ The prompt will ask user input for running the project, please select `YES` for 
 
 It might pops a prompt ask for CRAN download location, please select Australia (option 3).
 
-After installation, the application will open in http://127.0.0.1/[port number].
+After installation, the application will open in http://127.0.0.1/[port number], you should see this console output `Listening on http://127.0.0.1:[port]`.
 
 
 ## Running the Application Locally
