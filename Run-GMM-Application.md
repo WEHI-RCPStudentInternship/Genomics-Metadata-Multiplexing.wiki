@@ -40,6 +40,15 @@ It might pops a prompt ask for CRAN download location, please select Australia (
 
 After installation, the application will open in http://127.0.0.1/[port number], you should see this console output `Listening on http://127.0.0.1:[port]`.
 
+> IF MISSING PACKAGE ISSUE HAPPENS, please download packages use the following line:
+
+```R
+install.packages("renv")  # you can try re-run app.R after intall renv
+
+# if problem still exist, install all dependencies manually
+install.packages(c("shiny", "shinyjs", "shinythemes", "shinycssloaders", "shinyalert", "DT", "articulate"))
+```
+
 
 ## Running the Application Locally
 
