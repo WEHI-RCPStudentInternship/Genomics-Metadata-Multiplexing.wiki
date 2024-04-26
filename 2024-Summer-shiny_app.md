@@ -7,9 +7,7 @@ This wiki page contains the following contents:
 
 ## Description
 
-```shiny_app``` is the official name of the 2023-2024 Summer intake's **PARTIAL** implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase is found under the [shiny_app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/past_implementations/shiny_app) directory and has 2 implementations:
-- The first was written in [Flask API (Python)](https://flask.palletsprojects.com/en/3.0.x/), and found within the [```shiny_for_python```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/past_implementations/shiny_app/shiny_for_python) sub-directory 
-- The second was written in [R Shiny](https://www.rdocumentation.org/packages/shiny/versions/1.8.1.1), and found within the [```shiny_for_r```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/past_implementations/shiny_app/shiny_for_r) sub-directory. 
+```shiny_app``` is the official name of the 2023-2024 Summer intake's **PARTIAL** implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codespace currently archived in Sharepoint, please check the archived zip file.
 
 The 2 implementations convert FCS files into CSV files. FlowKit was used instead of FlowJo for automatic file conversion and merging.
 
