@@ -7,6 +7,8 @@ This guide provides step-by-step instructions for running the Genomics Metadata 
 For Milton Desktop Configuration:
 ![image](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/assets/62606765/776305b2-2e36-4605-a20c-c6fb33b796fe)
 
+![image](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/assets/62606765/504bc607-3870-4dd0-836a-034d8b006a4c)
+
 Follow these steps to run the app:
 
 ```bash
