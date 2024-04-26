@@ -4,6 +4,9 @@ This guide provides step-by-step instructions for running the Genomics Metadata 
 
 ## Running on Milton OnDemand Server / Milton Desktop 
 
+For Milton Desktop Configuration:
+![image](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/assets/62606765/776305b2-2e36-4605-a20c-c6fb33b796fe)
+
 Follow these steps to run the app:
 
 ```bash
