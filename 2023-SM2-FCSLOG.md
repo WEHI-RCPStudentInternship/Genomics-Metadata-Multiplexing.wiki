@@ -11,6 +11,7 @@ This wiki page contains the following contents:
 ```FCSLOG``` is the official name of the 2023 SM2 intake's implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase, written in [Flask API (Python)](https://flask.palletsprojects.com/en/3.0.x/), can be found within the [fcslog](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/past_implementations/fcslog) directory.
 
 > NOTE: This FCSLOG web application is **INCOMPLETE** as neither the frontend or FlaskAPI backend were made. The merge process is done via CLI using the [```main.py```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/past_implementations/fcslog/main.py) file.
+> The codespace currently archived in Sharepoint, please check the archived zip file.
 
 This web application is capable of merging **raw .fcs files** with their corresponding **Index Primer spreadsheets** to produce an **Flow Cytometry Experiment (excel) spreadsheet**. This process aims to emulate the parsing capabilities of FlowJo while introducing additional functionalities to improve data integration and analysis.
 
