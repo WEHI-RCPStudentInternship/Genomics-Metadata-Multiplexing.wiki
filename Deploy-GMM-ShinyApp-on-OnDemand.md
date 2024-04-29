@@ -26,6 +26,64 @@ Click `Connect to RStudio Server`
 
 <img width="1061" alt="image" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/assets/62606765/9268346a-d412-4ec9-9df5-64091be8d082">
 
-3.
+After that, your browser will pop up a new tab.
+
+<img width="1061" alt="image" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/assets/62606765/b4effef5-d244-4baf-96e2-4c132d8ca204">
+
+
+3. Clone Code Repository and download dependencies
+
+3.1 Clone Code from GitHub
+
+Select Terminal
+
+<img width="599" alt="image" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/assets/62606765/ecb4de4d-7288-4cba-a008-93421c56e1f3">
+
+Enter the following command
+
+```bash
+git clone https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing.git gmm
+```
+
+You should see a gmm folder in the file browser.
+
+<img width="393" alt="image" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/assets/62606765/27c056bd-6b4e-4b4a-b6a2-7b06f76ddb0d">
+
+Go to `gmm` folder and **Pull `ShinServer` content,**
+
+```bash
+cd gmm
+git pull origin shinyServer
+```
+
+Open gmm and set this folder as working directory.
+
+<img width="408" alt="image" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/assets/62606765/e91e333e-e466-46b8-b4d7-6dcb73622b10">
+
+Click `Set As Working Directory`. 
+
+Or the command
+
+```bash
+setwd("~/gmm")
+```
+
+3.2 Install R dependencies
+
+Open `setup.R` and run the script.
+
+<img width="1061" alt="image" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/assets/62606765/8d65cdc6-2b66-4d5d-88e9-fae4846c4d7d">
+
+You can click the source button or use the command line.
+
+<img width="225" alt="image" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/assets/62606765/c5dfb1f9-1efc-4a27-b2c5-fe6cde6f26d9">
+
+```r
+source("~/gmm/setup.R")
+```
+
+4. Config and Launch ShinyApp
+
+
 
 
