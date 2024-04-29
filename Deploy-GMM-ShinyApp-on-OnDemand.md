@@ -84,6 +84,28 @@ source("~/gmm/setup.R")
 
 4. Config and Launch ShinyApp
 
+Open Shiny App
+
+<img width="211" alt="image" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/assets/62606765/29a42969-0746-4496-9263-34d22692507b">
+
+Tune the Shiny App
+
+> Partition: interactive
+> R Version: 4.2.3
+> #CPU: 4
+> Memory: 8
+> Runtime hours: 24
+> Shiny App directory: [SELECT gmm folder]
 
 
+<img width="1061" alt="image" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/assets/62606765/59ea8950-db7e-43d8-a08d-047362c7360e">
 
+After that, click launch and wait for app launch.
+
+Now you should have the following page.
+
+<img width="1061" alt="image" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/assets/62606765/0926eb82-3b32-4dba-8d96-19141822f186">
+ 
+Click the `Connect to Shiny App`
+
+<img width="1673" alt="image" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/assets/62606765/791863f5-62d4-463b-af2f-f2632ec20b00">
