@@ -20,7 +20,7 @@ The GMM project aims to implement a web application that **AUTOMATES** the afore
 
 For more information on the project's implementation, benefits & future, please visit the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space) wiki page.
 
-The [current implementation]() was kickstarted by the 2024 semester 1 intake.
+The [current implementation](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/GMM) was kickstarted by the 2024 semester 1 intake.
 
 ## Sister Repository
 
@@ -34,13 +34,13 @@ For more information, visit the [Sister Repository](https://github.com/WEHI-Rese
 - [x] 1. Reorganise the old codebase by separating [FCSLOG]() and [shiny_app]() implementations and archiving them in WEHI sharepoint
 - [x] 2. Develop a R Shiny frontend and backend that uses Marek Cmero's [Python merge operations](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator/blob/main/operations.py)
 - [x] 3. Reorganise and document via README markdown the test data (i.e. FCS files, index primer files (.xlsx), etc...) collected by previous cohorts
-- [x] 4. Set up [testing infrastructure]() to ensure the integrity of the new implementation mentioned in step 2 
-- [x] 5. [Deploy]() the new implementation onto WEHI's Milton HPC Ondemand via R Shiny servers
+- [x] 4. Set up [testing infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/GMM-Testing) to ensure the integrity of the new implementation mentioned in step 2 
+- [x] 5. [Deploy](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/GMM-Deployment) the new implementation onto WEHI's Milton HPC Ondemand via R Shiny servers
 
 ## Essential Wiki Pages
 Before contributing to this project please read and understand the following wiki pages:
 1. [Onboarding Checklist](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Onboarding-Checklist): a collection of resources that WEHI research software engineer interns & contributors MUST familiarise themselves with before contributing to the project
 2. [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space): Gives a high level overview of the project's purpose, benefits & intended outcome
 3. [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository): Information about the web application's features
-4. [2024 SM1 GMM](): Contains information about the implementation kickstarted by the 2024 SM1 intake
+4. [GMM](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/GMM): Contains information about the implementation kickstarted by the 2024 SM1 intake
 5. [Contributors](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Contributors): A list of people who were or currently involved in the project
