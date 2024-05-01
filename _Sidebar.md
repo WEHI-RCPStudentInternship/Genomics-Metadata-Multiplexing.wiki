@@ -1,19 +1,20 @@
-# Wiki Pages
+# Sorted Wiki Pages
 
 ## Project Context
-- [Home](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki)
-- [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space)
-- [Dictionary](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Dictionary)
-- [Contributors](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Contributors)
+1. [Home](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki)
+2. [Onboarding Checklist](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Onboarding-Checklist) which consists of:
+    - [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space)
+    - [Dictionary](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Dictionary)
+3. [Contributors](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Contributors)
 
 ## Current Implementation
-- [GMM]()
-    - [Testing Infrastructure]()
-    - [Deployment]()
-- Useful Notes:
-    - [Using WEHI HPC Ondemand R Shiny Servers]()
-    - [R Shiny Tutorial]()
+[GMM](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/GMM) which consists of:
+- [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository)
+- [GMM Testing](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/GMM-Testing)
+- [GMM Deployment]()
+- [GMM Usage]()
+- [R Shiny Tutorial]()
 
 ## Archived Implementations
-- [FCSLOG](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/FCSLOG)
-- [shiny_app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/shiny_app)
+1. [FCSLOG](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/FCSLOG)
+2. [shiny_app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/shiny_app)
