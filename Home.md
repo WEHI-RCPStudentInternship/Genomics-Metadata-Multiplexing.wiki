@@ -8,9 +8,6 @@ This wiki page contains the following contents:
 
 If needed, please consult the official GMM's [WEHI Research Computing Platform](https://wehi-researchcomputing.github.io/student-genomics-metadata.html) & [FAQ](https://wehi-researchcomputing.github.io/faq) pages.
 
-For development, visit the GMM **(PRIMARY)** [codebase](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing).
-> NOTE: This repository was developed by WEHI's research software engineer interns & open source contributors.
-
 ## Overview
 
 The GMM project at WEHI is tasked with automating processes within the [CEL-Seq2 workflow](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/files/13985195/GMM.Workflow.Diagram.Ver.3.0.pdf) via web applications. CEL-Seq2 is a single-cell RNA sequencing protocol used by researchers at WEHI.
@@ -19,34 +16,31 @@ Within the CEL-Seq2 workflow, there exists a step known as cell sorting. WEHI us
 
 These FCS files are then **MANUALLY** combined with a Index Primer file/spreadsheet (prepared several days before the FACS process by researchers) to produce an experiment spreadsheet. The experiment spreadsheet & the sorted samples are then used in the next step of the CEL-Seq2 workflow.
 
-The GMM project aims to implement a web application that **AUTOMATES** the aforementioned merge process between FCS files & the Index Primer file/spreadsheet. This web application is then deployed onto WEHI servers via R Shiny or Ondemand for researchers to use anytime.
+The GMM project aims to implement a web application that **AUTOMATES** the aforementioned merge process between FCS files & the Index Primer file/spreadsheet. This web application is to then be deployed onto WEHI's Milton HPC Ondemand platform via internal R Shiny servers for researchers to use anytime.
 
 For more information on the project's implementation, benefits & future, please visit the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space) wiki page.
 
+The [current implementation]() was kickstarted by the 2024 semester 1 intake.
+
 ## Sister Repository
 
-Another repository, [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator), was concurrently developed by Marek Cmero, a Senior Research Officer at WEHI.
+Another repository that was concurrently developed alongside the 2023-2024 Summer Intake being: [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator). This was developed by Marek Cmero, a Senior Research Officer at WEHI.
 
-> IMPORTANT: Due to a shift in the GMM project's vision, Marek Cmero's repository will serve as the **SECONDARY** codebase for developing the FCS and Index Primer merge web application. To understand why, please read [The Future Of This Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#the-future-of-this-repository) section within the Problem Space wiki page.
-
-Marek Cmero's Python/Flask codebase will serve as the backend, while the intern's will make a frontend R Shiny interface.
+> IMPORTANT: Due to a shift in the GMM project's vision, the FACS merge logic (i.e. [`operations.py`](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator/blob/main/operations.py)) implemented as part of Marek Cmero's repository, will be used to kickstart the 2024 semester 1 intake's implementation.
 
 For more information, visit the [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository) wiki page.
 
 ## Current Objectives
-- [x] 1. Reorganise the current codebase by separating [FCSLOG](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/FCSLOG) and [shiny_app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/shiny_app) implementations
-- [x] 2. Add README.md files specifically for test data, and if possible find more FCS and Index Primer Test
-- [ ] 3. Set up [testing infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure)
-- [ ] 4. Test and report the output of this and Marek Cmero's web application
-- [ ] 5. [Deploy](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Deployment-Overhaul) Marek Cmero's web application onto WEHI's server
+- [x] 1. Reorganise the old codebase by separating [FCSLOG]() and [shiny_app]() implementations and archiving them in WEHI sharepoint
+- [x] 2. Develop a R Shiny frontend and backend that uses Marek Cmero's [Python merge operations](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator/blob/main/operations.py)
+- [x] 3. Reorganise and document via README markdown the test data (i.e. FCS files, index primer files (.xlsx), etc...) collected by previous cohorts
+- [x] 4. Set up [testing infrastructure]() to ensure the integrity of the new implementation mentioned in step 2 
+- [x] 5. [Deploy]() the new implementation onto WEHI's Milton HPC Ondemand via R Shiny servers
 
 ## Essential Wiki Pages
+Before contributing to this project please read and understand the following wiki pages:
 1. [Onboarding Checklist](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Onboarding-Checklist): a collection of resources that WEHI research software engineer interns & contributors MUST familiarise themselves with before contributing to the project
 2. [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space): Gives a high level overview of the project's purpose, benefits & intended outcome
-3. [Dictionary](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Dictionary): A collection of GMM jargon to help familiarise oneself with the project
-4. [FCSLOG](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/FCSLOG): Documentation for 1st attempt of the web application developed by the 2023 SM2 Intake
-5. [shiny_app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/shiny_app): Documentation for 2nd attempt of the web application developed by the 2023-2024 Summer Intake
-8. [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository): Information about the web application's features
-7. [Testing Infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure): Contains details about the logic used to compare this repository's & Marek Cmero's FCS merge application output, alongside the relevant findings
-8. [Deployment Overhaul](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Deployment-Overhaul): Contains details about how the sister repository will be redeployed onto WEHI servers
-8. [Contributors](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Contributors): A list of people who were or currently involved in the project
+3. [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository): Information about the web application's features
+4. [2024 SM1 GMM](): Contains information about the implementation kickstarted by the 2024 SM1 intake
+5. [Contributors](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Contributors): A list of people who were or currently involved in the project
