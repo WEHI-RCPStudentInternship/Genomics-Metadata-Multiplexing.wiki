@@ -2,7 +2,7 @@ Welcome to the Genomics-Metadata-Multiplexing (GMM) wiki.
 
 This wiki page contains the following contents:
 1. [Overview](#overview): A brief explanation on the context of this project
-2. [Sister Repository](#sister-repository): The repository to be deployed to WEHI servers
+2. [Sister Repository](#sister-repository): The repository to use the merge logic from
 3. [Current Objectives](#current-objectives): A list of the remaining tasks
 4. [Essential Wiki Pages](#essential-wiki-pages): The other **must read** wiki pages
 
