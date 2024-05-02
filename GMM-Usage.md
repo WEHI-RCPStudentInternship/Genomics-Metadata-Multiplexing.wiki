@@ -1,8 +1,9 @@
-# Setup Guide for Running the Genomics Metadata Multiplexing Shiny App
+This guide provides step-by-step instructions for running the [GMM](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/GMM) Shiny application on the Milton OnDemand server and locally on your machine. This wiki page contains the following contents:
+1. [Running on Milton OnDemand Server / Milton Desktop](#running-on-milton-ondemand-server--milton-desktop)
+2. [Running the Application Locally](#running-the-application-locally)
+3. [Conclusion](#conclusion)
 
-This guide provides step-by-step instructions for running the Genomics Metadata Multiplexing (GMM) Shiny application on the Milton OnDemand server and locally on your machine.
-
-## Running on Milton OnDemand Server / Milton Desktop 
+## Running on Milton OnDemand Server / Milton Desktop
 
 For Milton Desktop Configuration:
 ![image](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/assets/62606765/776305b2-2e36-4605-a20c-c6fb33b796fe)
