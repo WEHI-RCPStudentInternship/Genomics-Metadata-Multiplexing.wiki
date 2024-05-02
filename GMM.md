@@ -22,6 +22,18 @@ This implementation was written in R Shiny to set up the web environment, and Py
 
 ## Dependencies
 
+### Dev environment
+
+Please use unix/linux based environment for development. For Windows user, please setup a Windows Sub-Linux (WSL) environment.
+
+#### R Version: `4.3.2`
+
+Please ensure to download the correct R version for future development. You can download it from the official CRAN website here: https://cran.r-project.org/bin/macosx/.
+
+#### Python Version: `3.6.8`
+
+For setting up the Python development environment, it is recommended to use `virtualenv` or `conda`. These tools help in creating isolated Python environments, ensuring that projects have their own dependencies, regardless of what dependencies every other project has.
+
 ### Sister Repository
 We would like to acknowledge WEHI Senior Research Officer Marek Cmero, who wrote the Python script that merges the FACS files together. The relevant file is `operations.py` which can be found at [his repository](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator), and this repository under the [scripts](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/scripts) directory. For   more information, visit the [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository) wiki page.
 
