@@ -28,10 +28,11 @@ A complete overview of the contributions of past intakes.
    - [Workflow diagram](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/files/13985195/GMM.Workflow.Diagram.Ver.3.0.pdf) (developed by 2023 SM1): This diagram provides a visual overview of the CEL-Seq2 workflow, this project currently focuses on automating part of the FACS (flow cytometry) stage
 
 ## Codebase Essentials
-- [fcslog]() the 1st implementation developed by the 2023 SM2 intake
+- [`fcslog`](https://wehieduau.sharepoint.com/:u:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023-2024%20Code.zip?csf=1&web=1&e=MuqvG0) the 1st implementation developed by the 2023 SM2 intake
     - View the [FCSLOG](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/FCSLOG) wiki page
-- [```shiny_app```]() the 2nd implementation developed by the 2023-2024 Summer intake
+- [`shiny_app`](https://wehieduau.sharepoint.com/:u:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023-2024%20Code.zip?csf=1&web=1&e=MuqvG0) the 2nd implementation developed by the 2023-2024 Summer intake
     - View the [shiny_app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/shiny_app) wiki page
+- [`Sample Data`](https://wehieduau.sharepoint.com/:u:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023-2024%20Code.zip?csf=1&web=1&e=MuqvG0): a collection of FCS, Primer Index (.xlsx) files, templates, and more used by past intakes
   
 ## Sister Repository
 - Marek Cmero's [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator) (PRIMARY codebase)
