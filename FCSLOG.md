@@ -5,13 +5,12 @@ This wiki page contains the following contents:
 4. [Frontend](#frontend)
 5. [Backend](#backend)
 6. [Installation and Use](#installation-and-use)
-7. [The Future Of This Implementation](#the-future-of-this-implementation)
+7. [Discontinuation](#discontinuation)
 
 ## Description
-```FCSLOG``` is the official name of the 2023 SM2 intake's implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codebase, written in [Flask API (Python)](https://flask.palletsprojects.com/en/3.0.x/), can be found within the [fcslog](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/past_implementations/fcslog) directory.
+```FCSLOG``` is the official name of the 2023 SM2 intake's implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The **CODEBASE**, written in [Flask API (Python)](https://flask.palletsprojects.com/en/3.0.x/), can be found within the [fcslog]() archived zip file.
 
-> NOTE: This FCSLOG web application is **INCOMPLETE** as neither the frontend or FlaskAPI backend were made. The merge process is done via CLI using the [```main.py```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/past_implementations/fcslog/main.py) file.
-> The codespace currently archived in Sharepoint, please check the archived zip file.
+> NOTE: This FCSLOG web application is **INCOMPLETE** as neither the frontend or FlaskAPI backend were made. The merge process is done via CLI using the `main.py` file.
 
 This web application is capable of merging **raw .fcs files** with their corresponding **Index Primer spreadsheets** to produce an **Flow Cytometry Experiment (excel) spreadsheet**. This process aims to emulate the parsing capabilities of FlowJo while introducing additional functionalities to improve data integration and analysis.
 
@@ -33,7 +32,7 @@ Useful resources related to this codebase:
 </a>
 
 ## Frontend
-The frontend utilises [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) & [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS).
+The frontend utilises [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) and [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS).
 
 ### User Interface & Wireframes
 The frontend was designed via wireframes. The website has a total of 5 pages being the Home, Tutorial, Generator and Contact pages. The following are links to the frontend resources:
@@ -99,10 +98,12 @@ Adopting a refined approach, users now input Excel (.xlsx) files already analyze
 - FlowJo Plugins: plugins such as FlowClean can omit or manipulate data
 
 ### Design 3
-Despite being the **CURRENT** implementation, the 2023 Semester 2 intake did ***NOT*** document this implementation. The implementation is found within [```main.py```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/past_implementations/fcslog/main.py).
+Despite being the **CURRENT** implementation, the 2023 Semester 2 intake did ***NOT*** document this implementation. The implementation is found within `main.py`.
 
 ## Installation and Use
-Please refer to the [README.md](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/past_implementations/fcslog/README.md) file within the ```fcslog``` directory
+Please refer to the README.md file within the [`fcslog`](https://wehieduau.sharepoint.com/:u:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023-2024%20Code.zip?csf=1&web=1&e=j4276d) archived zip file.
 
-## The Future Of This Implementation
-As per the [The Future Of This Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#the-future-of-this-repository) section within the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space) wiki page, this implementation will **NOT** be further developed or deployed.
+## Discontinuation
+This implementation requires the input files to be processed by flow cytometry software such as FlowJo. This goes against the specifications mentioned in the Problem Space wiki page which require a streamlined and user friendly interface. Furthermore, the [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository) offers a UI instead of CLI.
+
+For the **CURRENT** implementation visit the [GMM](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/GMM) wiki page.
