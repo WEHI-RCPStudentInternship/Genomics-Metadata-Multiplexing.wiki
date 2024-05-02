@@ -2,7 +2,7 @@ This wiki page contains the following contents:
 1. [Project Context](#project-context): Why the GMM project exists and automating a section of FACS within the CEL-Seq2 workflow
 2. [Sample Data](#sample-data): A collection of FCS files, Index Primer spreadsheets, and other resources acquired by past intakes
 3. [Web Application](#web-application): Overall goals of the FCS and Index primer merge application and current implementations
-
+4. [List Of Web Implementation](#list-of-web-implementations): A list of the current and past implementations that aim to satisfy the specifications mentioned in the [Web Application](#web-application) section
 
 ## Project Context
 
@@ -71,22 +71,24 @@ The web application will need to be deployed exclusively onto WEHI's servers for
 1. Although this codebase is public, the data and files uploaded to the application is confidential to WEHI
 2. Deployment onto external platforms such as AWS Beanstalk costs money
 
-### 1st Implementation (FCSLOG)
+## List Of Web Implementations
+
+### FCSLOG (1st Implementation)
 - Developed by the 2023 SM2 intake under the [fcslog](https://wehieduau.sharepoint.com/:u:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023-2024%20Code.zip?csf=1&web=1&e=Ay78xU) folder on WEHI Sharepoint
 - For more information (description, features, and limitations) see the [FCSLOG](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/FCSLOG) wiki page
 - Status: **Archived/Unused**
 
-### 2nd Implementation (shiny_app)
+### shiny_app (2nd Implementation)
 - Developed by the 2023-2024 Summer intake under the [shiny_app](https://wehieduau.sharepoint.com/:u:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023-2024%20Code.zip?csf=1&web=1&e=Ay78xU) folder on WEHI Sharepoint
 - For more information (description, features, and limitations) see the [Shiny App](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/shiny_app) wiki page
 - Status: **Archived/Unused**
 
-### Sister Repository (celseq-sample-sheet-generator)
+### celseq-sample-sheet-generator (Sister Repository)
 - Developed by Marek Cmero, a Senior Research Officer at WEHI under a **SEPARATE** repository called [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator)
 - For more information see [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository) wiki page
 - Status: **Archived/Unused**
 
-### 3rd Implementation (GMM)
+### GMM (3rd Implementation)
 - The **CURRENT** implementation kickstarted by the 2024 Semester 1 intake which is the [current repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing?tab=readme-ov-file#acknowledgements)
 - For more information (description, features, and limitations) see the [GMM](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/gmm) wiki page
 - Status: Tested and Deployed
