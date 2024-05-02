@@ -1,27 +1,33 @@
 This wiki page contains the following contents:
 1. [Description](#description)
 2. [Features](#features)
-3. [Installation And Use](#installation-and-use)
+3. [Dependencies](#dependencies)
+3. [Usage](#usage)
 4. [Testing](#testing)
 5. [Deployment](#deployment)
 
 ## Description
-```gmm``` is the official name of the 2024 Semester 1 intake's implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page.
+`GMM` is the official name of the web implementation kickstarted by the 2024 semester 1 intake. The codebase can be found [here](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing).
 
-The codebase has 2 directories being:
-- [```gmm```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/gmm): Contains the R Shiny codebase
-- [```test```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/test): Contains all testing assets for ```gmm``` directory
+The specifications for the web application can be found in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page.
 
-This 3rd and **CURRENT** implementation aims to port over WEHI Senior Research Officer, Marek Cmero's Python/Flask Application into R Shiny.
+This implementation was written in R Shiny to set up the web environment, and Python which handles the FACS merge logic. For more information on the technologies used, visit the [Dependencies](#dependencies) section.
 
 ## Features
-NIL - Add content here
+- Easy to use interface which only requires a folder upload, a processing and download buttons
+- Readily to use on WEHI's Milton HPC Ondemand's R Shiny servers
+- Output preview upon clicking process button
+- Ability to download output into multiple formats including CSV, TSV and excel
+- Popup image guides for what the input files should look like
 
-## Installation And Use
-Refer to the [R Dev Environment](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/R-Dev-Environment) wiki page for installing R and RStudio and running the app.
+## Dependencies
+We would like to acknowledge WEHI Senior Research Officer Marek Cmero, who wrote the Python script that merges the FACS files together. The relevant file is `operations.py` which can be found at [his repository](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator), and this repository under the [scripts](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/scripts) directory.
+
+## Usage
+Refer to the [GMM Usage](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/GMM-Deployment) wiki page for installing R and RStudio and running the app.
 
 ## Testing
-Refer to the [Testing Infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Test-Infrastructure) wiki page for more information.
+Refer to the [GMM Testing](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/GMM-Testing) wiki page for more information.
 
 ## Deployment
-Refer to the [Deployment Overhaul](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Deployment-Overhaul) wiki page for more information.
+Refer to the [GMM Deployment](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/GMM-Deployment) wiki page for more information.
