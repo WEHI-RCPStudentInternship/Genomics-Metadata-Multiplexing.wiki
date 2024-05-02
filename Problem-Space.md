@@ -2,7 +2,7 @@ This wiki page contains the following contents:
 1. [Project Context](#project-context): Why the GMM project exists and automating a section of FACS within the CEL-Seq2 workflow
 2. [Sample Data](#sample-data): A collection of FCS files, Index Primer spreadsheets, and other resources acquired by past intakes
 3. [Web Application](#web-application): Overall goals of the FCS and Index primer merge application and current implementations
-4. [The Future Of This Repository](#the-future-of-this-repository): Why this repository will not be deployed and it's new purpose as a testbed
+
 
 ## Project Context
 
@@ -41,7 +41,7 @@ These FCS files are then **MANUALLY** combined with a Index Primer file/spreadsh
 The aforementioned merge process was a point for automation raised by the 2023 SM1 intake. Errors in this process can result in dubious downstream analysis results and sacrifice of efficiency.
 
 ## Sample Data
-A collection of FCS files, index primer files and other resources can be found in the [```sample_data```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/sample_data) directory within the repository.
+A collection of FCS files, index primer files and other resources can be found in the [`sample_data`](https://wehieduau.sharepoint.com/:u:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023-2024%20Code.zip?csf=1&web=1&e=UUufQb) folder within WEHI Sharepoint.
 
 ## Web Application
 
@@ -54,52 +54,39 @@ The GMM project aims to implement a web application that **AUTOMATES** the afore
 ### Software Requirements
 - **File Processing**: Automatic processing of uploaded FCS files for quick merging
 - **Merging Interface**: Intuitive tools for selecting files, specifying merging parameters, and initiating the process
-- **Export and Sharing**: Options to export merged data in various formats and share with collaborators
-- **Metadata Management**: Enable researchers to edit metadata attributes to align with analysis needs
 - **WEHI Accessibility**: Application should be available on WEHI servers for researcher use
 
 ### Benefits
 - **Time Savings**: Researchers save significant time on data preparation and merging tasks
-- **Collaboration**: Enhanced collaboration through easy data sharing and exchange
 - **Accuracy**: Automated processes and validation ensure precise results
 - **User-Friendly**: The application caters to researchers with varying technical skills
 
 ### Developer Notes
-- Web application should be modular toeasily accommodate future CEL-Seq2 automations
+- Web application should be modular to easily accommodate future CEL-Seq2 automations
 - Need to consider adding a page for video examples of how to use UI
-- WEHI servers are only capable of running full stack R Shiny code (i.e. backend cannot make calls to Python libraries)
+- WEHI's Milton HPC Ondemand's R Shiny services can only use a limited of Python being version 3.6
 
 ### Deployment
 The web application will need to be deployed exclusively onto WEHI's servers for 2 reasons:
 1. Although this codebase is public, the data and files uploaded to the application is confidential to WEHI
-2. Deployment onto external platforms such as AWS costs money
+2. Deployment onto external platforms such as AWS Beanstalk costs money
 
-### 1st Implementation (fcslog)
-- Developed by the 2023 SM2 intake under the [fcslog](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/fcslog) directory
+### 1st Implementation (FCSLOG)
+- Developed by the 2023 SM2 intake under the [fcslog](https://wehieduau.sharepoint.com/:u:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023-2024%20Code.zip?csf=1&web=1&e=Ay78xU) folder on WEHI Sharepoint
 - For more information (description, features, and limitations) see the [FCSLOG](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/FCSLOG) wiki page
+- Status: **Archived/Unused**
 
 ### 2nd Implementation (shiny_app)
-- Developed by the 2023-2024 Summer intake under the [shiny_app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/shiny_app) directory
+- Developed by the 2023-2024 Summer intake under the [shiny_app](https://wehieduau.sharepoint.com/:u:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023-2024%20Code.zip?csf=1&web=1&e=Ay78xU) folder on WEHI Sharepoint
 - For more information (description, features, and limitations) see the [Shiny App](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/shiny_app) wiki page
+- Status: **Archived/Unused**
 
 ### Sister Repository (celseq-sample-sheet-generator)
 - Developed by Marek Cmero, a Senior Research Officer at WEHI under a **SEPARATE** repository called [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator)
 - For more information see [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository) wiki page
-- To understand why the sister repository is the **SECONDARY** codebase please read [The Future Of This Repository](#the-future-of-this-repository) section
+- Status: **Archived/Unused**
 
-### 3rd Implementation (gmm)
-- Kickstarted by the 2024 Semester 2 intake under the [gmm](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/gmm) directory
-- For more information (description, features, and limitations) see the [gmm](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/gmm) wiki page
-
-## The Future Of This Repository
-
-Another repository, [celseq-sample-sheet-generator](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator) written in  Python/Flask, was concurrently developed by Marek Cmero, a Senior Research Officer at WEHI. The codebase supports 3 operations being:
-1. Plate to layout spreadsheet: generates an index primer file based off a template spreadsheet
-2. Collate FCS Files: Combines all FCS files into one for operation 3
-3. Merge data into spreadsheet: Merges the collated FCS files with the index primer file
-
-Unlike Marek Cmero's celseq-sample-sheet-generator repository, [fcslog](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/fcslog) supports operation 3, while [shiny_app](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/shiny_app) supports operation 2. 
-
-It was decided that Marek Cmero's application will be converted into an R Shiny codebase via a [3rd Implementation](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/gmm). This implementation will be **DEPLOYED** onto WEHI servers due to the additional operation(s) the applications provides over the intern's backend implementations.
-
-For more information on how the 3rd implementation will be tested, please visit the [Testing Infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Testing-Infrastructure) wiki page.
+### 3rd Implementation (GMM)
+- The **CURRENT** implementation kickstarted by the 2024 Semester 1 intake which is the [current repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing?tab=readme-ov-file#acknowledgements)
+- For more information (description, features, and limitations) see the [GMM](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/gmm) wiki page
+- Status: Tested and Deployed
