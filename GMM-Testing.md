@@ -1,6 +1,10 @@
-# Comprehensive Test Guide for Genomics Metadata Multiplexing (GMM) & CELSeq Projects
-
-This document serves as a unified guide for testing the Genomics Metadata Multiplexing (GMM) and CELSeq projects, ensuring a smooth transition to the WEHI Milton Cloud. Designed for clarity and accessibility, it encompasses both application functionality tests and the broader test infrastructure, catering to both technical and non-technical users.
+This document serves as a guide for testing the [GMM](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/GMM) web application, ensuring a smooth transition to the WEHI Milton Cloud. This markdown file contains the following contents:
+1. [Key Testing Objectives and Scopes](#key-testing-objectives-and-scopes)
+2. [Application Functionality Tests](#application-functionality-tests)
+3. [Test Execution and Validation](#test-execution-and-validation)
+4. [Consistency Across Operations](#consistency-across-operations)
+5. [Result Comparison and Marginal Error Handling](#result-comparison-and-marginal-error-handling)
+6. [Continuous Integration and Delivery](#continuous-integration-and-delivery)
 
 ## Key Testing Objectives and Scopes
 
@@ -18,7 +22,7 @@ The testing framework is structured around several key objectives, each with its
 
 ### Test Data and Flow
 
-Test data, including FCS files, Index Primer, and template files, are available in the [sample_data directory](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/sample_data). The test flow involves preparing and processing representative FCS files and corresponding plate designs, utilizing both Marek's Code and Student Work outputs.
+Test data, including FCS files, Index Primer, and template files, are available in the [sample_data](https://wehieduau.sharepoint.com/:u:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023-2024%20Code.zip?csf=1&web=1&e=AkrGoh) folder on WEHI Sharepoint. The test flow involves preparing and processing representative FCS files and corresponding plate designs, utilising both Marek's Code and Student Work outputs.
 
 ### Test Environment Setup
 
