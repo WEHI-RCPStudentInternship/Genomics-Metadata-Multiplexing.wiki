@@ -21,7 +21,9 @@ This implementation was written in R Shiny to set up the web environment, and Py
 - Popup image guides for what the input files should look like
 
 ## Dependencies
-We would like to acknowledge WEHI Senior Research Officer Marek Cmero, who wrote the Python script that merges the FACS files together. The relevant file is `operations.py` which can be found at [his repository](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator), and this repository under the [scripts](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/scripts) directory.
+
+### Sister Repository
+We would like to acknowledge WEHI Senior Research Officer Marek Cmero, who wrote the Python script that merges the FACS files together. The relevant file is `operations.py` which can be found at [his repository](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator), and this repository under the [scripts](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/scripts) directory. For   more information, visit the [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository) wiki page.
 
 ## Usage
 Refer to the [GMM Usage](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/GMM-Deployment) wiki page for installing R and RStudio and running the app.
