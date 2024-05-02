@@ -3,11 +3,13 @@ This wiki page contains the following contents:
 2. [Analysis Of Flow Cytometry Tools](#analysis-of-flow-cytometry-tools)
 3. [Web Application](#web-application)
 4. [Limitations](#limitations)
-5. [The Future Of This Implementation](#the-future-of-this-implementation)
+5. [Discontinuation](#discontinuation)
 
 ## Description
 
-```shiny_app``` is the official name of the 2023-2024 Summer intake's **PARTIAL** implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. The codespace currently archived in Sharepoint, please check the archived zip file.
+`shiny_app` is the official name of the 2023-2024 Summer intake's **PARTIAL** implementation of the web application outlined in the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#web-application) wiki page. 
+
+> The codebase has been archived on WEHI Sharepoint under the [shiny_app](https://wehieduau.sharepoint.com/:u:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023-2024%20Code.zip?csf=1&web=1&e=Btyavk) zip folder.
 
 The 2 implementations convert FCS files into CSV files. FlowKit was used instead of FlowJo for automatic file conversion and merging.
 
@@ -61,7 +63,7 @@ Useful resources related to this codebase:
 > CONCLUSION: default to using **SCALE** values but provide the option to use both
 
 ## Web Application
-The [```shiny_for_python```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/past_implementations/shiny_app/shiny_for_python) and [```shiny_for_r```](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/past_implementations/shiny_app/shiny_for_r) have the **SAME** user interface. Both implementations have the following features:
+The `shiny_for_python` and `shiny_for_r` within the [shiny_app](https://wehieduau.sharepoint.com/:u:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Genomics%20Metadata%20Multiplexing/2023-2024%20Code.zip?csf=1&web=1&e=Btyavk) archived zip file,  have the **SAME** user interface and outputs. Both implementations have the following features:
 - Upload one or multiple FCS files;
 - Parse into scale-value results and channel-value results automatically
 - FCS merge mechanism
@@ -73,7 +75,7 @@ The following are links to **VIDEO DEMOS**:
 - [Shiny for Python](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/_layouts/15/stream.aspx?id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2FGenomics%20Metadata%20Multiplexing%2F2023%2D2024%20Summer%20Technical%20Notes%2FShiny%20web%2FShiny%20for%20Python%2Fapp%5Fpython%5Ffinal%2Emov&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopiedShareExpControl%2Eview)
 
 ### Software Dependencies
-For the Shiny for Python implementation, see the [README.md](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/Shiny-app/Shiny%20for%20R) for installation instructions
+For the Shiny for Python implementation, see the README.md for installation instructions
 <table>
     <tr>
         <th>shiny_for_r</th>
@@ -103,7 +105,7 @@ For the Shiny for Python implementation, see the [README.md](https://github.com/
 </a>
 
 ## Limitations
-The limitations mentioned in this section explains why there were exists a Python and R versions.
+The limitations mentioned in this section explains why there exists a Python and R version.
 
 This codebase has problems with deployment on WEHI's [Milton HPC on Open OnDemand](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/_layouts/15/Doc.aspx?sourcedoc=%7B488B868B-75AA-460E-AEA8-ACE0EF2CC5E2%7D&file=Technical%20Notes%20Shiny.docx&action=default&mobileredirect=true&isSPOFile=1) platform due to:
 - Do not have permission to install Flowkit and FCSparser on default Python interpreter
@@ -111,5 +113,7 @@ This codebase has problems with deployment on WEHI's [Milton HPC on Open OnDeman
     - Successfully install FCSparser
     - FlowKit requires Python version ≥ 3.7, but virtual environments are stuck at 3.6 and do not know how upgrade
 
-## The Future Of This Implementation
-As per the [The Future Of This Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space#the-future-of-this-repository) section within the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space) wiki page, this implementation will NOT be further developed or deployed.
+## Discontinuation
+This implementation only merges FCS files into CSV files. On the other hand, the [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository) merges **BOTH** FCS and Index Primer files together to create an experiment spreadsheet into CSV, TSV or excel spreadsheets. This coupled along with the aforementioned [limitations](#limitations), makes this application unsuitable for deployment.
+
+For the **CURRENT** implementation, see the [GMM](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/GMM) wiki page.
