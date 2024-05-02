@@ -20,7 +20,7 @@ The GMM project aims to implement a web application that **AUTOMATES** the afore
 
 For more information on the project's implementation, benefits & future, please visit the [Problem Space](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Problem-Space) wiki page.
 
-The [current implementation](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/GMM) was kickstarted by the 2024 semester 1 intake.
+> The [current implementation](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/GMM) was kickstarted by the 2024 semester 1 intake. The corresponding codebase can be found [here](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing).
 
 ## Sister Repository
 
