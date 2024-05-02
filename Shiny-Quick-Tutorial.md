@@ -1,3 +1,15 @@
+This wiki page contains the following contents:
+1. [Acknowledgement](#acknowledgement)
+2. [What is Shiny](#what-is-shiny)
+3. [Structure of Shiny Web App](#structure-of-shiny-web-app)
+4. [Simple Shiny Application](#simple-shiny-application)
+5. [Interactive Histogram Application](#interactive-histogram-application)
+6. [Play Golf Application](#play-golf-application)
+7. [BMI Calculator](#bmi-calculator)
+8. [Conclusion](#onclusion)
+
+## Acknowledgement
+
 <img align=left src='https://shiny.posit.co/images/shiny-solo.png' alt='shiny logo' height=30 />
 
 This wiki adopted from [Web Apps in R: Building your First Web Application in R](https://www.youtube.com/playlist?list=PLtqF5YXg7GLkxx_GGXDI_EiAvkhY9olbe) series.
