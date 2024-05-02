@@ -1,6 +1,8 @@
-# Genomics Metadata Multiplexing Project Setup Guide
-
-This guide outlines the steps to access and set up the Genomics Metadata Multiplexing (GMM) project using RStudio on OnDemand, including cloning the code repository, installing dependencies, and launching the ShinyApp.
+This guide outlines the steps to access and set up the [GMM](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/GMM) application using RStudio on OnDemand. This following steps are:
+1. [Login to OnDemand](#1-login-to-ondemand)
+2. [Open RStudio and Install Dependencies](#2-open-rstudio-and-install-dependencies)
+3. [Clone Code Repository and Download Dependencies](#3-clone-code-repository-and-download-dependencies)
+4. [Configure and Launch ShinyApp](#4-configure-and-launch-shinyapp)
 
 ## 1. Login to OnDemand
 
