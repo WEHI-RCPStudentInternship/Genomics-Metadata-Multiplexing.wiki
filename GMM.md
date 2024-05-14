@@ -43,7 +43,6 @@ We would like to acknowledge WEHI Senior Research Officer Marek Cmero, who wrote
     <img width="800" alt="Diagram of application architecture" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/gmm_images/gmm_architecture.png">
 </a>
 
-
 ## Usage
 Refer to the [GMM Usage](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/GMM-Deployment) wiki page for installing R and RStudio and running the app.
 
