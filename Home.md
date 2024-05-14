@@ -3,18 +3,30 @@ Welcome to the Genomics-Metadata-Multiplexing (GMM) wiki.
 This wiki page contains the following contents:
 1. [Overview](#overview): A brief explanation on the context of this project
 2. [Sister Repository](#sister-repository): The repository to use the merge logic from
-3. [Current Objectives](#current-objectives): A list of the remaining tasks
+3. [Future Work](#future-work): Tasks to be completed by future intakes
 4. [Essential Wiki Pages](#essential-wiki-pages): The other **must read** wiki pages
 
-If needed, please consult the official GMM's [WEHI Research Computing Platform](https://wehi-researchcomputing.github.io/student-genomics-metadata.html) & [FAQ](https://wehi-researchcomputing.github.io/faq) pages.
+If needed, please consult the official GMM's [WEHI Research Computing Platform](https://wehi-researchcomputing.github.io/student-genomics-metadata.html) and [FAQ](https://wehi-researchcomputing.github.io/faq) pages.
 
 ## Overview
 
 The GMM project at WEHI is tasked with automating processes within the [CEL-Seq2 workflow](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/files/13985195/GMM.Workflow.Diagram.Ver.3.0.pdf) via web applications. CEL-Seq2 is a single-cell RNA sequencing protocol used by researchers at WEHI.
 
+<a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/gmm_images/cel_seq2_steps.png">
+    <img width="800" alt="CEL-Seq2 Workflow" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/gmm_images/cel_seq2_steps.png">
+</a>
+
 Within the CEL-Seq2 workflow, there exists a step known as cell sorting. WEHI uses Fluorescent Activated Cell Sorting (FACS), an application of [flow cytometry](https://www.youtube.com/watch?v=ZSF6QFofUts&ab_channel=Henrik%27sLab), via a machine that both sorts the cells & records flow cytometry metadata in the form of FCS (Flow Cytometry Standard) files. The FCS files are then analysed & processed through an application called [FlowJo](https://www.flowjo.com/).
 
+<a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/gmm_images/facs_workflow.png">
+    <img width="600" alt="FACS workflow diagram" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/gmm_images/facs_workflow.png">
+</a>
+
 These FCS files are then **MANUALLY** combined with a Index Primer file/spreadsheet (prepared several days before the FACS process by researchers) to produce an experiment spreadsheet. The experiment spreadsheet & the sorted samples are then used in the next step of the CEL-Seq2 workflow.
+
+<a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/gmm_images/facs_file_merge.png">
+    <img width="300" alt="FACS file merge diagram" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/gmm_images/facs_file_merge.png">
+</a>
 
 The GMM project aims to implement a web application that **AUTOMATES** the aforementioned merge process between FCS files & the Index Primer file/spreadsheet. This web application is to then be deployed onto WEHI's Milton HPC Ondemand platform via internal R Shiny servers for researchers to use anytime.
 
@@ -30,12 +42,11 @@ Another repository that was concurrently developed alongside the 2023-2024 Summe
 
 For more information, visit the [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository) wiki page.
 
-## Current Objectives
-- [x] 1. Reorganise the old codebase by separating [FCSLOG]() and [shiny_app]() implementations and archiving them in WEHI sharepoint
-- [x] 2. Develop a R Shiny frontend and backend that uses Marek Cmero's [Python merge operations](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator/blob/main/operations.py)
-- [x] 3. Reorganise and document via README markdown the test data (i.e. FCS files, index primer files (.xlsx), etc...) collected by previous cohorts
-- [x] 4. Set up [testing infrastructure](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/GMM-Testing) to ensure the integrity of the new implementation mentioned in step 2 
-- [x] 5. [Deploy](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/GMM-Deployment) the new implementation onto WEHI's Milton HPC Ondemand via R Shiny servers
+## Future Work
+
+- [ ] 1. Review and update the [CEL-Seq2 workflow diagram](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/files/13985195/GMM.Workflow.Diagram.Ver.3.0.pdf)
+- [ ] 2. Fix bugs in Marek Cmero's [FACS file merge logic](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/scripts/operations.py)
+- [ ] 3. Conduct more extensive testing via real FACS files
 
 ## Essential Wiki Pages
 Before contributing to this project please read and understand the following wiki pages:
