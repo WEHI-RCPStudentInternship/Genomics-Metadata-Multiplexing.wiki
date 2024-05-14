@@ -47,8 +47,8 @@ A collection of FCS files, index primer files and other resources can be found i
 
 The GMM project aims to implement a web application that **AUTOMATES** the aforementioned merge process between FCS files and the Index Primer file/spreadsheet. This web application is to then be deployed onto WEHI's Milton HPC OnDemand platform for researchers to use anytime.
 
-<a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/gmm_images/fcs_index_primer_merge.png">
-    <img width="300" alt="Diagram of the FCS merge process" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/gmm_images/fcs_index_primer_merge.png">
+<a title="click for full image" href="">
+    <img width="300" alt="Diagram of the FACS file merge process" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/gmm_images/facs_file_merge.png">
 </a>
 
 ### Software Requirements
