@@ -2,9 +2,10 @@ This wiki page contains the following contents:
 1. [Description](#description)
 2. [Features](#features)
 3. [Dependencies](#dependencies)
-3. [Usage](#usage)
-4. [Testing](#testing)
-5. [Deployment](#deployment)
+4. [Architecture](#architecture)
+5. [Usage](#usage)
+6. [Testing](#testing)
+7. [Deployment](#deployment)
 
 ## Description
 `GMM` is the official name of the web implementation kickstarted by the 2024 semester 1 intake. The codebase can be found [here](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing).
@@ -36,6 +37,12 @@ For setting up the Python development environment, it is recommended to use `vir
 
 ### Sister Repository
 We would like to acknowledge WEHI Senior Research Officer Marek Cmero, who wrote the Python script that merges the FACS files together. The relevant file is `operations.py` which can be found at [his repository](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator), and this repository under the [scripts](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/tree/main/scripts) directory. For   more information, visit the [Sister Repository](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/Sister-Repository) wiki page.
+
+## Architecture
+<a title="click for full image" href="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/gmm_images/gmm_architecture.png">
+    <img width="800" alt="Diagram of application architecture" src="https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/blob/main/markdown_assets/gmm_images/gmm_architecture.png">
+</a>
+
 
 ## Usage
 Refer to the [GMM Usage](https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki/GMM-Deployment) wiki page for installing R and RStudio and running the app.
