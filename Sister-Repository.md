@@ -1,3 +1,5 @@
+> NOTE: This page is not up-to-date, the GMM codebase has been migrated to the [```celseq-sample-sheet-generator```](https://github.com/WEHIGenomicsRnD/celseq-sample-sheet-generator) repository and thus share the same code. The documentation below pertains to the Marek's codebase **BEFORE** the aforementioned migration.
+
 This wiki page contains the following contents:
 1. [Description](#description)
 2. [Features](#features)
